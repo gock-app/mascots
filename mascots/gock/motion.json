@@ -1,0 +1,43 @@
+{
+  "id": "gock",
+  "name": "Gock",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2000 },
+    "reactions": {
+      "angry": { "file": "front/reactions/angry.svg", "durationMs": 3000 },
+      "dance": { "file": "front/reactions/dance.svg", "durationMs": 4000 },
+      "hide": { "file": "front/reactions/hide.svg", "durationMs": 6000 },
+      "jump": { "file": "front/reactions/jump.svg", "durationMs": 3000 },
+      "love": { "file": "front/reactions/love.svg", "durationMs": 4000 },
+      "sleep": { "file": "front/reactions/sleep.svg", "durationMs": 6000 },
+      "sneeze": { "file": "front/reactions/sneeze.svg", "durationMs": 4000 },
+      "sniffing": { "file": "front/reactions/sniffing.svg", "durationMs": 3000 },
+      "turbo": { "file": "front/reactions/turbo.svg", "durationMs": 4000 },
+      "wave": { "file": "front/reactions/wave.svg", "durationMs": 3000 }
+    },
+    "on": {
+      "battery-low": ["hide", "angry"],
+      "charging": ["jump", "turbo"],
+      "unplugged": ["hide", "angry"],
+      "download-done": ["jump", "wave", "love"],
+      "cpu-high": ["turbo", "angry"],
+      "timer-done": ["wave", "jump"],
+      "countdown-done": ["jump", "turbo"],
+      "mood:dance": ["dance"],
+      "mood:sleep": ["sleep"],
+      "click-spam": ["angry", "hide"],
+      "startup": ["wave"],
+      "wake": ["jump", "wave"],
+      "trash-emptied": ["sneeze", "sniffing"]
+    }
+  }
+}

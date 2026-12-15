@@ -1,0 +1,29 @@
+{
+  "spontaneous": [
+    "¡Hola! Soy Gock. Cuido tu dock.",
+    "Cavé un túnel hasta tu Explorador. No se lo digas a nadie.",
+    "Muchas ventanas abiertas. ¿Entierro algunas?",
+    "¿Guardaste el archivo? Espero en mi agujero.",
+    "Bebe agua. Los topos también.",
+    "Levántate y estírate. Cavar cansa, teclear también.",
+    "No veo de lejos, pero vi que no hiciste pausa.",
+    "Si falta un icono, pregunta al platillo antes que a mí.",
+    "¿Pasó go build? Entonces puedo dormir.",
+    "Respira. Todo túnel tiene salida."
+  ],
+  "on": {
+    "battery-low": ["Se está oscureciendo en el túnel... ¡batería baja!", "Me estoy quedando sin energía. Cavar cansa."],
+    "charging": ["¡Llega energía! Cavé hasta el enchufe.", "Cargando. Ahora aguanto otro túnel."],
+    "unplugged": ["¡Cortaron mi cable! ¿Quién cavó debajo de mí?", "Sin enchufe. Ahorraré energía y saldré del hoyo solo si hace falta."],
+    "download-done": ["Llegó un paquete al túnel: ¡terminó tu descarga!", "¡Archivo nuevo! Yo lo olfateé primero."],
+    "cpu-high": ["¡El procesador está a tope! Hasta mi túnel se calienta.", "Hay mucho en ejecución. ¿Quieres que entierre algo?"],
+    "timer-done": ["¡Tiempo! Sal del hoyo, terminó el temporizador.", "¡Ding! Terminó. Puedes respirar."],
+    "countdown-done": ["¡Terminó la cuenta! Es hora de salir a la superficie.", "Cero. Contaba con mis garritas."],
+    "mood:dance": ["Este ritmo hace temblar mi túnel. ¡Voy a bailar!", "Mueve la tierra, mueve el ritmo."],
+    "mood:sleep": ["Voy a dormir una siesta en mi hoyo. Despiértame con el ratón.", "Zzz... soñando con lombrices."],
+    "click-spam": ["¡Deja de picarme! Vivo aquí abajo.", "¡Basta de clics! Me voy a esconder."],
+    "startup": ["¡Buenos días! Salí del hoyo para cuidar tu dock.", "¡Llegué! Cavé toda la noche."],
+    "wake": ["¡Volviste! Estaba dormitando en el túnel.", "¡Uy! ¿Me perdí algo?"],
+    "trash-emptied": ["¡Papelera vacía! Ah, qué olor a tierra limpia.", "Todo enterrado de una vez. Sin vuelta atrás."]
+  }
+}

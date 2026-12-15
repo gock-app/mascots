@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Gock front wave — anatomical layers</title>
+  <g id="gock" data-anatomy="gock" transform="translate(81 27) scale(3.5)">
+    <g id="foot-left" data-anatomy="foot-left"><rect x="21" y="118" width="24" height="14" rx="7" fill="#0090B8"/></g>
+    <g id="foot-right" data-anatomy="foot-right"><rect x="55" y="118" width="24" height="14" rx="7" fill="#0090B8"/></g>
+    <g id="ear-left" data-anatomy="ear-left"><circle cx="20" cy="13" r="13" fill="#00BFE6"/></g>
+    <g id="ear-right" data-anatomy="ear-right"><circle cx="80" cy="13" r="13" fill="#00BFE6"/></g>
+    <path id="body" data-anatomy="body" d="M11 60C6 29 22 5 50 5S94 29 89 60C86 80 93 90 91 104C89 119 73 125 50 125S11 119 9 104C7 90 14 80 11 60Z" fill="#00BFE6"/>
+    <g id="eyes" fill="none" stroke="#0A1232" stroke-width="3.5" stroke-linecap="round"><path d="M30 36Q36 26 42 36"/><path d="M58 36Q64 26 70 36"/></g>
+    <ellipse id="nose" cx="50" cy="42" rx="5" ry="3.5" fill="#0A1232"/>
+    <g id="teeth" fill="#fff"><rect x="42.5" y="45.5" width="7" height="8" rx="2.4"/><rect x="50.5" y="45.5" width="7" height="8" rx="2.4"/></g>
+    <g id="paw-left" data-anatomy="paw-left"><rect x="5" y="68" width="20" height="15" rx="7.5" fill="#0090B8"/></g>
+    <g id="paw-right" data-anatomy="paw-right">
+      <animateTransform attributeName="transform" type="translate" dur="3s" repeatCount="indefinite" values="0 0;12 -36;12 -36;0 0" keyTimes="0;.15;.85;1"/>
+      <g><animateTransform attributeName="transform" type="rotate" dur=".6s" repeatCount="indefinite" values="-35 80 80;-75 80 80;-35 80 80"/><rect x="78" y="68" width="24" height="15" rx="7.5" fill="#0090B8"/></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bitto plugs into his antenna — anatomical layers</title>
+  <defs>
+    <linearGradient id="casco" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#8b7cf0"/><stop offset=".55" stop-color="#5a48c4"/><stop offset="1" stop-color="#322472"/></linearGradient>
+    <radialGradient id="tela" cx=".45" cy=".4" r=".75"><stop stop-color="#1d3b52"/><stop offset=".7" stop-color="#0e1e30"/><stop offset="1" stop-color="#070f1b"/></radialGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#5a4bb8"/><stop offset="1" stop-color="#2a1e63"/></linearGradient>
+    <radialGradient id="mao" cx=".38" cy=".32" r=".75"><stop stop-color="#e9fffd"/><stop offset=".65" stop-color="#8fe6e0"/><stop offset="1" stop-color="#3c9ea8"/></radialGradient>
+  </defs>
+  <g id="bitto" data-anatomy="bitto" transform="scale(2)">
+  <g id="shock">
+    <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.34;.37;.4;.43;.46;.49;.52;.55;.58;.61;.64" values="0 0;-6 -3;5 2;-5 1;6 -4;-6 0;5 -2;-4 2;6 0;-5 -2;3 1;0 0"/>
+  <g id="pose" data-anatomy="pose">
+    <g id="leg-left" data-anatomy="leg-left"><path d="M108 196h18v26h-18Z" fill="#2a1e63"/><path d="M104 217c10-4 22-2 23 7v10c0 2-2 3-4 3h-26c-5 0-6-6-3-10 2-4 6-8 10-10Z" fill="#ff5fa2"/></g>
+    <g id="leg-right" data-anatomy="leg-right"><path d="M132 196h18v26h-18Z" fill="#2a1e63"/><path d="M154 217c-10-4-22-2-23 7v10c0 2 2 3 4 3h26c5 0 6-6 3-10-2-4-6-8-10-10Z" fill="#ff5fa2"/></g>
+    <g id="upper-body" data-anatomy="upper-body">
+      <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" keyTimes="0;.34;.64;.72;.8;.92;1" values="0 0;0 0;0 0;0 11;0 11;0 0;0 0"/>
+      <g id="torso" data-anatomy="torso">
+        <path d="M108 150h42c8 0 12 6 13 14l4 32c1 9-5 14-14 14h-48c-9 0-15-5-14-14l4-32c1-8 5-14 13-14Z" fill="url(#corpo)"/>
+        <rect x="113" y="171" width="32" height="20" rx="5" fill="#0e1e30"/>
+        <circle cx="120" cy="181" r="3.2" fill="#47f0e0"/><circle cx="129" cy="181" r="3.2" fill="#ffd84d"/><circle cx="138" cy="181" r="3.2" fill="#ff5fa2"/>
+        <g id="ribs" opacity="0" stroke="#e9fffd" stroke-width="4" stroke-linecap="round" fill="none">
+          <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.34;.37;.4;.43;.46;.49;.52;.55;.58;.61" values="0;1;0;1;0;1;0;1;0;1;0"/>
+          <path d="M129 154v50M112 166q17 8 34 0M110 178q19 9 38 0M111 190q18 8 36 0"/>
+        </g>
+      </g>
+      <g id="arm-left" data-anatomy="arm-left">
+        <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.33;.35;.64;.72;.82;.94;1" values="0 103 162;0 103 162;100 103 162;100 103 162;-18 103 162;-18 103 162;0 103 162;0 103 162"/>
+        <path d="M103 162C88 168 80 180 78 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"></path>
+        <path d="M78 186c9 0 13 7 12 14-1 8-7 12-13 11-4 0-5-4-4-7-4 3-9 1-9-4 0-8 6-14 14-14Z" fill="url(#mao)"/>
+      </g>
+      <g id="head" data-anatomy="head">
+        <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.18;.3;.34;.64;.74;.86;.94;1" values="0 129 152;0 129 152;-6 129 152;0 129 152;0 129 152;10 129 152;10 129 152;0 129 152;0 129 152"/>
+        <g id="antenna" data-anatomy="antenna">
+          <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.64;.74;.86;.94;1" values="0 132 50;0 132 50;34 132 50;34 132 50;0 132 50;0 132 50"/>
+          <path d="M132 50C132 40 138 32 148 27" fill="none" stroke="#322472" stroke-width="5" stroke-linecap="round"/><circle cx="151" cy="25" r="9" fill="#ffd84d" stroke="#c99a12" stroke-width="2"/>
+        </g>
+        <g id="casing" data-anatomy="casing">
+          <rect x="54" y="66" width="14" height="44" rx="7" fill="#322472"/><rect x="190" y="66" width="14" height="44" rx="7" fill="#322472"/>
+          <path d="M88 48h82c19 0 28 10 28 29v52c0 19-9 29-28 29H88c-19 0-28-10-28-29V77c0-19 9-29 28-29Z" fill="url(#casco)"/>
+        </g>
+        <path id="screen" d="M88 62h82c12 0 16 6 16 17v48c0 11-4 17-16 17H88c-12 0-16-6-16-17V79c0-11 4-17 16-17Z" fill="url(#tela)" stroke="#231860" stroke-width="3"/>
+        <g id="face-normal">
+          <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.34;.64;.9" values="1;0;0;1"/>
+          <rect x="94" y="82" width="18" height="27" rx="7" fill="#47f0e0"/><rect x="146" y="82" width="18" height="27" rx="7" fill="#47f0e0"/>
+          <path d="M112 119v4h8v6h18v-6h8v-4" fill="none" stroke="#47f0e0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        </g>
+        <g id="face-xray" opacity="0">
+          <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.34;.37;.4;.43;.46;.49;.52;.55;.58;.61;.64" values="0;1;.25;1;.25;1;.25;1;.25;1;.25;0"/>
+          <path d="M88 63h82c12 0 15 6 15 16v48c0 11-4 16-15 16H88c-12 0-15-6-15-16V79c0-11 4-16 15-16Z" fill="#dffcff"/>
+          <path d="M129 68c28 0 40 16 40 34 0 12-6 17-13 20v14h-54v-14c-7-3-13-8-13-20 0-18 12-34 40-34Z" fill="#0e1e30"/>
+          <circle cx="112" cy="102" r="11" fill="#dffcff"/><circle cx="146" cy="102" r="11" fill="#dffcff"/><path d="M129 110l-5 9h10Z" fill="#dffcff"/>
+          <path d="M112 126h34M117 122v10M125 122v10M133 122v10M141 122v10" stroke="#dffcff" stroke-width="2.6"/>
+        </g>
+        <g id="face-dizzy" opacity="0" fill="none" stroke="#47f0e0" stroke-width="4" stroke-linecap="round">
+          <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.64;.9" values="0;1;0"/>
+          <path d="M103 95a3 3 0 1 1 3 3a7 7 0 1 1-7-7a11 11 0 1 1-10 11M155 95a3 3 0 1 1 3 3a7 7 0 1 1-7-7a11 11 0 1 1-10 11"/>
+          <path d="M114 126q8-7 15 0t15 0"/>
+        </g>
+      </g>
+    </g>
+    <g id="tail" data-anatomy="tail">
+      <path fill="none" stroke="#241a52" stroke-width="6" stroke-linecap="round" d="M150 196C182 214 200 204 196 188C193 174 206 166 216 170">
+        <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.3;.64;.72;1" values="M150 196C182 214 200 204 196 188C193 174 206 166 216 170;M150 196C182 214 200 204 196 188C193 174 206 166 216 170;M150 196C240 230 260 70 178 28C172 24 174 26 168 25;M150 196C240 230 260 70 178 28C172 24 174 26 168 25;M150 196C182 214 200 204 196 188C193 174 206 166 216 170;M150 196C182 214 200 204 196 188C193 174 206 166 216 170"/>
+      </path>
+      <g id="plug">
+        <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.3;.64;.72;1" values="212 162;212 162;160 17;160 17;212 162;212 162"/>
+        <rect width="16" height="17" rx="4" fill="#ff5fa2"/>
+      </g>
+    </g>
+    <!-- The arm stretches to carry the plug up to the antenna. -->
+    <g id="arm-right" data-anatomy="arm-right">
+      <path fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round" d="M155 162C170 168 178 180 180 192">
+        <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.3;.64;.74;.86;1" values="M155 162C170 168 178 180 180 192;M155 162C180 166 204 172 218 176;M155 162C214 160 228 70 184 36;M155 162C214 160 228 70 184 36;M155 162C180 176 190 180 196 190;M155 162C170 168 178 180 180 192;M155 162C170 168 178 180 180 192"/>
+      </path>
+      <circle r="12" fill="url(#mao)">
+        <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.3;.64;.74;.86;1" values="180 196;221 178;180 33;180 33;198 194;180 196;180 196"/>
+      </circle>
+    </g>
+    <g id="bolts" opacity="0" fill="none" stroke="#ffd84d" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+      <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.34;.37;.4;.43;.46;.49;.52;.55;.58;.61;.64" values="0;1;.2;1;.2;1;.2;1;.2;1;.2;0"/>
+      <path d="M186 20l14-8-4 12 16-4M120 30l-16-6 6 12-18 2M196 48l16 6-12 4 12 10M52 96l-18-8 6 14-18 2M210 130l18-2-8 12 18 6"/>
+    </g>
+  </g>
+  </g>
+    <g id="smoke" data-anatomy="smoke" fill="#9aa0b4" opacity="0">
+      <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.68;.92" values="0;1;0"/>
+      <circle cx="166" cy="34" r="6"><animate attributeName="cy" dur="0.8s" repeatCount="indefinite" values="38;12"/><animate attributeName="opacity" dur="0.8s" repeatCount="indefinite" values=".9;0"/></circle>
+      <circle cx="178" cy="30" r="4"><animate attributeName="cy" dur="0.8s" begin="-0.4s" repeatCount="indefinite" values="36;10"/><animate attributeName="opacity" dur="0.8s" begin="-0.4s" repeatCount="indefinite" values=".9;0"/></circle>
+    </g>
+  </g>
+</svg>

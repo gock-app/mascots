@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Lag front idle — anatomical layers</title>
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a5f3d8"/><stop offset="1" stop-color="#4cc4a6"/></linearGradient>
+    <radialGradient id="shellfill" cx=".35" cy=".3" r=".8"><stop stop-color="#a98bf5"/><stop offset=".6" stop-color="#7657d0"/><stop offset="1" stop-color="#4f37a0"/></radialGradient>
+    <clipPath id="eyeclip"><circle r="17"/></clipPath>
+  </defs>
+  <g id="lag" data-anatomy="lag" transform="scale(2)" stroke="#20123c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse id="shadow" cx="126" cy="223" rx="96" ry="8" fill="#000" opacity=".16" stroke="none"/>
+    <g id="trail" data-anatomy="trail" fill="#5ff0ff" stroke="none">
+      <rect x="6" y="214" width="9" height="9" rx="2" opacity=".85"><animate attributeName="opacity" dur="2s" repeatCount="indefinite" values=".9;.25;.9"/></rect>
+      <rect x="19" y="219" width="6" height="6" rx="1.5" opacity=".55"><animate attributeName="opacity" dur="2s" begin="-.6s" repeatCount="indefinite" values=".9;.2;.9"/></rect>
+      <rect x="2" y="203" width="5" height="5" rx="1" opacity=".35"><animate attributeName="opacity" dur="2s" begin="-1.2s" repeatCount="indefinite" values=".7;.1;.7"/></rect>
+    </g>
+    <g id="body" data-anatomy="body">
+      <path d="M30 218C48 206 80 194 118 194L130 194C158 194 152 156 160 130C164 102 208 100 215 128C221 154 210 176 218 196C230 204 230 218 212 222L52 223C38 223 24 223 30 218Z" fill="url(#skin)"/>
+      <path d="M52 214C100 208 170 212 214 213" fill="none" stroke="#2f9c85" stroke-width="3"/>
+      <path d="M168 122C170 110 182 106 192 108" fill="none" stroke="#e4fff5" stroke-width="5"/>
+    </g>
+    <g id="eye-stalk-left" data-anatomy="eye-stalk-left">
+      <animateTransform attributeName="transform" type="rotate" dur="10s" repeatCount="indefinite" keyTimes="0;.1;.2;.28;.36;.42;.48;.62;.66;.72;.82;.9;1" values="0 173 112;-7 173 112;3 173 112;-9 173 112;-9 173 112;-5 173 112;-5 173 112;-4 173 112;6 173 112;-4 173 112;0 173 112;-12 173 112;0 173 112"/>
+      <path d="M173 112C168 96 160 90 156 72" fill="none" stroke-width="15"/>
+      <path d="M173 112C168 96 160 90 156 72" fill="none" stroke="#7fe0c3" stroke-width="8"/>
+      <g id="eye-left" transform="translate(155 66)">
+        <circle r="17" fill="#fff"/>
+        <g id="pupil-left">
+          <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" keyTimes="0;.14;.18;.28;.42;.46;.62;.66;.82;1" values="0 0;0 0;-6 0;0 2;0 2;-8 6;-8 6;0 -4;0 0;0 0"/>
+          <circle cx="2" cy="3" r="8" fill="#20123c" stroke="none"/><circle cx="5" cy="0" r="3" fill="#fff" stroke="none"/>
+        </g>
+        <g clip-path="url(#eyeclip)"><g id="lid-left" transform="translate(0 -3)">
+          <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" keyTimes="0;.08;.1;.12;.26;.34;.4;.42;.62;.66;.78;.86;.9;.94;1" values="0 -3;0 -3;0 18;0 -3;0 4;0 15;0 15;0 -17;0 -17;0 -12;0 -8;0 4;0 18;0 -3;0 -3"/>
+          <rect x="-20" y="-40" width="40" height="40" fill="#63d3b5" stroke="none"/><path d="M-20 0H20" fill="none"/>
+        </g></g>
+        <circle r="17" fill="none"/>
+      </g>
+    </g>
+    <g id="eye-stalk-right" data-anatomy="eye-stalk-right">
+      <animateTransform attributeName="transform" type="rotate" dur="10s" repeatCount="indefinite" keyTimes="0;.12;.22;.3;.36;.42;.48;.62;.66;.72;.82;.9;1" values="0 197 111;6 197 111;-3 197 111;18 197 111;18 197 111;-12 197 111;-12 197 111;-11 197 111;-4 197 111;5 197 111;0 197 111;12 197 111;0 197 111"/>
+      <path d="M197 111C202 94 212 88 214 68" fill="none" stroke-width="15"/>
+      <path d="M197 111C202 94 212 88 214 68" fill="none" stroke="#7fe0c3" stroke-width="8"/>
+      <g id="eye-right" transform="translate(215 61)">
+        <circle r="17" fill="#fff"/>
+        <g id="pupil-right">
+          <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" keyTimes="0;.14;.18;.28;.42;.46;.62;.66;.82;1" values="0 0;0 0;-6 0;0 2;0 2;-9 6;-9 6;0 -4;0 0;0 0"/>
+          <circle cx="2" cy="3" r="8" fill="#20123c" stroke="none"/><circle cx="5" cy="0" r="3" fill="#fff" stroke="none"/>
+        </g>
+        <g clip-path="url(#eyeclip)"><g id="lid-right" transform="translate(0 -3)">
+          <animateTransform attributeName="transform" type="translate" dur="10s" repeatCount="indefinite" keyTimes="0;.08;.1;.12;.26;.34;.4;.42;.62;.66;.78;.86;.9;.94;1" values="0 -3;0 -3;0 18;0 -3;0 8;0 18;0 18;0 -17;0 -17;0 -12;0 -8;0 4;0 18;0 -3;0 -3"/>
+          <rect x="-20" y="-40" width="40" height="40" fill="#63d3b5" stroke="none"/><path d="M-20 0H20" fill="none"/>
+        </g></g>
+        <circle r="17" fill="none"/>
+      </g>
+    </g>
+    <g id="face" data-anatomy="face">
+      <ellipse cx="173" cy="148" rx="8" ry="5" fill="#ff7eb6" opacity=".8" stroke="none"/>
+      <ellipse cx="208" cy="147" rx="7" ry="5" fill="#ff7eb6" opacity=".8" stroke="none"/>
+      <path id="mouth" d="M180 153Q191 160 202 152" fill="none">
+        <animate attributeName="d" dur="10s" repeatCount="indefinite" keyTimes="0;.26;.36;.41;.43;.6;.63;.68;.8;.86;1" values="M180 153Q191 160 202 152;M180 153Q191 160 202 152;M184 155Q191 157 198 155;M184 155Q191 157 198 155;M186 156Q191 146 196 156;M186 156Q191 146 196 156;M180 153Q191 160 202 152;M176 149Q191 176 206 148;M176 149Q191 176 206 148;M180 153Q191 160 202 152;M180 153Q191 160 202 152"/>
+      </path>
+    </g>
+    <g id="shell" data-anatomy="shell">
+      <animateTransform attributeName="transform" type="rotate" dur="10s" repeatCount="indefinite" keyTimes="0;.48;.5;.52;.54;.56;.58;.6;1" values="0 100 206;0 100 206;-7 100 206;6 100 206;-7 100 206;6 100 206;-4 100 206;0 100 206;0 100 206"/>
+      <circle cx="100" cy="142" r="64" fill="url(#shellfill)"/>
+      <path d="M56 116C66 96 84 84 108 84" fill="none" stroke="#d9ccff" stroke-width="7"/>
+      <path d="M101 142C110 137 116 150 106 156C92 164 78 150 84 137C92 119 122 121 126 143C130 169 104 188 80 178C56 166 52 130 76 112" fill="none" stroke="#3a2680" stroke-width="6"/>
+      <g id="loading" data-anatomy="loading" stroke-width="2.5">
+        <circle cx="100" cy="92" r="6" fill="#5ff0ff"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.03;.62;.76" values="#3d2b73;#5ff0ff;#8dffa8;#3d2b73"/></circle>
+        <circle cx="135" cy="107" r="6" fill="#5ff0ff"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.07;.62;.76" values="#3d2b73;#5ff0ff;#8dffa8;#3d2b73"/></circle>
+        <circle cx="150" cy="142" r="6" fill="#5ff0ff"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.12;.62;.76" values="#3d2b73;#5ff0ff;#8dffa8;#3d2b73"/></circle>
+        <circle cx="135" cy="177" r="6" fill="#5ff0ff"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.17;.62;.76" values="#3d2b73;#5ff0ff;#8dffa8;#3d2b73"/></circle>
+        <circle cx="100" cy="192" r="6" fill="#5ff0ff"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.22;.62;.76" values="#3d2b73;#5ff0ff;#8dffa8;#3d2b73"/></circle>
+        <circle cx="65" cy="177" r="6" fill="#3d2b73"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.28;.62;.76" values="#3d2b73;#5ff0ff;#8dffa8;#3d2b73"/></circle>
+        <circle cx="50" cy="142" r="6" fill="#3d2b73"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.34;.38;.42;.45;.48;.51;.54;.57;.62;.76" values="#3d2b73;#ff5c7a;#3d2b73;#ff5c7a;#3d2b73;#ff5c7a;#3d2b73;#ff5c7a;#3d2b73;#8dffa8;#3d2b73"/></circle>
+        <circle cx="65" cy="107" r="6" fill="#3d2b73"><animate attributeName="fill" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.62;.76" values="#3d2b73;#8dffa8;#3d2b73"/></circle>
+      </g>
+    </g>
+    <g id="fx" data-anatomy="fx">
+      <g fill="#ffe66d" stroke-width="2.5" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;.61;.63;.72;.76;1" values="0;0;1;1;0;0"/>
+        <path d="M30 70l5 14 14 5-14 5-5 14-5-14-14-5 14-5ZM120 46l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM22 140l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+      </g>
+      <g fill="none" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" dur="10s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.42;.5" values="0;1;0"/>
+        <path d="M238 100l8-12M243 118l13-4M126 40l-6-13"/>
+      </g>
+    </g>
+  </g>
+</svg>

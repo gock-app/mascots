@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bitto coffee — anatomical layers</title>
+  <defs>
+    <linearGradient id="casco" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#8b7cf0"/><stop offset=".55" stop-color="#5a48c4"/><stop offset="1" stop-color="#322472"/></linearGradient>
+    <radialGradient id="tela" cx=".45" cy=".4" r=".75"><stop stop-color="#1d3b52"/><stop offset=".7" stop-color="#0e1e30"/><stop offset="1" stop-color="#070f1b"/></radialGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#5a4bb8"/><stop offset="1" stop-color="#2a1e63"/></linearGradient>
+    <radialGradient id="mao" cx=".38" cy=".32" r=".75"><stop stop-color="#e9fffd"/><stop offset=".65" stop-color="#8fe6e0"/><stop offset="1" stop-color="#3c9ea8"/></radialGradient>
+  </defs>
+  <g id="bitto" data-anatomy="bitto" transform="scale(2)">
+  <g id="caffeine">
+    <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.56;.585;.61;.635;.66;.685;.71;.735;.76;.785;.81;.835;.86;.885;.91" values="0 0;-4 0;4 -2;-4 0;5 -1;-5 0;4 -3;-4 0;4 -1;-5 0;5 -2;-4 0;4 -1;-3 0;3 0;0 0"/>
+  <g id="pose" data-anatomy="pose">
+    <g id="tail" data-anatomy="tail">
+      <animateTransform attributeName="transform" type="rotate" dur="0.2s" repeatCount="indefinite" values="-3 150 196;5 150 196;-3 150 196"/>
+      <path d="M150 196C182 214 200 204 196 188C193 174 206 166 216 170" fill="none" stroke="#241a52" stroke-width="6" stroke-linecap="round"/>
+      <rect x="212" y="162" width="16" height="17" rx="4" fill="#ff5fa2"/><path d="M228 166h8M228 175h8" stroke="#c9d2e8" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+    <g id="leg-left" data-anatomy="leg-left"><path d="M108 196h18v26h-18Z" fill="#2a1e63"/><path d="M104 217c10-4 22-2 23 7v10c0 2-2 3-4 3h-26c-5 0-6-6-3-10 2-4 6-8 10-10Z" fill="#ff5fa2"/></g>
+    <g id="leg-right" data-anatomy="leg-right"><path d="M132 196h18v26h-18Z" fill="#2a1e63"/><path d="M154 217c-10-4-22-2-23 7v10c0 2 2 3 4 3h26c5 0 6-6 3-10-2-4-6-8-10-10Z" fill="#ff5fa2"/></g>
+    <g id="torso" data-anatomy="torso">
+      <path d="M108 150h42c8 0 12 6 13 14l4 32c1 9-5 14-14 14h-48c-9 0-15-5-14-14l4-32c1-8 5-14 13-14Z" fill="url(#corpo)"/>
+      <rect x="113" y="171" width="32" height="20" rx="5" fill="#0e1e30"/>
+      <circle cx="120" cy="181" r="3.2" fill="#47f0e0"/><circle cx="129" cy="181" r="3.2" fill="#ffd84d"/><circle cx="138" cy="181" r="3.2" fill="#ff5fa2"/>
+    </g>
+    <g id="head" data-anatomy="head">
+      <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.14;.24;.46;.54;1" values="0 129 152;0 129 152;-9 129 152;-11 129 152;0 129 152;0 129 152"/>
+      <g id="antenna" data-anatomy="antenna">
+        <animateTransform attributeName="transform" type="rotate" dur="0.25s" repeatCount="indefinite" values="-6 132 50;8 132 50;-6 132 50"/>
+        <path d="M132 50C132 40 138 32 148 27" fill="none" stroke="#322472" stroke-width="5" stroke-linecap="round"/><circle cx="151" cy="25" r="9" fill="#ffd84d" stroke="#c99a12" stroke-width="2"/>
+      </g>
+      <g id="casing" data-anatomy="casing">
+        <rect x="54" y="66" width="14" height="44" rx="7" fill="#322472"/><rect x="190" y="66" width="14" height="44" rx="7" fill="#322472"/>
+        <path d="M88 48h82c19 0 28 10 28 29v52c0 19-9 29-28 29H88c-19 0-28-10-28-29V77c0-19 9-29 28-29Z" fill="url(#casco)"/>
+      </g>
+      <path id="screen" d="M88 62h82c12 0 16 6 16 17v48c0 11-4 17-16 17H88c-12 0-16-6-16-17V79c0-11 4-17 16-17Z" fill="url(#tela)" stroke="#231860" stroke-width="3"/>
+      <g id="face-normal">
+        <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.22;.92" values="1;0;1"/>
+        <rect x="94" y="82" width="18" height="27" rx="7" fill="#47f0e0"/><rect x="146" y="82" width="18" height="27" rx="7" fill="#47f0e0"/>
+        <path d="M112 119v4h8v6h18v-6h8v-4" fill="none" stroke="#47f0e0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <path id="face-sip" opacity="0" d="M94 96q9 9 18 0M146 96q9 9 18 0" fill="none" stroke="#47f0e0" stroke-width="6" stroke-linecap="round">
+        <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.22;.54" values="0;1;0"/>
+      </path>
+      <g id="face-wired" opacity="0">
+        <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.54;.92" values="0;1;0"/>
+        <rect x="90" y="74" width="26" height="42" rx="11" fill="#47f0e0"/><rect x="142" y="74" width="26" height="42" rx="11" fill="#47f0e0"/>
+        <circle cx="99" cy="84" r="5" fill="#e9fffd"/><circle cx="151" cy="84" r="5" fill="#e9fffd"/>
+        <path d="M108 128l7-6 7 6 7-6 7 6 7-6 7 6" fill="none" stroke="#47f0e0" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="arm-left" data-anatomy="arm-left">
+      <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.54;.6;.66;.72;.78;.84;.92;1" values="0 103 162;0 103 162;92 103 162;40 103 162;98 103 162;40 103 162;94 103 162;0 103 162;0 103 162"/>
+      <path d="M103 162C88 168 80 180 78 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"></path>
+      <path d="M78 186c9 0 13 7 12 14-1 8-7 12-13 11-4 0-5-4-4-7-4 3-9 1-9-4 0-8 6-14 14-14Z" fill="url(#mao)"/>
+    </g>
+    <g id="arm-right" data-anatomy="arm-right">
+      <!-- The shoulder stays put while the hand travels to the mouth. -->
+      <path fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round" d="M155 162C172 162 190 166 196 178">
+        <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.24;.46;.56;1" values="M155 162C172 162 190 166 196 178;M155 162C172 162 190 166 196 178;M155 162C190 150 186 128 162 138;M155 162C190 148 184 122 160 134;M155 162C172 162 190 166 196 178;M155 162C172 162 190 166 196 178"/>
+      </path>
+      <g id="mug">
+        <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.24;.46;.56;1" values="185 164;185 164;145 129;142 125;185 164;185 164"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.24;.46;.56;1" values="0;0;-28;-42;0;0"/>
+          <g transform="translate(-180 -198)">
+            <path d="M191 189c9 0 9 14 0 14" fill="none" stroke="#e8ecf8" stroke-width="4"/>
+            <path d="M168 184h24v20c0 5-3 8-8 8h-8c-5 0-8-3-8-8Z" fill="#e8ecf8"/>
+            <path d="M171 188h18" stroke="#7a4a24" stroke-width="4" stroke-linecap="round"/>
+            <path d="M175 179q-5-7 0-13M185 179q5-7 0-13" fill="none" stroke="#b9bfd4" stroke-width="2.6" stroke-linecap="round"><animate attributeName="opacity" dur="0.8s" repeatCount="indefinite" values=".2;1;.2"/></path>
+          </g>
+        </g>
+      </g>
+      <circle r="11" fill="url(#mao)">
+        <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.24;.46;.56;1" values="196 178;196 178;162 138;160 134;196 178;196 178"/>
+      </circle>
+    </g>
+  </g>
+  </g>
+  </g>
+</svg>

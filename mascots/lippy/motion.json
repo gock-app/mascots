@@ -1,0 +1,41 @@
+{
+  "id": "lippy",
+  "name": "Lippy",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 1, "chancePercent": 100 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2000 },
+    "reactions": {
+      "laugh": { "file": "front/reactions/laugh.svg", "durationMs": 3000 },
+      "chew_gum": { "file": "front/reactions/chew_gum.svg", "durationMs": 4600 },
+      "evil_laugh": { "file": "front/reactions/evil_laugh.svg", "durationMs": 4000 }
+    },
+    "on": {
+      "charging": ["chew_gum"],
+      "download-done": ["laugh"],
+      "timer-done": ["laugh"],
+      "countdown-done": ["laugh", "evil_laugh"],
+      "cpu-high": ["evil_laugh"],
+      "click-spam": ["evil_laugh"],
+      "startup": ["laugh"],
+      "wake": ["chew_gum", "laugh"],
+      "trash-emptied": ["evil_laugh"]
+    }
+  },
+  "side": {
+    "still": "side/base/still.png",
+    "idle": "side/base/idle.svg",
+    "talk": { "file": "side/base/talk.svg", "durationMs": 2000 },
+    "reactions": {
+      "laugh": { "file": "side/reactions/laugh.svg", "durationMs": 3000 },
+      "evil_laugh": { "file": "side/reactions/evil_laugh.svg", "durationMs": 4000 }
+    }
+  }
+}

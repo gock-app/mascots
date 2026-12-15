@@ -1,0 +1,34 @@
+{
+  "spontaneous": [
+    "¡Hola! Soy Bitto. No soy un bug. Casi nunca.",
+    "¿Ya probaste apagar y volver a encender?",
+    "Cargando una idea... 99%.",
+    "Mi cable no está conectado a nada. No preguntes cómo funciono.",
+    "¿Un error? Yo no fui. Quizás.",
+    "¿Guardaste el archivo? Mi antena está preocupada.",
+    "Vi un punto y coma fuera de lugar. Es broma. O no.",
+    "Reiniciar arregla casi todo. Dormir también.",
+    "Tienes 37 pestañas abiertas. Las conté dos veces.",
+    "En mi pantalla funciona.",
+    "Hora de beber agua. Yo no puedo, bebe por mí.",
+    "Compilando una sonrisa... lista.",
+    "Parpadeé. Si te lo perdiste, culpa de la tasa de refresco.",
+    "Haz una copia de seguridad. Y luego otra de la copia.",
+    "Si me necesitas, estoy en la esquina fingiendo que proceso cosas."
+  ],
+  "on": {
+    "battery-low": ["Batería baja. Avisé. Nadie lee los avisos.", "Estoy al 5%. Guarda todo antes de mi último suspiro."],
+    "charging": ["¡Energía! Ahora puedo volver a fingir que proceso cosas.", "Enchufado. Siento cada electrón."],
+    "unplugged": ["¡Eh! ¿Quién tiró del cable? ¡Lo estaba usando!", "Sin cable. Ahora vivo de batería y fe."],
+    "download-done": ["Descarga terminada. No toqué nada. Lo prometo.", "¡Llegó un archivo nuevo! Espero que no sea un .exe sospechoso."],
+    "cpu-high": ["Mi procesador está sudando bits. ¿Qué lo está cargando?", "CPU al máximo. No fue culpa mía. Quizás."],
+    "timer-done": ["¡Se acabó el tiempo! Haz algo que no sea mirarme.", "¡Ding! Terminó el temporizador. Justo iba a decirlo."],
+    "countdown-done": ["La cuenta llegó a cero. Sin explosiones, por desgracia.", "¡Cero! Puedes celebrar. Yo ya empecé."],
+    "mood:dance": ["Esa canción tiene buen bitrate. Mis píxeles no resisten.", "Sin pedir permiso: voy a bailar."],
+    "mood:sleep": ["Modo suspensión activado. Zzz... sin soñar con punto y coma.", "Si me necesitas, mueve el ratón. Con suavidad."],
+    "click-spam": ["¡Clic, clic, clic! No soy el botón de un ascensor.", "¡Para! Mis píxeles solo aguantan el primer clic."],
+    "startup": ["¡Buenos días! Ya lo apagué y lo volví a encender. Por si acaso.", "Estoy en línea. No preguntes cómo."],
+    "wake": ["¡Volviste! Solo estaba desfragmentando. En serio.", "Uy, desperté. ¿Cuánto me perdí?"],
+    "trash-emptied": ["Papelera vacía. Si falta algo, la culpa es del clic.", "Adiós, archivos. Bonito mientras duró el espacio."]
+  }
+}

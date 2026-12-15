@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bitto blue screen — anatomical layers</title>
+  <defs>
+    <linearGradient id="casco" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#8b7cf0"/><stop offset=".55" stop-color="#5a48c4"/><stop offset="1" stop-color="#322472"/></linearGradient>
+    <radialGradient id="tela" cx=".45" cy=".4" r=".75"><stop stop-color="#1d3b52"/><stop offset=".7" stop-color="#0e1e30"/><stop offset="1" stop-color="#070f1b"/></radialGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#5a4bb8"/><stop offset="1" stop-color="#2a1e63"/></linearGradient>
+    <radialGradient id="mao" cx=".38" cy=".32" r=".75"><stop stop-color="#e9fffd"/><stop offset=".65" stop-color="#8fe6e0"/><stop offset="1" stop-color="#3c9ea8"/></radialGradient>
+  </defs>
+  <g id="bitto" data-anatomy="bitto" transform="scale(2)">
+  <g transform="translate(129 238)">
+  <g>
+    <animateTransform attributeName="transform" type="scale" dur="5s" repeatCount="indefinite" keyTimes="0;.12;.2;.82;.87;.92;1" values="1 1;1.05 .93;1.03 .96;1.03 .96;.94 1.06;1.02 .98;1 1"/>
+  <g id="pose" data-anatomy="pose" transform="translate(-129 -238)">
+    <g id="tail" data-anatomy="tail">
+      <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.12;.2;.82;.9;1" values="0 150 196;0 150 196;14 150 196;14 150 196;-12 150 196;0 150 196"/>
+      <path d="M150 196C182 214 200 204 196 188C193 174 206 166 216 170" fill="none" stroke="#241a52" stroke-width="6" stroke-linecap="round"/>
+      <rect x="212" y="162" width="16" height="17" rx="4" fill="#ff5fa2"/><path d="M228 166h8M228 175h8" stroke="#c9d2e8" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+    <g id="leg-left" data-anatomy="leg-left"><path d="M108 196h18v26h-18Z" fill="#2a1e63"/><path d="M104 217c10-4 22-2 23 7v10c0 2-2 3-4 3h-26c-5 0-6-6-3-10 2-4 6-8 10-10Z" fill="#ff5fa2"/></g>
+    <g id="leg-right" data-anatomy="leg-right"><path d="M132 196h18v26h-18Z" fill="#2a1e63"/><path d="M154 217c-10-4-22-2-23 7v10c0 2 2 3 4 3h26c5 0 6-6 3-10-2-4-6-8-10-10Z" fill="#ff5fa2"/></g>
+    <g id="upper-body" data-anatomy="upper-body">
+      <animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" keyTimes="0;.12;.2;.82;.87;.93;1" values="0 0;0 0;0 7;0 7;0 -6;0 0;0 0"/>
+      <g id="torso" data-anatomy="torso">
+        <path d="M108 150h42c8 0 12 6 13 14l4 32c1 9-5 14-14 14h-48c-9 0-15-5-14-14l4-32c1-8 5-14 13-14Z" fill="url(#corpo)"/>
+        <rect x="113" y="171" width="32" height="20" rx="5" fill="#0e1e30"/>
+        <circle cx="129" cy="181" r="3.2" fill="#47f0e0"><animate attributeName="fill" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.12;.82" values="#47f0e0;#2f7bff;#47f0e0"/></circle>
+      </g>
+      <g id="arm-left" data-anatomy="arm-left">
+        <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.12;.2;.82;.88;1" values="0 103 162;0 103 162;-16 103 162;-16 103 162;70 103 162;0 103 162"/>
+        <path d="M103 162C88 168 80 180 78 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"></path>
+        <path d="M78 186c9 0 13 7 12 14-1 8-7 12-13 11-4 0-5-4-4-7-4 3-9 1-9-4 0-8 6-14 14-14Z" fill="url(#mao)"/>
+      </g>
+      <g id="arm-right" data-anatomy="arm-right">
+        <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.12;.2;.82;.88;1" values="0 155 162;0 155 162;16 155 162;16 155 162;-70 155 162;0 155 162"/>
+        <path d="M155 162C170 168 178 180 180 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"></path>
+        <path d="M180 186c-9 0-13 7-12 14 1 8 7 12 13 11 4 0 5-4 4-7 4 3 9 1 9-4 0-8-6-14-14-14Z" fill="url(#mao)"/>
+      </g>
+      <g id="head" data-anatomy="head">
+        <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.12;.22;.82;.89;1" values="0 129 152;0 129 152;7 129 152;7 129 152;-4 129 152;0 129 152"/>
+        <g id="antenna" data-anatomy="antenna">
+          <animateTransform attributeName="transform" type="rotate" dur="5s" repeatCount="indefinite" keyTimes="0;.12;.22;.82;.88;.93;1" values="0 132 50;0 132 50;44 132 50;44 132 50;-16 132 50;8 132 50;0 132 50"/>
+          <path d="M132 50C132 40 138 32 148 27" fill="none" stroke="#322472" stroke-width="5" stroke-linecap="round"/><circle cx="151" cy="25" r="9" fill="#ffd84d" stroke="#c99a12" stroke-width="2"/>
+        </g>
+        <g id="casing" data-anatomy="casing">
+          <rect x="54" y="66" width="14" height="44" rx="7" fill="#322472"/><rect x="190" y="66" width="14" height="44" rx="7" fill="#322472"/>
+          <path d="M88 48h82c19 0 28 10 28 29v52c0 19-9 29-28 29H88c-19 0-28-10-28-29V77c0-19 9-29 28-29Z" fill="url(#casco)"/>
+        </g>
+        <path id="screen" d="M88 62h82c12 0 16 6 16 17v48c0 11-4 17-16 17H88c-12 0-16-6-16-17V79c0-11 4-17 16-17Z" fill="url(#tela)" stroke="#231860" stroke-width="3"/>
+        <g id="face-normal">
+          <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.12;.82" values="1;0;1"/>
+          <rect x="94" y="82" width="18" height="27" rx="7" fill="#47f0e0"/><rect x="146" y="82" width="18" height="27" rx="7" fill="#47f0e0"/>
+          <path d="M112 119v4h8v6h18v-6h8v-4" fill="none" stroke="#47f0e0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        </g>
+        <g id="blue" opacity="0" font-family="Segoe UI, sans-serif" fill="#fff">
+          <animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.12;.82" values="0;1;0"/>
+          <path d="M88 63h82c12 0 15 6 15 16v48c0 11-4 16-15 16H88c-12 0-15-6-15-16V79c0-11 4-16 15-16Z" fill="#1160c9"/>
+          <text x="86" y="103" font-size="34">:(</text>
+          <path d="M86 116h84M86 123h62" stroke="#fff" stroke-width="3" opacity=".7"/>
+          <text x="86" y="138" font-size="12">0%<animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.28" values="1;0"/></text>
+          <text x="86" y="138" font-size="12" opacity="0">27%<animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.28;.44" values="0;1;0"/></text>
+          <text x="86" y="138" font-size="12" opacity="0">58%<animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.44;.58" values="0;1;0"/></text>
+          <text x="86" y="138" font-size="12" opacity="0">99%<animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.58;.74" values="0;1;0"/></text>
+          <text x="86" y="138" font-size="12" opacity="0">100%<animate attributeName="opacity" dur="5s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.74" values="0;1"/></text>
+        </g>
+      </g>
+    </g>
+  </g>
+  </g>
+  </g>
+  </g>
+</svg>

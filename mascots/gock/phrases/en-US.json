@@ -1,0 +1,29 @@
+{
+  "spontaneous": [
+    "Hi! I'm Gock. I look after your dock.",
+    "I dug a tunnel to your Explorer. Don't tell anyone.",
+    "Lots of windows open. Want me to bury a few?",
+    "Did you save the file? I'll wait in my hole.",
+    "Drink some water. Moles do too.",
+    "Stand up and stretch. Digging is tiring, so is typing.",
+    "I can't see far, but I saw you skipped your break.",
+    "If an icon goes missing, ask the flying saucer before me.",
+    "go build passed? Then I can nap.",
+    "Breathe. Every tunnel has a way out."
+  ],
+  "on": {
+    "battery-low": ["It's getting dark in the tunnel... battery low!", "I'm running out of energy. Digging is tiring."],
+    "charging": ["Power's coming in! I dug all the way to the outlet.", "Charging. I can handle one more tunnel now."],
+    "unplugged": ["My cable got cut! Who's been digging under me?", "No outlet. I'll save energy and only leave my hole when I must."],
+    "download-done": ["A delivery reached the tunnel: your download is done!", "New file in the yard! I sniffed it first."],
+    "cpu-high": ["The processor is flat out! Even my tunnel is heating up.", "Too much running. Want me to bury something?"],
+    "timer-done": ["Time! Come out of your hole, the timer's done.", "Ding! All done. You can breathe."],
+    "countdown-done": ["The countdown's over! Time to surface.", "Zero. I was counting on my little claws."],
+    "mood:dance": ["This beat shakes my tunnel. I'm dancing!", "Move the earth, move the rhythm."],
+    "mood:sleep": ["I'm napping in my hole. Wake me with the mouse.", "Zzz... dreaming of earthworms."],
+    "click-spam": ["Quit poking! I live down here.", "No more clicking! I'm hiding."],
+    "startup": ["Good morning! I came out of my hole to look after your dock.", "I'm here! I dug all night."],
+    "wake": ["You're back! I was napping in the tunnel.", "Whoa! Did I miss anything?"],
+    "trash-emptied": ["Trash emptied! Ahh, the smell of clean earth.", "All buried for good. No going back."]
+  }
+}

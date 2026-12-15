@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Gock front angry — anatomical layers</title>
+  <g id="gock" data-anatomy="gock" transform="translate(81 27) scale(3.5)">
+    <g id="foot-left" data-anatomy="foot-left"><rect x="21" y="118" width="24" height="14" rx="7" fill="#0090B8"/></g>
+    <g id="foot-right" data-anatomy="foot-right"><animateTransform attributeName="transform" type="translate" dur=".75s" repeatCount="indefinite" values="0 0;0 -9;0 0;0 0" keyTimes="0;.3;.45;1"/><rect x="55" y="118" width="24" height="14" rx="7" fill="#0090B8"/></g>
+    <g id="shaker"><animateTransform attributeName="transform" type="translate" dur=".18s" repeatCount="indefinite" values="0 0;1.4 0;0 0;-1.4 0;0 0"/>
+      <g id="ear-left" data-anatomy="ear-left" transform="rotate(-14 27 21)"><circle cx="20" cy="13" r="13" fill="#00BFE6"/></g>
+      <g id="ear-right" data-anatomy="ear-right" transform="rotate(14 73 21)"><circle cx="80" cy="13" r="13" fill="#00BFE6"/></g>
+      <path id="body" data-anatomy="body" d="M11 60C6 29 22 5 50 5S94 29 89 60C86 80 93 90 91 104C89 119 73 125 50 125S11 119 9 104C7 90 14 80 11 60Z" fill="#00BFE6"/>
+      <g id="eyes" fill="#0A1232"><ellipse cx="36" cy="35" rx="6.5" ry="6"/><ellipse cx="64" cy="35" rx="6.5" ry="6"/></g>
+      <g id="brows" stroke="#0A1232" stroke-width="4.5" stroke-linecap="round"><path d="M27 21L44 29"/><path d="M73 21L56 29"/></g>
+      <ellipse id="nose" cx="50" cy="42" rx="5" ry="3.5" fill="#0A1232"/>
+      <g id="teeth" fill="#fff"><rect x="42.5" y="45.5" width="7" height="8" rx="2.4"/><rect x="50.5" y="45.5" width="7" height="8" rx="2.4"/></g>
+      <g id="paw-left" data-anatomy="paw-left"><rect x="3" y="80" width="20" height="15" rx="7.5" fill="#0090B8"/></g>
+      <g id="paw-right" data-anatomy="paw-right"><rect x="77" y="80" width="20" height="15" rx="7.5" fill="#0090B8"/></g>
+    </g>
+    <g id="vein" transform="translate(101 12)" fill="none" stroke="#FF5C5C" stroke-width="3" stroke-linecap="round"><g><animateTransform attributeName="transform" type="scale" dur=".5s" repeatCount="indefinite" values="1;1.3;1"/><path d="M-7 -2Q-2 -2 -2 -7M2 -7Q2 -2 7 -2M7 2Q2 2 2 7M-2 7Q-2 2 -7 2"/></g></g>
+  </g>
+</svg>

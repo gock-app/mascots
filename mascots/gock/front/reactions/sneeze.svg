@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Gock front sneeze — anatomical layers</title>
+  <g id="gock" data-anatomy="gock" transform="translate(81 27) scale(3.5)">
+    <g id="foot-left" data-anatomy="foot-left"><rect x="21" y="118" width="24" height="14" rx="7" fill="#0090B8"/></g>
+    <g id="foot-right" data-anatomy="foot-right"><rect x="55" y="118" width="24" height="14" rx="7" fill="#0090B8"/></g>
+    <g transform="translate(50 125)"><g>
+      <animateTransform attributeName="transform" type="scale" dur="4s" repeatCount="indefinite" values="1 1;1 1;.95 1.045;.94 1.05;1.14 .85;1 1;1 1" keyTimes="0;.2;.45;.55;.6;.72;1"/>
+      <g transform="translate(-50 -125)">
+        <g id="ear-left" data-anatomy="ear-left"><circle cx="20" cy="13" r="13" fill="#00BFE6"/></g>
+        <g id="ear-right" data-anatomy="ear-right"><circle cx="80" cy="13" r="13" fill="#00BFE6"/></g>
+        <path id="body" data-anatomy="body" d="M11 60C6 29 22 5 50 5S94 29 89 60C86 80 93 90 91 104C89 119 73 125 50 125S11 119 9 104C7 90 14 80 11 60Z" fill="#00BFE6"/>
+        <g id="face"><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" values="0 0;0 0;0 -4;0 -6;0 7;0 0;0 0" keyTimes="0;.2;.45;.55;.6;.72;1"/>
+          <g id="eyes-open" fill="#0A1232"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" values="1;0;1" keyTimes="0;.4;.75"/><ellipse cx="36" cy="33" rx="6.5" ry="8.5"/><ellipse cx="64" cy="33" rx="6.5" ry="8.5"/></g>
+          <g id="eyes-shut" fill="none" stroke="#0A1232" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;.4;.75"/><path d="M30 28L42 34L30 40"/><path d="M70 28L58 34L70 40"/></g>
+          <ellipse id="nose" cx="50" cy="42" rx="5" ry="3.5" fill="#0A1232"><animate attributeName="rx" dur="4s" repeatCount="indefinite" values="5;5;6.5;5;6.5;7;5;5" keyTimes="0;.2;.28;.36;.45;.57;.66;1"/></ellipse>
+          <g id="teeth" fill="#fff"><rect x="42.5" y="45.5" width="7" height="8" rx="2.4"/><rect x="50.5" y="45.5" width="7" height="8" rx="2.4"/></g>
+        </g>
+        <g id="paw-left" data-anatomy="paw-left"><rect x="5" y="68" width="20" height="15" rx="7.5" fill="#0090B8"/></g>
+        <g id="paw-right" data-anatomy="paw-right"><rect x="75" y="68" width="20" height="15" rx="7.5" fill="#0090B8"/></g>
+      </g>
+    </g></g>
+    <g id="puff" fill="#CDEFFA" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0;.59;.62;.8;1"/>
+      <g transform="translate(50 60)"><g><animateTransform attributeName="transform" type="scale" dur="4s" repeatCount="indefinite" values=".2;.2;1.5;1.5" keyTimes="0;.59;.8;1"/><circle cx="-26" cy="14" r="5"/><circle cx="-12" cy="24" r="3.5"/><circle cx="2" cy="28" r="5"/><circle cx="16" cy="22" r="3"/><circle cx="28" cy="12" r="5"/><circle cx="-36" cy="2" r="3"/><circle cx="38" cy="0" r="3"/></g></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "id": "gock",
+      "name": "Gock",
+      "version": "1.0.0"
+    },
+    {
+      "id": "bitto",
+      "name": "Bitto",
+      "version": "1.0.0"
+    },
+    {
+      "id": "lippy",
+      "name": "Lippy",
+      "version": "1.0.0"
+    },
+    {
+      "id": "lag",
+      "name": "Lag",
+      "version": "1.0.0"
+    }
+  ]
+}

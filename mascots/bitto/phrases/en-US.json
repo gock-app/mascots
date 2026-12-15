@@ -1,0 +1,34 @@
+{
+  "spontaneous": [
+    "Hi! I'm Bitto. I'm not a bug. Hardly ever.",
+    "Have you tried turning it off and on again?",
+    "Loading an idea... 99%.",
+    "My cable isn't plugged into anything. Don't ask how I work.",
+    "An error? Wasn't me. Maybe.",
+    "Did you save the file? My antenna is worried.",
+    "I saw a misplaced semicolon. Kidding. Or not.",
+    "A restart fixes almost everything. So does sleep.",
+    "You have 37 tabs open. I counted twice.",
+    "It works on my screen.",
+    "Time to drink water. I can't, so drink it for me.",
+    "Compiling a smile... done.",
+    "I blinked. If you missed it, blame the refresh rate.",
+    "Make a backup. Then back up the backup.",
+    "If you need me, I'm in the corner pretending to process things."
+  ],
+  "on": {
+    "battery-low": ["Low battery. I warned you. Nobody reads the warning.", "I'm at 5%. Save everything before my last breath."],
+    "charging": ["Power! Now I can go back to pretending I process things.", "Plugged in. I can feel every electron."],
+    "unplugged": ["Hey, who pulled the cable? I was using that!", "Cable out. Now I live on battery and faith."],
+    "download-done": ["Download finished. I didn't touch anything. Promise.", "New file arrived! Hope it's not a suspicious .exe."],
+    "cpu-high": ["My processor is sweating bits. What's weighing it down?", "CPU maxed out. Not my fault. Maybe."],
+    "timer-done": ["Time's up! Go do something that isn't staring at me.", "Ding! Timer's done. I was just about to say so."],
+    "countdown-done": ["The countdown hit zero. No explosions, sadly.", "Zero! You may celebrate. I already started."],
+    "mood:dance": ["That track has a great bitrate. My pixels can't resist.", "Not asking permission: I'm dancing."],
+    "mood:sleep": ["Sleep mode on. Zzz... no dreaming of semicolons.", "If you need me, move the mouse. Gently."],
+    "click-spam": ["Click, click, click! I'm not an elevator button.", "Stop! My pixels can only handle the first click."],
+    "startup": ["Good morning! I already turned it off and on again. Just in case.", "I'm online. Don't ask how."],
+    "wake": ["You're back! I was just defragmenting. Seriously.", "Whoa, I'm awake. How long was I out?"],
+    "trash-emptied": ["Trash emptied. If something's missing, blame the click.", "Goodbye, files. It was nice while the disk space lasted."]
+  }
+}

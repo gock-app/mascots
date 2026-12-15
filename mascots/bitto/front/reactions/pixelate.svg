@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bitto pixelate — anatomical layers</title>
+  <defs>
+    <linearGradient id="casco" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#8b7cf0"/><stop offset=".55" stop-color="#5a48c4"/><stop offset="1" stop-color="#322472"/></linearGradient>
+    <radialGradient id="tela" cx=".45" cy=".4" r=".75"><stop stop-color="#1d3b52"/><stop offset=".7" stop-color="#0e1e30"/><stop offset="1" stop-color="#070f1b"/></radialGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#5a4bb8"/><stop offset="1" stop-color="#2a1e63"/></linearGradient>
+    <radialGradient id="mao" cx=".38" cy=".32" r=".75"><stop stop-color="#e9fffd"/><stop offset=".65" stop-color="#8fe6e0"/><stop offset="1" stop-color="#3c9ea8"/></radialGradient>
+    <!-- Each dashed line hides every other square of one row; the pair covers the row. -->
+    <mask id="pix" maskUnits="userSpaceOnUse" x="-20" y="-20" width="300" height="300">
+      <rect x="-20" y="-20" width="300" height="300" fill="#fff"/>
+      <g stroke="#000" stroke-width="26" stroke-dasharray="24.8 23.2" stroke-dashoffset=".4">
+        <path d="M32 28h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.12;.872" values="0;1;0"/></path>
+        <path d="M56 28h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.135;.887" values="0;1;0"/></path>
+        <path d="M32 52h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.163;.859" values="0;1;0"/></path>
+        <path d="M56 52h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.148;.844" values="0;1;0"/></path>
+        <path d="M32 76h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.176;.816" values="0;1;0"/></path>
+        <path d="M56 76h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.191;.831" values="0;1;0"/></path>
+        <path d="M32 100h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.219;.803" values="0;1;0"/></path>
+        <path d="M56 100h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.204;.788" values="0;1;0"/></path>
+        <path d="M32 124h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.232;.76" values="0;1;0"/></path>
+        <path d="M56 124h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.247;.775" values="0;1;0"/></path>
+        <path d="M32 148h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.275;.747" values="0;1;0"/></path>
+        <path d="M56 148h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.26;.732" values="0;1;0"/></path>
+        <path d="M32 172h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.288;.704" values="0;1;0"/></path>
+        <path d="M56 172h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.303;.719" values="0;1;0"/></path>
+        <path d="M32 196h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.331;.691" values="0;1;0"/></path>
+        <path d="M56 196h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.316;.676" values="0;1;0"/></path>
+        <path d="M32 220h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.344;.648" values="0;1;0"/></path>
+        <path d="M56 220h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.359;.663" values="0;1;0"/></path>
+        <path d="M32 244h216" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.387;.635" values="0;1;0"/></path>
+        <path d="M56 244h192" opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.372;.62" values="0;1;0"/></path>
+      </g>
+    </mask>
+  </defs>
+  <g id="bitto" data-anatomy="bitto" transform="scale(2)">
+  <g mask="url(#pix)">
+  <g id="pose" data-anatomy="pose">
+    <animateTransform attributeName="transform" type="rotate" dur="4s" repeatCount="indefinite" keyTimes="0;.03;.06;.09;.12;.9;.93;.96;1" values="0 129 238;-2 129 238;2 129 238;-2 129 238;0 129 238;0 129 238;-4 129 238;3 129 238;0 129 238"/>
+    <g id="tail" data-anatomy="tail">
+      <path d="M150 196C182 214 200 204 196 188C193 174 206 166 216 170" fill="none" stroke="#241a52" stroke-width="6" stroke-linecap="round"/>
+      <rect x="212" y="162" width="16" height="17" rx="4" fill="#ff5fa2"/><path d="M228 166h8M228 175h8" stroke="#c9d2e8" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+    <g id="leg-left" data-anatomy="leg-left"><path d="M108 196h18v26h-18Z" fill="#2a1e63"/><path d="M104 217c10-4 22-2 23 7v10c0 2-2 3-4 3h-26c-5 0-6-6-3-10 2-4 6-8 10-10Z" fill="#ff5fa2"/></g>
+    <g id="leg-right" data-anatomy="leg-right"><path d="M132 196h18v26h-18Z" fill="#2a1e63"/><path d="M154 217c-10-4-22-2-23 7v10c0 2 2 3 4 3h26c5 0 6-6 3-10-2-4-6-8-10-10Z" fill="#ff5fa2"/></g>
+    <g id="torso" data-anatomy="torso">
+      <path d="M108 150h42c8 0 12 6 13 14l4 32c1 9-5 14-14 14h-48c-9 0-15-5-14-14l4-32c1-8 5-14 13-14Z" fill="url(#corpo)"/>
+      <rect x="113" y="171" width="32" height="20" rx="5" fill="#0e1e30"/>
+      <circle cx="120" cy="181" r="3.2" fill="#47f0e0"/><circle cx="129" cy="181" r="3.2" fill="#ffd84d"/><circle cx="138" cy="181" r="3.2" fill="#ff5fa2"/>
+    </g>
+    <g id="arm-left" data-anatomy="arm-left">
+      <path d="M103 162C88 168 80 180 78 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"/>
+      <path d="M78 186c9 0 13 7 12 14-1 8-7 12-13 11-4 0-5-4-4-7-4 3-9 1-9-4 0-8 6-14 14-14Z" fill="url(#mao)"/>
+    </g>
+    <g id="arm-right" data-anatomy="arm-right">
+      <path d="M155 162C170 168 178 180 180 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"/>
+      <path d="M180 186c-9 0-13 7-12 14 1 8 7 12 13 11 4 0 5-4 4-7 4 3 9 1 9-4 0-8-6-14-14-14Z" fill="url(#mao)"/>
+    </g>
+    <g id="head" data-anatomy="head">
+      <g id="antenna" data-anatomy="antenna"><path d="M132 50C132 40 138 32 148 27" fill="none" stroke="#322472" stroke-width="5" stroke-linecap="round"/><circle cx="151" cy="25" r="9" fill="#ffd84d" stroke="#c99a12" stroke-width="2"/></g>
+      <g id="casing" data-anatomy="casing">
+        <rect x="54" y="66" width="14" height="44" rx="7" fill="#322472"/><rect x="190" y="66" width="14" height="44" rx="7" fill="#322472"/>
+        <path d="M88 48h82c19 0 28 10 28 29v52c0 19-9 29-28 29H88c-19 0-28-10-28-29V77c0-19 9-29 28-29Z" fill="url(#casco)"/>
+      </g>
+      <path id="screen" d="M88 62h82c12 0 16 6 16 17v48c0 11-4 17-16 17H88c-12 0-16-6-16-17V79c0-11 4-17 16-17Z" fill="url(#tela)" stroke="#231860" stroke-width="3"/>
+      <g id="face-normal">
+        <animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.03;.9" values="1;0;1"/>
+        <rect x="94" y="82" width="18" height="27" rx="7" fill="#47f0e0"/><rect x="146" y="82" width="18" height="27" rx="7" fill="#47f0e0"/>
+        <path d="M112 119v4h8v6h18v-6h8v-4" fill="none" stroke="#47f0e0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g id="face-worried" opacity="0">
+        <animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.03;.9" values="0;1;0"/>
+        <rect x="94" y="80" width="18" height="30" rx="8" fill="#47f0e0"/><rect x="146" y="80" width="18" height="30" rx="8" fill="#47f0e0"/>
+        <ellipse cx="129" cy="126" rx="8" ry="7" fill="none" stroke="#47f0e0" stroke-width="5"/>
+      </g>
+    </g>
+  </g>
+  </g>
+    <g id="falling" data-anatomy="falling">
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.12;.82" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.12;.32;.62;.82;1" values="0 0;0 0;-22 208;-22 208;0 0;0 0"/><rect x="144" y="22" width="11" height="11" fill="#ffd84d"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.16;.8" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.16;.36;.62;.8;1" values="0 0;0 0;-30 170;-30 170;0 0;0 0"/><rect x="76" y="56" width="14" height="14" fill="#8b7cf0"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.18;.79" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.18;.39;.62;.79;1" values="0 0;0 0;26 166;26 166;0 0;0 0"/><rect x="172" y="60" width="13" height="13" fill="#5a48c4"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.22;.77" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.22;.4;.62;.77;1" values="0 0;0 0;-10 134;-10 134;0 0;0 0"/><rect x="96" y="90" width="12" height="12" fill="#47f0e0"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.23;.76" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.23;.41;.62;.76;1" values="0 0;0 0;14 140;14 140;0 0;0 0"/><rect x="150" y="96" width="12" height="12" fill="#47f0e0"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.27;.75" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.27;.42;.62;.75;1" values="0 0;0 0;-34 100;-34 100;0 0;0 0"/><rect x="68" y="132" width="14" height="14" fill="#453799"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.29;.73" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.29;.43;.62;.73;1" values="0 0;0 0;30 96;30 96;0 0;0 0"/><rect x="180" y="136" width="13" height="13" fill="#322472"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.3;.72" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.3;.43;.62;.72;1" values="0 0;0 0;-4 54;-4 54;0 0;0 0"/><rect x="116" y="174" width="11" height="11" fill="#5a4bb8"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.32;.7" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.32;.43;.62;.7;1" values="0 0;0 0;18 40;18 40;0 0;0 0"/><rect x="190" y="188" width="10" height="10" fill="#ff5fa2"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.31;.71" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="4s" repeatCount="indefinite" keyTimes="0;.31;.43;.62;.71;1" values="0 0;0 0;-16 36;-16 36;0 0;0 0"/><rect x="74" y="192" width="12" height="12" fill="#8fe6e0"/></g>
+      <g opacity="0"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.36;.66" values="0;1;0"/><rect x="108" y="226" width="14" height="10" fill="#ff5fa2"/><rect x="138" y="228" width="12" height="9" fill="#ff5fa2"/></g>
+    </g>
+  </g>
+</svg>

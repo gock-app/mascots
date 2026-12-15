@@ -1,0 +1,57 @@
+{
+  "id": "bitto",
+  "name": "Bitto",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "variation": { "file": "front/base/idle-variation.svg", "durationMs": 6000 },
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
+    "reactions": {
+      "bluescreen": { "file": "front/reactions/bluescreen.svg", "durationMs": 5000 },
+      "charge": { "file": "front/reactions/charge.svg", "durationMs": 5000 },
+      "clone": { "file": "front/reactions/clone.svg", "durationMs": 4000 },
+      "coffee": { "file": "front/reactions/coffee.svg", "durationMs": 5000 },
+      "crash": { "file": "front/reactions/crash.svg", "durationMs": 5000 },
+      "dance": { "file": "front/reactions/dance.svg", "durationMs": 4000 },
+      "download": { "file": "front/reactions/download.svg", "durationMs": 5000 },
+      "gaming": { "file": "front/reactions/gaming.svg", "durationMs": 8000 },
+      "glitch": { "file": "front/reactions/glitch.svg", "durationMs": 3000 },
+      "idea": { "file": "front/reactions/idea.svg", "durationMs": 3500 },
+      "jump": { "file": "front/reactions/jump.svg", "durationMs": 3000 },
+      "jumprope": { "file": "front/reactions/jumprope.svg", "durationMs": 4000 },
+      "loosehead": { "file": "front/reactions/loosehead.svg", "durationMs": 5000 },
+      "love": { "file": "front/reactions/love.svg", "durationMs": 3500 },
+      "magnifier": { "file": "front/reactions/magnifier.svg", "durationMs": 5000 },
+      "pixelate": { "file": "front/reactions/pixelate.svg", "durationMs": 4000 },
+      "scare": { "file": "front/reactions/scare.svg", "durationMs": 3000 },
+      "sleep": { "file": "front/reactions/sleep.svg", "durationMs": 6000 },
+      "sneeze": { "file": "front/reactions/sneeze.svg", "durationMs": 3500 },
+      "teleport": { "file": "front/reactions/teleport.svg", "durationMs": 4000 },
+      "tvoff": { "file": "front/reactions/tvoff.svg", "durationMs": 5000 },
+      "wave": { "file": "front/reactions/wave.svg", "durationMs": 3000 },
+      "wrongplug": { "file": "front/reactions/wrongplug.svg", "durationMs": 5000 }
+    },
+    "on": {
+      "battery-low": ["wrongplug", "scare", "crash"],
+      "charging": ["charge"],
+      "unplugged": ["wrongplug", "scare"],
+      "download-done": ["download", "jump", "wave"],
+      "cpu-high": ["glitch", "bluescreen", "loosehead"],
+      "timer-done": ["idea", "wave"],
+      "countdown-done": ["jump", "idea"],
+      "mood:dance": ["dance", "jumprope"],
+      "mood:sleep": ["sleep"],
+      "click-spam": ["scare", "loosehead"],
+      "startup": ["wave"],
+      "wake": ["jump", "wave"],
+      "trash-emptied": ["tvoff", "pixelate"]
+    }
+  }
+}
