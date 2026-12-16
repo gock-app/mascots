@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Floppy front love — anatomical layers</title>
+  <defs>
+    <linearGradient id="plastic" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5aa6ff"/><stop offset=".5" stop-color="#2865d8"/><stop offset="1" stop-color="#173d96"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a9b0bf"/><stop offset=".3" stop-color="#f6f8fb"/><stop offset=".7" stop-color="#cfd5e0"/><stop offset="1" stop-color="#8f97a8"/></linearGradient>
+  </defs>
+  <g id="floppy" data-anatomy="floppy" transform="scale(2) translate(128 144) scale(1.15) translate(-128 -118)">
+    <ellipse id="shadow" data-anatomy="shadow" cx="128" cy="198" rx="72" ry="6.5" fill="#000" opacity=".14"/>
+    <g id="upper-body" data-anatomy="upper-body">
+      <animateTransform attributeName="transform" type="translate" dur="1.5s" repeatCount="indefinite" values="0 0;0 -4;0 0"/>
+      <g id="body" data-anatomy="body">
+        <path d="M62 46H180L200 66V184Q200 190 194 190H62Q56 190 56 184V52Q56 46 62 46Z" fill="url(#plastic)" stroke="#14327a" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M180 46L200 66H186Q180 66 180 60Z" fill="#14327a" opacity=".55"/>
+        <rect x="59" y="171" width="11" height="13" rx="2" fill="#0d1f52"/><rect id="tab" data-anatomy="tab" x="60" y="172" width="9" height="6" rx="1.5" fill="#ff9a2e"/>
+      </g>
+      <rect id="media" data-anatomy="media" x="84" y="46" width="88" height="48" rx="3" fill="#251d1a"/>
+      <g id="shutter" data-anatomy="shutter"><rect x="84" y="46" width="88" height="48" rx="3" fill="url(#metal)" stroke="#6c7587" stroke-width="2"/><rect x="142" y="54" width="18" height="32" rx="2.5" fill="#1b2336"/><path d="M92 54H132M92 62H122" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".65"/></g>
+      <g id="label" data-anatomy="label"><rect x="74" y="100" width="112" height="84" rx="5" fill="#fff6dc" stroke="#c9b98f" stroke-width="2"/><path d="M74 105Q74 100 79 100H181Q186 100 186 105V108H74Z" fill="#e8473a"/></g>
+      <g id="face" data-anatomy="face">
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.14;.9;1" values="1;0;1;1"/>
+        <g id="eye-left" data-anatomy="eye-left"><ellipse cx="104" cy="135" rx="11" ry="13" fill="#fff" stroke="#1a2b5f" stroke-width="2.5"/><ellipse cx="106" cy="137" rx="6.5" ry="8.5" fill="#12214d"/><circle cx="104" cy="133" r="2.6" fill="#fff"/></g>
+        <g id="eye-right" data-anatomy="eye-right"><ellipse cx="153" cy="135" rx="12" ry="14" fill="#fff" stroke="#1a2b5f" stroke-width="2.5"/><ellipse cx="151" cy="137" rx="7" ry="9" fill="#12214d"/><circle cx="149" cy="133" r="2.8" fill="#fff"/></g>
+        <path id="mouth" data-anatomy="mouth" d="M108 158Q128 174 150 156" fill="none" stroke="#1a2b5f" stroke-width="4.5" stroke-linecap="round"/>
+      </g>
+      <g id="drawing" data-anatomy="fx" opacity="0">
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.14;.9;1" values="0;1;0;0"/>
+        <g transform="translate(130 144)"><g>
+          <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" keyTimes="0;.55;.6;.65;.7;.75;.8;1" values="1;1;1.09;1;1.09;1;1;1"/>
+          <g transform="translate(-130 -144)">
+            <path pathLength="100" d="M130 176C112 164 90 150 90 132C90 116 116 110 130 126C144 110 170 116 170 132C170 150 148 164 130 176Z" fill="#ff5a6e" fill-opacity="0" stroke="#e8273a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="100" stroke-dashoffset="100">
+              <animate attributeName="stroke-dashoffset" dur="6s" repeatCount="indefinite" keyTimes="0;.14;.46;1" values="100;100;0;0"/>
+              <animate attributeName="fill-opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.54;1" values="0;0;1;1"/>
+            </path>
+            <g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.54;1" values="0;1;1"/>
+              <path d="M110 138Q118 129 126 138M134 138Q142 129 150 138M120 148Q130 157 140 148" fill="none" stroke="#5a0b1c" stroke-width="3.5" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g></g>
+        <g id="pencil" data-anatomy="fx">
+          <animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.47;1" values="1;0;0"/>
+          <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" keyTimes="0;.14;.22;.3;.38;.46;1" values="130 176;130 176;90 134;130 126;170 134;130 176;130 176"/>
+          <path d="M0 0L5 -12L28 -35L35 -28L12 -5Z" fill="#ffd21e" stroke="#7a5200" stroke-width="1.5" stroke-linejoin="round"/><path d="M0 0L5 -12L12 -5Z" fill="#f2c79a"/><path d="M0 0L2 -5L5 -2Z" fill="#333"/>
+        </g>
+      </g>
+    </g>
+    <g id="hearts" data-anatomy="fx" fill="#ff5a6e">
+      <path d="M40 130c-10-7-10-16-4-16q3 0 4 4q1-4 4-4c6 0 6 9-4 16z" opacity="0"><animate attributeName="opacity" dur="2s" repeatCount="indefinite" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="2s" repeatCount="indefinite" values="0 0;-6 -60"/></path>
+      <path d="M216 130c-10-7-10-16-4-16q3 0 4 4q1-4 4-4c6 0 6 9-4 16z" opacity="0"><animate attributeName="opacity" dur="2s" begin="1s" repeatCount="indefinite" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="2s" begin="1s" repeatCount="indefinite" values="0 0;6 -70"/></path>
+    </g>
+  </g>
+</svg>

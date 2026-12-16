@@ -1,0 +1,40 @@
+{
+  "id": "pixoo",
+  "name": "Pixoo",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 4000 },
+    "reactions": {
+      "hop": { "file": "front/reactions/hop.svg", "durationMs": 4400 },
+      "hide": { "file": "front/reactions/hide.svg", "durationMs": 6000 },
+      "sleep": { "file": "front/reactions/sleep.svg", "durationMs": 12000 },
+      "scare": { "file": "front/reactions/scare.svg", "durationMs": 4000 },
+      "glitch": { "file": "front/reactions/glitch.svg", "durationMs": 6000 },
+      "colorshift": { "file": "front/reactions/colorshift.svg", "durationMs": 12000 },
+      "colorshift2": { "file": "front/reactions/colorshift2.svg", "durationMs": 12000 }
+    },
+    "on": {
+      "battery-low": ["scare", "hide"],
+      "charging": ["hop", "colorshift"],
+      "unplugged": ["scare", "hide"],
+      "download-done": ["hop", "colorshift2"],
+      "cpu-high": ["glitch", "scare"],
+      "timer-done": ["hop"],
+      "countdown-done": ["hop", "colorshift"],
+      "mood:dance": ["hop", "colorshift"],
+      "mood:sleep": ["sleep"],
+      "click-spam": ["glitch", "scare", "hide"],
+      "startup": ["hop"],
+      "wake": ["hop", "colorshift"],
+      "trash-emptied": ["hop", "colorshift2"]
+    }
+  }
+}

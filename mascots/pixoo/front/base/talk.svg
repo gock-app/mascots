@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Pixoo front talk — anatomical layers</title>
+  <defs><linearGradient id="block" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fe3ff"/><stop offset=".45" stop-color="#16adff"/><stop offset="1" stop-color="#0a5ce6"/></linearGradient></defs>
+  <g id="pixoo" data-anatomy="pixoo" transform="scale(2) translate(128 140) scale(1.45) translate(-128 -126)">
+    <ellipse id="shadow" data-anatomy="shadow" cx="128" cy="187" rx="64" ry="5" fill="#000" opacity=".14"/>
+    <g id="upper-body" data-anatomy="upper-body">
+      <animateTransform attributeName="transform" type="translate" dur="1s" repeatCount="indefinite" values="0 0;0 -3;0 0;0 -1.5;0 0"/>
+      <g id="body" data-anatomy="body"><rect x="72" y="70" width="112" height="112" rx="10" fill="url(#block)"/><rect x="76" y="74" width="104" height="104" rx="7" fill="none" stroke="#fff" stroke-width="2" opacity=".4"/><path d="M82 84Q84 78 94 78" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".5"/></g>
+      <g id="face" data-anatomy="face">
+        <rect x="80" y="122" width="9" height="9" fill="#ffb3e6" opacity=".85"/><rect x="167" y="122" width="9" height="9" fill="#ffb3e6" opacity=".85"/>
+        <path id="brow-left" data-anatomy="brow-left" d="M87 86L117 80" fill="none" stroke="#0b1f5c" stroke-width="5" stroke-linecap="round"><animate attributeName="d" dur="2s" repeatCount="indefinite" values="M87 86L117 80;M87 82L117 76;M87 86L117 80"/></path>
+        <path id="brow-right" data-anatomy="brow-right" d="M139 80L169 86" fill="none" stroke="#0b1f5c" stroke-width="5" stroke-linecap="round"><animate attributeName="d" dur="2s" repeatCount="indefinite" values="M139 80L169 86;M139 76L169 82;M139 80L169 86"/></path>
+        <g id="eye-left" data-anatomy="eye-left"><ellipse cx="104" cy="106" rx="13" ry="16" fill="#fff" stroke="#0b1f5c" stroke-width="2.5"/><ellipse cx="106" cy="109" rx="7.5" ry="9.5" fill="#071238"/><circle cx="103.5" cy="104" r="3.2" fill="#fff"/></g>
+        <g id="eye-right" data-anatomy="eye-right"><ellipse cx="152" cy="106" rx="13" ry="16" fill="#fff" stroke="#0b1f5c" stroke-width="2.5"/><ellipse cx="154" cy="109" rx="7.5" ry="9.5" fill="#071238"/><circle cx="151.5" cy="104" r="3.2" fill="#fff"/></g>
+        <path id="mouth" data-anatomy="mouth" d="M112 140Q128 140 144 140Q142 142 128 142Q114 142 112 140Z" fill="#071238" stroke="#0b1f5c" stroke-width="4" stroke-linejoin="round">
+          <animate attributeName="d" dur="1s" repeatCount="indefinite" values="M112 140Q128 140 144 140Q142 142 128 142Q114 142 112 140Z;M112 134Q128 132 144 134Q144 154 128 154Q112 154 112 134Z;M116 138Q128 136 140 138Q140 146 128 146Q116 146 116 138Z;M110 134Q128 134 146 134Q142 158 128 158Q114 158 110 134Z;M112 140Q128 140 144 140Q142 142 128 142Q114 142 112 140Z"/>
+        </path>
+      </g>
+    </g>
+  </g>
+</svg>

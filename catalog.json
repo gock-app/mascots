@@ -13,6 +13,8 @@
     { "id": "purplebear", "name": "PurpleBear", "version": "1.0.0" },
     { "id": "pingo", "name": "Pingo", "version": "1.0.0" },
     { "id": "trashy", "name": "Trashy", "version": "1.0.0" },
-    { "id": "tubo", "name": "Tubo", "version": "1.0.0" }
+    { "id": "tubo", "name": "Tubo", "version": "1.0.0" },
+    { "id": "pixoo", "name": "Pixoo", "version": "1.0.0" },
+    { "id": "floppy", "name": "Floppy", "version": "1.0.0" }
   ]
 }

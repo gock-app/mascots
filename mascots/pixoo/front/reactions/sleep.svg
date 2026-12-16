@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Pixoo front sleep — anatomical layers</title>
+  <defs><linearGradient id="block" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fe3ff"/><stop offset=".45" stop-color="#16adff"/><stop offset="1" stop-color="#0a5ce6"/></linearGradient></defs>
+  <g id="pixoo" data-anatomy="pixoo" transform="scale(2) translate(128 140) scale(1.45) translate(-128 -126)">
+    <ellipse id="shadow" data-anatomy="shadow" cx="128" cy="187" rx="68" ry="5" fill="#000" opacity=".14"/>
+    <g id="upper-body" data-anatomy="upper-body" transform="translate(128 182)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" dur="4s" repeatCount="indefinite" values="1.06 .9;1.1 .84;1.06 .9"/>
+        <g transform="translate(-128 -182)">
+          <g id="body" data-anatomy="body"><rect x="72" y="70" width="112" height="112" rx="10" fill="url(#block)"/><rect x="76" y="74" width="104" height="104" rx="7" fill="none" stroke="#fff" stroke-width="2" opacity=".3"/><rect x="72" y="70" width="112" height="112" rx="10" fill="#030a2a" opacity=".3"><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values=".25;.5;.25"/></rect></g>
+          <g id="face" data-anatomy="face">
+            <path id="eye-left" data-anatomy="eye-left" d="M92 108Q104 118 116 108" fill="none" stroke="#0b1f5c" stroke-width="5" stroke-linecap="round"/>
+            <path id="eye-right" data-anatomy="eye-right" d="M140 108Q152 118 164 108" fill="none" stroke="#0b1f5c" stroke-width="5" stroke-linecap="round"/>
+            <ellipse id="mouth" data-anatomy="mouth" cx="128" cy="142" rx="5" ry="4" fill="#071238"><animate attributeName="ry" dur="4s" repeatCount="indefinite" values="3;9;3"/></ellipse>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="zzz" data-anatomy="fx" fill="#8fe3ff" stroke="#0b1f5c" stroke-width="1">
+      <path d="M160 70h14v5l-7 5h7v5h-14v-5l7-5h-7z" opacity="0"><animate attributeName="opacity" dur="3s" repeatCount="indefinite" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="3s" repeatCount="indefinite" values="0 0;16 -24"/></path>
+      <path d="M160 70h14v5l-7 5h7v5h-14v-5l7-5h-7z" opacity="0"><animate attributeName="opacity" dur="3s" begin="1s" repeatCount="indefinite" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="3s" begin="1s" repeatCount="indefinite" values="6 -2;28 -30"/></path>
+      <path d="M160 70h14v5l-7 5h7v5h-14v-5l7-5h-7z" opacity="0"><animate attributeName="opacity" dur="3s" begin="2s" repeatCount="indefinite" values="0;1;0"/><animateTransform attributeName="transform" type="translate" dur="3s" begin="2s" repeatCount="indefinite" values="-4 4;4 -34"/></path>
+    </g>
+  </g>
+</svg>

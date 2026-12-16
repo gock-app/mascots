@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Pixoo front hide — anatomical layers</title>
+  <defs>
+    <linearGradient id="block" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8fe3ff"><animate attributeName="stop-color" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.3;.7;.85;1" values="#8fe3ff;#8fe3ff;#ffffff;#ffffff;#8fe3ff;#8fe3ff"/></stop>
+      <stop offset=".45" stop-color="#16adff"><animate attributeName="stop-color" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.3;.7;.85;1" values="#16adff;#16adff;#f1f5fb;#f1f5fb;#16adff;#16adff"/></stop>
+      <stop offset="1" stop-color="#0a5ce6"><animate attributeName="stop-color" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.3;.7;.85;1" values="#0a5ce6;#0a5ce6;#dde5f1;#dde5f1;#0a5ce6;#0a5ce6"/></stop>
+    </linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e6f7ff"/><stop offset="1" stop-color="#5cc7f2"/></linearGradient>
+    <clipPath id="bodyclip"><rect x="72" y="70" width="112" height="112" rx="10"/></clipPath>
+  </defs>
+  <g id="pixoo" data-anatomy="pixoo" transform="scale(2) translate(128 140) scale(1.45) translate(-128 -126)">
+    <ellipse id="shadow" data-anatomy="shadow" cx="128" cy="187" rx="64" ry="5" fill="#000" opacity=".14"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.3;.7;.85;1" values=".14;.14;.05;.05;.14;.14"/></ellipse>
+    <g id="upper-body" data-anatomy="upper-body">
+      <animateTransform attributeName="transform" type="translate" dur=".14s" repeatCount="indefinite" values="-.7 0;.7 0;-.7 0"/>
+      <g transform="translate(128 182)"><g>
+        <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.3;.7;.85;1" values="1 1;1 1;.88 .88;.88 .88;1 1;1 1"/>
+        <g transform="translate(-128 -182)">
+          <g id="body" data-anatomy="body">
+            <rect x="72" y="70" width="112" height="112" rx="10" fill="url(#block)"/>
+            <g clip-path="url(#bodyclip)"><path d="M100 70V182M128 70V182M156 70V182M72 98H184M72 126H184M72 154H184" stroke="#fff" stroke-width="1.5" opacity=".12"/></g>
+            <rect x="76" y="74" width="104" height="104" rx="7" fill="none" stroke="#fff" stroke-width="2" opacity=".4"/>
+            <path d="M82 84Q84 78 94 78" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+            <rect x="72" y="70" width="112" height="112" rx="10" fill="none" stroke="#b9c6dc" stroke-width="2" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.3;.7;.85;1" values="0;0;.55;.55;0;0"/></rect>
+          </g>
+          <g id="face" data-anatomy="face">
+            <rect x="80" y="122" width="9" height="9" fill="#ffb3e6" opacity=".85"/><rect x="167" y="122" width="9" height="9" fill="#ffb3e6" opacity=".85"/>
+            <g id="brow-left" data-anatomy="brow-left"><path d="M87 88L117 78" fill="none" stroke="#0b1f5c" stroke-width="5" stroke-linecap="round"><animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.25;.7;.85;1" values="M87 88L117 78;M87 88L117 78;M87 92L117 76;M87 92L117 76;M87 88L117 78;M87 88L117 78"/></path></g>
+            <g id="brow-right" data-anatomy="brow-right"><path d="M139 78L169 88" fill="none" stroke="#0b1f5c" stroke-width="5" stroke-linecap="round"><animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.25;.7;.85;1" values="M139 78L169 88;M139 78L169 88;M139 76L169 92;M139 76L169 92;M139 78L169 88;M139 78L169 88"/></path></g>
+            <g id="eye-left" data-anatomy="eye-left">
+              <ellipse cx="104" cy="106" rx="13" ry="16" fill="#fff" stroke="#0b1f5c" stroke-width="2.5"><animate attributeName="ry" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="16;16;2;16;16"/></ellipse>
+              <g><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" keyTimes="0;.3;.38;.46;.54;.62;.7;1" values="0 0;0 0;-6 0;4 -2;-5 1;5 0;0 0;0 0"/><ellipse cx="108" cy="111" rx="7.5" ry="9.5" fill="#071238"><animate attributeName="ry" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="9.5;9.5;1;9.5;9.5"/></ellipse><circle cx="105.5" cy="106" r="3.2" fill="#fff"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="1;1;0;1;1"/></circle><circle cx="111" cy="115" r="1.5" fill="#fff"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="1;1;0;1;1"/></circle></g>
+            </g>
+            <g id="eye-right" data-anatomy="eye-right">
+              <ellipse cx="152" cy="106" rx="13" ry="16" fill="#fff" stroke="#0b1f5c" stroke-width="2.5"><animate attributeName="ry" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="16;16;2;16;16"/></ellipse>
+              <g><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" keyTimes="0;.3;.38;.46;.54;.62;.7;1" values="0 0;0 0;-6 0;4 -2;-5 1;5 0;0 0;0 0"/><ellipse cx="156" cy="111" rx="7.5" ry="9.5" fill="#071238"><animate attributeName="ry" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="9.5;9.5;1;9.5;9.5"/></ellipse><circle cx="153.5" cy="106" r="3.2" fill="#fff"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="1;1;0;1;1"/></circle><circle cx="159" cy="115" r="1.5" fill="#fff"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.46;.48;.5;1" values="1;1;0;1;1"/></circle></g>
+            </g>
+            <g id="mouth" data-anatomy="mouth"><path d="M111 138Q119 131 127 138T143 138" fill="none" stroke="#0b1f5c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.15;.25;.7;.85;1" values="M111 138Q119 131 127 138T143 138;M111 138Q119 131 127 138T143 138;M116 140Q121 136 127 140T138 140;M116 140Q121 136 127 140T138 140;M111 138Q119 131 127 138T143 138;M111 138Q119 131 127 138T143 138"/></path></g>
+          </g>
+        </g>
+      </g></g>
+      <g id="sweat" data-anatomy="fx" opacity="0">
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;.16;.2;.5;.56;1" values="0;0;1;1;0;0"/>
+        <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" keyTimes="0;.2;.56;1" values="0 0;0 0;0 26;0 26"/>
+        <path d="M194 84Q188 94 188 99A6 6 0 0 0 200 99Q200 94 194 84Z" fill="url(#drop)" stroke="#2f9fcf" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>
