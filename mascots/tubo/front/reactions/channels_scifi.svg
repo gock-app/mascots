@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Tubo front channels scifi — anatomical layers</title>
+  <defs>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3ead3"/><stop offset=".55" stop-color="#d8cca9"/><stop offset="1" stop-color="#a99a74"/></linearGradient>
+    <radialGradient id="glass" cx=".4" cy=".35" r=".85"><stop stop-color="#1f5a48"/><stop offset=".65" stop-color="#0b2b22"/><stop offset="1" stop-color="#03110d"/></radialGradient>
+    <radialGradient id="knob" cx=".35" cy=".3" r=".8"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#8d94a3"/></radialGradient>
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#04061a"/><stop offset="1" stop-color="#16286e"/></linearGradient>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#16206a"/><stop offset=".6" stop-color="#7a4a9a"/><stop offset="1" stop-color="#ff9a5a"/></linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2cff6a" stop-opacity="0"/><stop offset="1" stop-color="#2cff6a"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9fffe8" stop-opacity=".7"/><stop offset="1" stop-color="#9fffe8" stop-opacity=".15"/></linearGradient>
+    <pattern id="rows" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.6" y="2.4" fill="#000"/></pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".07"/></pattern>
+    <clipPath id="screenclip"><rect x="66" y="72" width="124" height="90" rx="22"/></clipPath>
+    <filter id="snow" filterUnits="userSpaceOnUse" x="66" y="72" width="124" height="90">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="1"><animate attributeName="seed" dur=".4s" calcMode="discrete" repeatCount="indefinite" values="1;5;9;3;7;2"/></feTurbulence>
+      <feColorMatrix type="matrix" values="1.8 0 0 0 -.3  1.8 0 0 0 -.3  1.8 0 0 0 -.3  0 0 0 0 1"/>
+    </filter>
+  </defs>
+  <g id="tubo" data-anatomy="tubo" transform="scale(2) translate(128 128) scale(1.1) translate(-128 -108)">
+    <ellipse id="shadow" data-anatomy="shadow" cx="128" cy="203" rx="68" ry="6.5" fill="#000" opacity=".14"/>
+    <g id="upper-body" data-anatomy="upper-body">
+      <animateTransform attributeName="transform" type="translate" dur="3s" repeatCount="indefinite" values="0 0;0 3;0 0"/>
+      <g transform="translate(0 8)">
+        <g id="antenna-left" data-anatomy="antenna-left">
+          <animateTransform attributeName="transform" type="rotate" dur="12s" repeatCount="indefinite" keyTimes="0;.09;.12;.34;.37;.95;1" values="0 122 44;0 122 44;-16 122 44;-16 122 44;0 122 44;0 122 44;0 122 44"/>
+          <path d="M122 46Q108 22 86 12" fill="none" stroke="#44444f" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="85" cy="11" r="5.5" fill="url(#knob)"/>
+        </g>
+        <g id="antenna-right" data-anatomy="antenna-right">
+          <animateTransform attributeName="transform" type="rotate" dur="12s" repeatCount="indefinite" keyTimes="0;.09;.12;.34;.37;.95;1" values="0 134 44;0 134 44;16 134 44;16 134 44;0 134 44;0 134 44;0 134 44"/>
+          <path d="M134 46Q150 24 172 16" fill="none" stroke="#44444f" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="173" cy="15" r="5.5" fill="url(#knob)"/>
+        </g>
+        <g id="body" data-anatomy="body">
+          <path d="M70 60Q72 44 90 44H166Q184 44 186 60Z" fill="#bfb291" stroke="#8a7c5a" stroke-width="2"/>
+          <ellipse cx="128" cy="44" rx="16" ry="6" fill="#6b6b78"/>
+          <rect x="52" y="58" width="152" height="134" rx="20" fill="url(#casing)" stroke="#8a7c5a" stroke-width="2"/>
+          <rect x="60" y="66" width="136" height="122" rx="15" fill="none" stroke="#fff" stroke-width="2" opacity=".35"/>
+          <rect x="62" y="68" width="132" height="98" rx="25" fill="#5f553d"/>
+          <g id="chin" data-anatomy="chin">
+            <path d="M74 171h22M74 177h22M74 183h22" stroke="#8d7f5e" stroke-width="3" stroke-linecap="round"/>
+            <rect x="108" y="170" width="30" height="13" rx="4" fill="#c9bd9c" stroke="#8d7f5e" stroke-width="1.5"/>
+            <circle cx="115" cy="176.5" r="2.5" fill="#e0483b"/><path d="M121 176.5h12" stroke="#8d7f5e" stroke-width="2" stroke-linecap="round"/>
+            <g id="knobs" data-anatomy="knobs">
+              <g><animateTransform attributeName="transform" type="rotate" dur="12s" repeatCount="indefinite" keyTimes="0;.07;.09;.33;.35;.55;.57;.77;.79;1" values="0 150 177;0 150 177;40 150 177;40 150 177;80 150 177;80 150 177;120 150 177;120 150 177;160 150 177;160 150 177"/><circle cx="150" cy="177" r="7" fill="url(#knob)" stroke="#6c7280" stroke-width="1.5"/><path d="M150 177V171" stroke="#3b3b4a" stroke-width="2.4" stroke-linecap="round"/></g>
+              <g><circle cx="168" cy="177" r="7" fill="url(#knob)" stroke="#6c7280" stroke-width="1.5"/><path d="M168 177V171" stroke="#3b3b4a" stroke-width="2.4" stroke-linecap="round"/></g>
+            </g>
+            <circle cx="185" cy="177" r="3.6" fill="#5cff9a"><animate attributeName="opacity" dur="1.5s" repeatCount="indefinite" values="1;.4;1"/></circle>
+          </g>
+        </g>
+        <g id="screen" data-anatomy="screen">
+          <rect x="66" y="72" width="124" height="90" rx="22" fill="url(#glass)"/>
+          <g clip-path="url(#screenclip)">
+            <g id="face" data-anatomy="face">
+              <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.09;.95" values="1;0;1"/>
+              <ellipse cx="84" cy="128" rx="9" ry="5" fill="#ffb0c8" opacity=".75"/><ellipse cx="172" cy="128" rx="9" ry="5" fill="#ffb0c8" opacity=".75"/>
+              <g id="brow-left" data-anatomy="brow-left"><path d="M88 86Q102 76 119 83" fill="none" stroke="#8dffc0" stroke-width="5" stroke-linecap="round"/></g>
+              <g id="brow-right" data-anatomy="brow-right"><path d="M137 84Q153 79 168 83" fill="none" stroke="#8dffc0" stroke-width="5" stroke-linecap="round"/></g>
+              <g id="eye-left" data-anatomy="eye-left"><ellipse cx="104" cy="104" rx="12" ry="15" fill="#e8fff2" stroke="#8dffc0" stroke-width="2"><animate attributeName="ry" dur="12s" repeatCount="indefinite" keyTimes="0;.03;.04;.05;1" values="15;15;2;15;15"/></ellipse><ellipse cx="104" cy="106" rx="7" ry="9" fill="#052a1d"/><circle cx="102" cy="101" r="3" fill="#fff"/><circle cx="107" cy="110" r="1.4" fill="#fff"/></g>
+              <g id="eye-right" data-anatomy="eye-right"><ellipse cx="152" cy="104" rx="12" ry="15" fill="#e8fff2" stroke="#8dffc0" stroke-width="2"><animate attributeName="ry" dur="12s" repeatCount="indefinite" keyTimes="0;.03;.04;.05;1" values="15;15;2;15;15"/></ellipse><ellipse cx="152" cy="106" rx="7" ry="9" fill="#052a1d"/><circle cx="150" cy="101" r="3" fill="#fff"/><circle cx="155" cy="110" r="1.4" fill="#fff"/></g>
+              <g id="mouth" data-anatomy="mouth"><path d="M100 136Q128 130 158 133Q156 156 129 156Q102 154 100 136Z" fill="#03140f" stroke="#8dffc0" stroke-width="4" stroke-linejoin="round"/><path d="M112 149Q128 143 146 148Q142 154 129 154Q116 154 112 149Z" fill="#ff9bb8"/></g>
+            </g>
+            <g id="scene-ufo" data-anatomy="fx" opacity="0">
+              <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.09;.34" values="0;1;0"/>
+              <rect x="66" y="72" width="124" height="90" fill="url(#space)"/>
+              <g fill="#fff"><circle cx="82" cy="84" r="1"><animate attributeName="opacity" dur="1.2s" repeatCount="indefinite" values="1;.2;1"/></circle><circle cx="170" cy="82" r="1.2"><animate attributeName="opacity" dur="1.7s" repeatCount="indefinite" values=".2;1;.2"/></circle><circle cx="96" cy="100" r=".9"/><circle cx="182" cy="104" r="1"><animate attributeName="opacity" dur="1.4s" repeatCount="indefinite" values="1;.3;1"/></circle><circle cx="150" cy="90" r=".8"/></g>
+              <path d="M66 152Q100 140 130 148T190 146V162H66Z" fill="#0e3a2a"/>
+              <path d="M117 98H139L152 152H104Z" fill="url(#beam)"><animate attributeName="opacity" dur=".8s" repeatCount="indefinite" values=".6;1;.6"/></path>
+              <g><animateTransform attributeName="transform" type="translate" dur="3s" repeatCount="indefinite" values="128 150;128 112"/>
+                <g><animateTransform attributeName="transform" type="rotate" dur="1.5s" repeatCount="indefinite" values="-14;14;-14"/>
+                  <ellipse rx="8.5" ry="5" fill="#fff" stroke="#222" stroke-width=".8"/><circle cx="-3" cy="-1" r="2" fill="#222"/><circle cx="3" cy="2" r="1.6" fill="#222"/>
+                  <circle cx="-10" cy="-2" r="3.6" fill="#fff" stroke="#222" stroke-width=".8"/><circle cx="-11" cy="-3" r=".8" fill="#222"/>
+                  <path d="M-12 -5L-14 -8M-9 -5L-8 -8" stroke="#222" stroke-width="1.2" stroke-linecap="round"/>
+                  <path d="M-5 4V9M-1 4V9M3 4V9M7 4V9M9 -2Q13 -4 12 1" stroke="#222" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+                </g>
+              </g>
+              <g><animateTransform attributeName="transform" type="translate" dur="2.4s" repeatCount="indefinite" values="124 92;132 90;124 92"/>
+                <ellipse rx="26" ry="6.5" fill="#aab4c8" stroke="#6b7488" stroke-width="1.2"/>
+                <path d="M-11 -2Q-11 -14 0 -14Q11 -14 11 -2Z" fill="#9fe8ff" opacity=".85" stroke="#6b9ab0" stroke-width="1"/>
+                <circle cx="-16" cy="2" r="2" fill="#ffd35c"><animate attributeName="fill" dur=".6s" repeatCount="indefinite" calcMode="discrete" values="#ffd35c;#ff5a5a"/></circle>
+                <circle cx="0" cy="3.5" r="2" fill="#ff5a5a"><animate attributeName="fill" dur=".6s" repeatCount="indefinite" calcMode="discrete" values="#ff5a5a;#ffd35c"/></circle>
+                <circle cx="16" cy="2" r="2" fill="#ffd35c"><animate attributeName="fill" dur=".6s" repeatCount="indefinite" calcMode="discrete" values="#ffd35c;#ff5a5a"/></circle>
+              </g>
+            </g>
+            <g id="scene-rocket" data-anatomy="fx" opacity="0">
+              <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.35;.56" values="0;1;0"/>
+              <rect x="66" y="72" width="124" height="90" fill="url(#dawn)"/>
+              <g fill="#fff"><circle cx="84" cy="82" r="1"/><circle cx="170" cy="88" r="1.1"/><circle cx="112" cy="78" r=".9"/><circle cx="148" cy="80" r="1"/></g>
+              <circle cx="168" cy="132" r="9" fill="#ffd9a0" opacity=".6"/>
+              <rect x="66" y="152" width="124" height="10" fill="#241a3a"/><rect x="118" y="148" width="20" height="5" fill="#44445a"/>
+              <g fill="#fff" opacity="0">
+                <circle r="5"><animateTransform attributeName="transform" type="translate" dur="1.2s" repeatCount="indefinite" values="122 150;100 142"/><animate attributeName="opacity" dur="1.2s" repeatCount="indefinite" values=".8;0"/><animate attributeName="r" dur="1.2s" repeatCount="indefinite" values="4;11"/></circle>
+                <circle r="5"><animateTransform attributeName="transform" type="translate" dur="1.2s" begin="-.6s" repeatCount="indefinite" values="134 150;156 142"/><animate attributeName="opacity" dur="1.2s" begin="-.6s" repeatCount="indefinite" values=".8;0"/><animate attributeName="r" dur="1.2s" begin="-.6s" repeatCount="indefinite" values="4;11"/></circle>
+              </g>
+              <g><animateTransform attributeName="transform" type="translate" dur="2.4s" repeatCount="indefinite" keyTimes="0;.15;1" values="128 128;128 128;128 66"/>
+                <g><animateTransform attributeName="transform" type="translate" dur=".12s" repeatCount="indefinite" values="-.8 0;.8 0;-.8 0"/>
+                  <g transform="translate(0 14)"><g><animateTransform attributeName="transform" type="scale" dur=".18s" repeatCount="indefinite" values="1 .8;1 1.3;1 .8"/>
+                    <path d="M-5 0Q0 22 5 0Z" fill="#ffb02e"/><path d="M-2.4 0Q0 11 2.4 0Z" fill="#fff2a0"/></g></g>
+                  <path d="M-8 6L-15 17L-8 14ZM8 6L15 17L8 14Z" fill="#e83030"/>
+                  <path d="M0 -22Q8 -12 8 6V14H-8V6Q-8 -12 0 -22Z" fill="#f4f6fa" stroke="#9aa4b4" stroke-width="1"/>
+                  <path d="M0 -22Q5 -16 6 -12H-6Q-5 -16 0 -22Z" fill="#e83030"/>
+                  <circle cy="-3" r="3.4" fill="#4aa8ff" stroke="#6b7488" stroke-width="1"/>
+                </g>
+              </g>
+            </g>
+            <g id="scene-code" data-anatomy="fx" opacity="0">
+              <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.57;.78" values="0;1;0"/>
+              <rect x="66" y="72" width="124" height="90" fill="#000"/>
+              <g>
+                <g transform="translate(72 0)"><g><animateTransform attributeName="transform" type="translate" dur=".9s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(84 0)"><g><animateTransform attributeName="transform" type="translate" dur="1.2s" begin="-.4s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(96 0)"><g><animateTransform attributeName="transform" type="translate" dur=".75s" begin="-.2s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(108 0)"><g><animateTransform attributeName="transform" type="translate" dur="1.05s" begin="-.7s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(120 0)"><g><animateTransform attributeName="transform" type="translate" dur=".85s" begin="-.1s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(132 0)"><g><animateTransform attributeName="transform" type="translate" dur="1.3s" begin="-.9s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(144 0)"><g><animateTransform attributeName="transform" type="translate" dur=".95s" begin="-.5s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(156 0)"><g><animateTransform attributeName="transform" type="translate" dur="1.15s" begin="-.3s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(168 0)"><g><animateTransform attributeName="transform" type="translate" dur=".8s" begin="-.6s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+                <g transform="translate(180 0)"><g><animateTransform attributeName="transform" type="translate" dur="1s" begin="-.8s" repeatCount="indefinite" values="0 40;0 140"/><rect x="0" y="-46" width="3" height="46" fill="url(#trail)"/><rect x="0" y="-3" width="3" height="3" fill="#d8ffe0"/></g></g>
+              </g>
+              <rect x="66" y="72" width="124" height="90" fill="url(#rows)"/>
+            </g>
+            <g id="scene-shooter" data-anatomy="fx" opacity="0">
+              <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.79;.95" values="0;1;0"/>
+              <rect x="66" y="72" width="124" height="90" fill="url(#space)"/>
+              <g fill="#fff">
+                <g><animateTransform attributeName="transform" type="translate" dur=".8s" repeatCount="indefinite" values="0 0;0 24"/>
+                  <circle cx="80" cy="60" r="1"/><circle cx="104" cy="76" r=".9"/><circle cx="150" cy="64" r="1"/><circle cx="176" cy="84" r="1.1"/><circle cx="120" cy="48" r=".9"/><circle cx="92" cy="96" r="1"/><circle cx="164" cy="104" r=".9"/><circle cx="134" cy="92" r="1"/></g>
+              </g>
+              <g><animateTransform attributeName="transform" type="translate" dur="1.8s" repeatCount="indefinite" values="160 70;148 164"/>
+                <g><animateTransform attributeName="transform" type="rotate" dur="1.8s" repeatCount="indefinite" values="0;360"/>
+                  <path d="M-8 -3L-3 -8L5 -7L9 -1L6 6L-2 8L-8 4Z" fill="#8a7a6a" stroke="#4a3f36" stroke-width="1"/><circle cx="-1" cy="-2" r="1.8" fill="#5a4e44"/></g></g>
+              <g><animateTransform attributeName="transform" type="translate" dur="1.4s" begin="-.6s" repeatCount="indefinite" values="92 72;104 164"/>
+                <path d="M-6 -2L-2 -6L4 -5L7 0L3 5L-4 4Z" fill="#8a7a6a" stroke="#4a3f36" stroke-width="1"/></g>
+              <g transform="translate(128 100)">
+                <g><animateTransform attributeName="transform" type="rotate" dur="4s" repeatCount="indefinite" values="0;360"/>
+                  <path d="M-13 -5L-6 -13L6 -11L13 -2L9 9L-3 13L-12 7Z" fill="#9a8a78" stroke="#4a3f36" stroke-width="1.4"/><circle cx="-2" cy="-3" r="3" fill="#6a5e52"/><circle cx="5" cy="4" r="2" fill="#6a5e52"/></g>
+                <circle r="4" fill="#fff6a0" opacity="0"><animate attributeName="r" dur=".5s" repeatCount="indefinite" keyTimes="0;.7;1" values="3;3;16"/><animate attributeName="opacity" dur=".5s" repeatCount="indefinite" keyTimes="0;.7;.75;1" values="0;0;.95;0"/></circle>
+              </g>
+              <rect x="127" y="138" width="2" height="8" fill="#ffe14d"><animate attributeName="y" dur=".5s" repeatCount="indefinite" values="140;100"/><animate attributeName="opacity" dur=".5s" repeatCount="indefinite" keyTimes="0;.85;1" values="1;1;0"/></rect>
+              <g><animateTransform attributeName="transform" type="translate" dur="1.2s" repeatCount="indefinite" values="128 148;128 150;128 148"/>
+                <path d="M-3 7Q0 16 3 7Z" fill="#ffb02e"><animate attributeName="opacity" dur=".15s" repeatCount="indefinite" values="1;.5;1"/></path>
+                <path d="M0 -9L7 7L0 4L-7 7Z" fill="#8dd8ff" stroke="#4a8aa8" stroke-width="1"/>
+              </g>
+            </g>
+            <rect id="static-noise" data-anatomy="fx" x="66" y="72" width="124" height="90" fill="#000" filter="url(#snow)" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.07;.08;.10;.11;.33;.34;.36;.37;.55;.56;.58;.59;.77;.78;.80;.81;.93;.94;.96;.97;1" values="0;0;.85;.85;0;0;.85;.85;0;0;.85;.85;0;0;.85;.85;0;0;.85;.85;0;0"/></rect>
+            <rect id="scan-roll" data-anatomy="scan-roll" x="66" y="56" width="124" height="14" fill="#fff" opacity=".09"><animate attributeName="y" dur="4s" repeatCount="indefinite" values="56;162"/></rect>
+            <rect x="66" y="72" width="124" height="90" fill="url(#scan)"/>
+          </g>
+          <path d="M76 90Q78 78 92 76" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".28"/>
+          <rect x="66" y="72" width="124" height="90" rx="22" fill="none" stroke="#2a2418" stroke-width="2.5" opacity=".6"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

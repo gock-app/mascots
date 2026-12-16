@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>Tubo front crash — anatomical layers</title>
+<defs>
+<linearGradient id="casing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3ead3"/><stop offset=".55" stop-color="#d8cca9"/><stop offset="1" stop-color="#a99a74"/></linearGradient>
+<radialGradient id="glass" cx=".4" cy=".35" r=".85"><stop stop-color="#1f5a48"/><stop offset=".65" stop-color="#0b2b22"/><stop offset="1" stop-color="#03110d"/></radialGradient>
+<radialGradient id="knob" cx=".35" cy=".3" r=".8"><stop stop-color="#fff"/><stop offset="1" stop-color="#8d94a3"/></radialGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".07"/></pattern>
+<clipPath id="screenclip"><rect x="66" y="72" width="124" height="90" rx="22"/></clipPath>
+</defs>
+<g id="tubo" data-anatomy="tubo" transform="scale(2) translate(128 128) scale(1.1) translate(-128 -108)">
+<ellipse id="shadow" data-anatomy="shadow" cx="128" cy="203" rx="68" ry="6.5" fill="#000" opacity=".14"/>
+<g id="upper-body" data-anatomy="upper-body"><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" keyTimes="0;.18;.2;.22;.24;.26;.28;1" values="0 0;0 0;-4 0;4 0;-4 0;4 0;0 3;0 3"/>
+<g transform="translate(0 8)">
+<g id="antenna-left" data-anatomy="antenna-left"><animateTransform attributeName="transform" type="rotate" dur="6s" repeatCount="indefinite" keyTimes="0;.25;.32;.92;1" values="0 122 44;0 122 44;-40 122 44;-40 122 44;0 122 44"/><path d="M122 46Q108 22 86 12" fill="none" stroke="#44444f" stroke-width="3.5" stroke-linecap="round"/><circle cx="85" cy="11" r="5.5" fill="url(#knob)"/></g>
+<g id="antenna-right" data-anatomy="antenna-right"><animateTransform attributeName="transform" type="rotate" dur="6s" repeatCount="indefinite" keyTimes="0;.25;.32;.92;1" values="0 134 44;0 134 44;25 134 44;25 134 44;0 134 44"/><path d="M134 46Q150 24 172 16" fill="none" stroke="#44444f" stroke-width="3.5" stroke-linecap="round"/><circle cx="173" cy="15" r="5.5" fill="url(#knob)"/></g>
+<g id="body" data-anatomy="body"><path d="M70 60Q72 44 90 44H166Q184 44 186 60Z" fill="#bfb291" stroke="#8a7c5a" stroke-width="2"/><ellipse cx="128" cy="44" rx="16" ry="6" fill="#6b6b78"/><rect x="52" y="58" width="152" height="134" rx="20" fill="url(#casing)" stroke="#8a7c5a" stroke-width="2"/><rect x="62" y="68" width="132" height="98" rx="25" fill="#5f553d"/>
+<g id="chin" data-anatomy="chin"><path d="M74 171h22M74 177h22M74 183h22" stroke="#8d7f5e" stroke-width="3" stroke-linecap="round"/><rect x="108" y="170" width="30" height="13" rx="4" fill="#c9bd9c" stroke="#8d7f5e" stroke-width="1.5"/><g id="knobs" data-anatomy="knobs" fill="url(#knob)" stroke="#6c7280" stroke-width="1.5"><circle cx="150" cy="177" r="7"/><circle cx="168" cy="177" r="7"/></g><circle cx="185" cy="177" r="3.6" fill="#ff4a3a"><animate attributeName="opacity" dur=".5s" repeatCount="indefinite" values="1;.2;1"/></circle></g></g>
+<g id="screen" data-anatomy="screen"><rect x="66" y="72" width="124" height="90" rx="22" fill="url(#glass)"/><g clip-path="url(#screenclip)">
+<g id="face" data-anatomy="face"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.28;.92" values="1;0;1"/>
+<g id="eye-left" data-anatomy="eye-left"><ellipse cx="104" cy="106" rx="12" ry="15" fill="#e8fff2"/><ellipse cx="104" cy="108" rx="7" ry="9" fill="#052a1d"/></g><g id="eye-right" data-anatomy="eye-right"><ellipse cx="152" cy="106" rx="12" ry="15" fill="#e8fff2"/><ellipse cx="152" cy="108" rx="7" ry="9" fill="#052a1d"/></g>
+<g id="mouth" data-anatomy="mouth"><path d="M110 140Q128 150 146 140" fill="none" stroke="#8dffc0" stroke-width="4" stroke-linecap="round"/></g></g>
+<g id="fx-glitch" data-anatomy="fx" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.18;.2;.22;.24;.28" values="0;1;0;1;1;0"/><rect x="66" y="88" width="124" height="7" fill="#ff2a6a"/><rect x="80" y="112" width="110" height="5" fill="#2affff"/><rect x="66" y="136" width="90" height="9" fill="#fff" opacity=".7"/></g>
+<g id="fx-bsod" data-anatomy="fx" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.28;.92" values="0;1;0"/>
+<rect x="66" y="72" width="124" height="90" fill="#1459c8"/>
+<path d="M94 94l16 16M110 94l-16 16M146 94l16 16M162 94l-16 16" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M106 134q5 -7 11 0t11 0t11 0t11 0" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+<text x="128" y="154" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="10" fill="#fff">ERROR 404</text></g>
+<rect x="66" y="72" width="124" height="90" fill="url(#scan)"/></g>
+<path d="M76 90Q78 78 92 76" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".28"/></g>
+</g></g>
+<g id="fx-smoke" data-anatomy="fx" fill="#9a9aa6" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.32;.92" values="0;1;0"/>
+<circle cx="120" cy="44" r="7" opacity="0"><animate attributeName="cy" dur="1.8s" repeatCount="indefinite" values="46;4"/><animate attributeName="r" dur="1.8s" repeatCount="indefinite" values="5;13"/><animate attributeName="opacity" dur="1.8s" repeatCount="indefinite" values=".8;0"/></circle>
+<circle cx="138" cy="44" r="7" opacity="0"><animate attributeName="cy" dur="1.8s" begin="-.9s" repeatCount="indefinite" values="46;4"/><animate attributeName="r" dur="1.8s" begin="-.9s" repeatCount="indefinite" values="5;13"/><animate attributeName="opacity" dur="1.8s" begin="-.9s" repeatCount="indefinite" values=".8;0"/></circle></g></g>
+</svg>

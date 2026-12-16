@@ -12,6 +12,7 @@
     { "id": "sniffy", "name": "Sniffy", "version": "1.0.0" },
     { "id": "purplebear", "name": "PurpleBear", "version": "1.0.0" },
     { "id": "pingo", "name": "Pingo", "version": "1.0.0" },
-    { "id": "trashy", "name": "Trashy", "version": "1.0.0" }
+    { "id": "trashy", "name": "Trashy", "version": "1.0.0" },
+    { "id": "tubo", "name": "Tubo", "version": "1.0.0" }
   ]
 }

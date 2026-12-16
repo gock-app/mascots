@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>Tubo front weather — anatomical layers</title>
+<defs>
+<linearGradient id="casing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3ead3"/><stop offset=".55" stop-color="#d8cca9"/><stop offset="1" stop-color="#a99a74"/></linearGradient>
+<radialGradient id="knob" cx=".35" cy=".3" r=".8"><stop stop-color="#fff"/><stop offset="1" stop-color="#8d94a3"/></radialGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".07"/></pattern>
+<clipPath id="screenclip"><rect x="66" y="72" width="124" height="90" rx="22"/></clipPath>
+<path id="cloud" d="M-28 10Q-34 -4 -18 -6Q-14 -22 4 -18Q20 -24 24 -6Q36 -6 32 10Z"/>
+</defs>
+<g id="tubo" data-anatomy="tubo" transform="scale(2) translate(128 128) scale(1.1) translate(-128 -108)">
+<ellipse id="shadow" data-anatomy="shadow" cx="128" cy="203" rx="68" ry="6.5" fill="#000" opacity=".14"/>
+<g id="upper-body" data-anatomy="upper-body"><animateTransform attributeName="transform" type="translate" dur="3s" repeatCount="indefinite" values="0 0;0 3;0 0"/>
+<g transform="translate(0 8)">
+<g id="antenna-left" data-anatomy="antenna-left"><path d="M122 46Q108 22 86 12" fill="none" stroke="#44444f" stroke-width="3.5" stroke-linecap="round"/><circle cx="85" cy="11" r="5.5" fill="url(#knob)"/></g>
+<g id="antenna-right" data-anatomy="antenna-right"><path d="M134 46Q150 24 172 16" fill="none" stroke="#44444f" stroke-width="3.5" stroke-linecap="round"/><circle cx="173" cy="15" r="5.5" fill="url(#knob)"/></g>
+<g id="body" data-anatomy="body"><path d="M70 60Q72 44 90 44H166Q184 44 186 60Z" fill="#bfb291" stroke="#8a7c5a" stroke-width="2"/><ellipse cx="128" cy="44" rx="16" ry="6" fill="#6b6b78"/><rect x="52" y="58" width="152" height="134" rx="20" fill="url(#casing)" stroke="#8a7c5a" stroke-width="2"/><rect x="62" y="68" width="132" height="98" rx="25" fill="#5f553d"/>
+<g id="chin" data-anatomy="chin"><path d="M74 171h22M74 177h22M74 183h22" stroke="#8d7f5e" stroke-width="3" stroke-linecap="round"/><rect x="108" y="170" width="30" height="13" rx="4" fill="#c9bd9c" stroke="#8d7f5e" stroke-width="1.5"/><g id="knobs" data-anatomy="knobs" fill="url(#knob)" stroke="#6c7280" stroke-width="1.5"><circle cx="150" cy="177" r="7"/><circle cx="168" cy="177" r="7"/></g><circle cx="185" cy="177" r="3.6" fill="#5cff9a"/></g></g>
+<g id="screen" data-anatomy="screen"><rect x="66" y="72" width="124" height="90" rx="22" fill="#5ab0ff"/><g clip-path="url(#screenclip)" font-family="Arial, sans-serif" font-weight="900" font-size="15" fill="#fff">
+<g id="scene-sun" data-anatomy="fx"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.33" values="1;0"/>
+<rect x="66" y="72" width="124" height="90" fill="#5ab0ff"/><g transform="translate(128 110)"><g stroke="#ffd93d" stroke-width="4" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" dur="8s" repeatCount="indefinite" values="0;360"/><path d="M0 -28V-22M0 22V28M-28 0H-22M22 0H28M-20 -20L-16 -16M16 16L20 20M20 -20L16 -16M-16 16L-20 20"/></g><circle r="17" fill="#ffd93d"/></g><text x="128" y="156" text-anchor="middle">28°</text></g>
+<g id="scene-rain" data-anatomy="fx" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.33;.66" values="0;1;0"/>
+<rect x="66" y="72" width="124" height="90" fill="#5a6e8a"/><use href="#cloud" x="128" y="102" fill="#d8e0ea"/>
+<path d="M108 120l-4 10M124 120l-4 10M140 120l-4 10M156 120l-4 10M116 132l-4 10M132 132l-4 10M148 132l-4 10" stroke="#8ad8ff" stroke-width="3" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" dur=".5s" repeatCount="indefinite" values="0 -4;-4 10"/></path><text x="128" y="156" text-anchor="middle">17°</text></g>
+<g id="scene-storm" data-anatomy="fx" opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.66" values="0;1"/>
+<rect x="66" y="72" width="124" height="90" fill="#20223a"/><use href="#cloud" x="128" y="102" fill="#6a6e88"/>
+<path d="M132 112l-16 22h10l-6 20 22-28h-11l7-14z" fill="#ffe14d"><animate attributeName="opacity" dur="1s" repeatCount="indefinite" keyTimes="0;.1;.2;.3;.7;1" values="1;0;1;0;1;1"/></path>
+<rect x="66" y="72" width="124" height="90" fill="#fff" opacity="0"><animate attributeName="opacity" dur="1s" repeatCount="indefinite" keyTimes="0;.68;.72;.8;1" values="0;0;.7;0;0"/></rect><text x="164" y="150" text-anchor="middle">12°</text></g>
+<rect x="66" y="72" width="124" height="90" fill="url(#scan)"/></g>
+<path d="M76 90Q78 78 92 76" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".2"/></g>
+</g></g></g>
+</svg>
