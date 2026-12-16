@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Pingo front jump</title>
+  <defs><clipPath id="eyeclip"><ellipse rx="7.5" ry="8"/></clipPath></defs>
+  <g id="pingo" transform="scale(8)" fill="none">
+    <ellipse id="shadow" cx="32" cy="56" rx="25" ry="4" fill="#153d35" opacity=".28">
+      <animate attributeName="rx" values="25;28;14;12;14;29;25;25" keyTimes="0;.18;.34;.45;.56;.7;.82;1" dur="3s" repeatCount="indefinite"/>
+    </ellipse>
+    <g id="hop">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -9;0 -11;0 -9;0 0;0 0;0 0" keyTimes="0;.18;.34;.45;.56;.7;.82;1" dur="3s" repeatCount="indefinite"/>
+    <g transform="translate(32 58)">
+    <g id="squash">
+      <animateTransform attributeName="transform" type="scale" values="1 1;1.04 .78;.74 .84;.78 .78;.76 .82;1.05 .78;.97 1.04;1 1" keyTimes="0;.18;.34;.45;.56;.7;.82;1" dur="3s" repeatCount="indefinite"/>
+    <g transform="translate(-32 -58)">
+    <g id="leg-left">
+      <animateTransform attributeName="transform" type="rotate" values="0 19 42;0 19 42;-32 19 42;-38 19 42;-28 19 42;0 19 42;0 19 42" keyTimes="0;.22;.34;.45;.56;.7;1" dur="3s" repeatCount="indefinite"/>
+      <path d="M19 37c-6-2-13 1-15 8-2 8 5 12 16 11l5-8z" fill="#3c9b69" stroke="#174d41" stroke-width="2.6" stroke-linejoin="round"/>
+    </g>
+    <g id="leg-right">
+      <animateTransform attributeName="transform" type="rotate" values="0 45 42;0 45 42;32 45 42;38 45 42;28 45 42;0 45 42;0 45 42" keyTimes="0;.22;.34;.45;.56;.7;1" dur="3s" repeatCount="indefinite"/>
+      <path d="M45 37c6-2 13 1 15 8 2 8-5 12-16 11l-5-8z" fill="#3c9b69" stroke="#174d41" stroke-width="2.6" stroke-linejoin="round"/>
+    </g>
+    <g id="body">
+      <path d="M11 47c0-6 5-12 9-15h24c4 3 9 9 9 15 0 8-8 12-21 12s-21-4-21-12z" fill="#6abf62" stroke="#174d41" stroke-width="2.6"/>
+      <path id="belly" d="M21 43h22c1 4 1 9-1 12-5 3-15 3-20 0-2-3-2-8-1-12z" fill="#d7ef9b"/>
+    </g>
+    <g id="head">
+      <path d="M14 24a11.5 11.5 0 1 1 21-10h1a11.5 11.5 0 1 1 17 14c4 4 6 8 4 13-3 7-12 10-25 10S10 48 7 41c-2-6 1-12 7-17z" fill="#80cf64" stroke="#174d41" stroke-width="2.8" stroke-linejoin="round"/>
+      <path id="chin" d="M10 37c2 7 10 11 22 11s20-4 22-11c-3-3-8-4-14-2-5 2-11 2-16 0-6-2-11-1-14 2z" fill="#a9df73"/>
+      <g id="face">
+        <g id="eye-left" transform="translate(24 20)"><ellipse rx="7.5" ry="8" fill="#fff4c4"/><g id="pupil-left"><animateTransform attributeName="transform" type="translate" values="0 0;0 2;0 -3;0 -2;0 2;0 0;0 0" keyTimes="0;.18;.34;.45;.62;.82;1" dur="3s" repeatCount="indefinite"/><ellipse cx="1" cy="1" rx="4" ry="5" fill="#163a30"/><circle cx="2.5" cy="-1.2" r="1.55" fill="#fff"/></g></g>
+        <g id="eye-right" transform="translate(45 20)"><ellipse rx="7.5" ry="8" fill="#fff4c4"/><g id="pupil-right"><animateTransform attributeName="transform" type="translate" values="0 0;0 2;0 -3;0 -2;0 2;0 0;0 0" keyTimes="0;.18;.34;.45;.62;.82;1" dur="3s" repeatCount="indefinite"/><ellipse cx="1" cy="1" rx="4" ry="5" fill="#163a30"/><circle cx="2.5" cy="-1.2" r="1.55" fill="#fff"/></g></g>
+        <g id="cheeks" fill="#efaa91"><ellipse cx="16" cy="36" rx="4" ry="2.3"/><ellipse cx="49" cy="36" rx="4" ry="2.3"/></g>
+        <g id="mouth">
+          <path id="mouth-closed" d="M24 36c3 4 13 6 19-1" stroke="#174d41" stroke-width="2.4" stroke-linecap="round"><animate attributeName="display" values="inline;none;inline" keyTimes="0;.26;.66" calcMode="discrete" dur="3s" repeatCount="indefinite"/></path>
+          <g id="mouth-open" display="none"><animate attributeName="display" values="none;inline;none" keyTimes="0;.26;.66" calcMode="discrete" dur="3s" repeatCount="indefinite"/>
+            <path d="M24 36c3 3 13 4 19-1-1 8-5 12-10 12s-8-4-9-11z" fill="#163a30" stroke="#174d41" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M28 44c2-3 8-3 10 0-2 3-8 3-10 0z" fill="#e8707f"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="foot-left"><animate attributeName="opacity" values="1;0;1" keyTimes="0;.24;.68" calcMode="discrete" dur="3s" repeatCount="indefinite"/><path d="M13 54h5M17 56h5" stroke="#174d41" stroke-width="1.8" stroke-linecap="round"/></g>
+    <g id="foot-right"><animate attributeName="opacity" values="1;0;1" keyTimes="0;.24;.68" calcMode="discrete" dur="3s" repeatCount="indefinite"/><path d="M46 54h5M42 56h5" stroke="#174d41" stroke-width="1.8" stroke-linecap="round"/></g>
+    </g></g></g>
+    </g>
+    <g id="fx" stroke="#174d41" stroke-width="1.2" stroke-linecap="round">
+      <path d="M22 53v6M32 52v8M42 53v6" opacity="0"><animate attributeName="opacity" values="0;0;.7;0;0" keyTimes="0;.24;.34;.46;1" dur="3s" repeatCount="indefinite"/></path>
+      <path d="M8 55l-5-2M10 59l-6 1M56 55l5-2M54 59l6 1" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.7;.84;1" calcMode="discrete" dur="3s" repeatCount="indefinite"/></path>
+    </g>
+  </g>
+</svg>

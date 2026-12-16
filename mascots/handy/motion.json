@@ -1,0 +1,30 @@
+{
+  "id": "handy",
+  "name": "Handy",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
+    "reactions": {
+      "thumbsup": { "file": "front/reactions/thumbsup.svg", "durationMs": 3500 },
+      "pew": { "file": "front/reactions/pew.svg", "durationMs": 3000 }
+    },
+    "on": {
+      "charging": ["thumbsup"],
+      "download-done": ["thumbsup"],
+      "timer-done": ["thumbsup", "pew"],
+      "countdown-done": ["pew"],
+      "click-spam": ["pew"],
+      "startup": ["thumbsup"],
+      "wake": ["thumbsup"],
+      "trash-emptied": ["pew"]
+    }
+  }
+}

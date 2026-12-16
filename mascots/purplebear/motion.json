@@ -1,0 +1,41 @@
+{
+  "id": "purplebear",
+  "name": "PurpleBear",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
+    "reactions": {
+      "wave": { "file": "front/reactions/wave.svg", "durationMs": 3000 },
+      "jump": { "file": "front/reactions/jump.svg", "durationMs": 3000 },
+      "dance": { "file": "front/reactions/dance.svg", "durationMs": 3867 },
+      "sleep": { "file": "front/reactions/sleep.svg", "durationMs": 6000 },
+      "love": { "file": "front/reactions/love.svg", "durationMs": 4000 },
+      "scare": { "file": "front/reactions/scare.svg", "durationMs": 3000 },
+      "angry": { "file": "front/reactions/angry.svg", "durationMs": 4000 },
+      "sneeze": { "file": "front/reactions/sneeze.svg", "durationMs": 3000 }
+    },
+    "on": {
+      "battery-low": ["scare"],
+      "charging": ["jump", "love"],
+      "unplugged": ["scare", "angry"],
+      "download-done": ["jump", "wave", "love"],
+      "cpu-high": ["angry", "scare"],
+      "timer-done": ["wave", "jump"],
+      "countdown-done": ["jump"],
+      "mood:dance": ["dance"],
+      "mood:sleep": ["sleep"],
+      "click-spam": ["angry", "scare"],
+      "startup": ["wave"],
+      "wake": ["jump", "wave"],
+      "trash-emptied": ["sneeze"]
+    }
+  }
+}

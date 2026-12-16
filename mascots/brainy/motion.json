@@ -1,0 +1,31 @@
+{
+  "id": "brainy",
+  "name": "Brainy",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
+    "reactions": {
+      "thinking": { "file": "front/reactions/thinking.svg", "durationMs": 3000 },
+      "overload": { "file": "front/reactions/overload.svg", "durationMs": 3500 }
+    },
+    "on": {
+      "battery-low": ["overload"],
+      "unplugged": ["overload"],
+      "cpu-high": ["overload"],
+      "click-spam": ["overload"],
+      "timer-done": ["thinking"],
+      "countdown-done": ["thinking"],
+      "startup": ["thinking"],
+      "wake": ["thinking"],
+      "trash-emptied": ["thinking"]
+    }
+  }
+}

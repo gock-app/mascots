@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Brainy front still — anatomical layers</title>
+  <!-- Coordinates are the sketch at 3x; the group below fits them to the 512 canvas. -->
+  <g id="brainy" data-anatomy="brainy" transform="translate(24 64) scale(.295)">
+    <g id="pulse" transform="translate(790 660)"><g>
+    <animateTransform attributeName="transform" type="scale" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1" values="1 1;1.02 1.03;1 1"/>
+    <g transform="translate(-790 -660)">
+    <g id="cortex" data-anatomy="cortex">
+      <path id="cortex-outline" fill="#24030c" d="M780 68Q905 45 1030 72L1175 205L1190 228Q1250 220 1305 255Q1385 295 1410 375L1418 430L1480 470Q1545 515 1548 560L1558 660L1555 815L1525 862L1425 945L1395 1012Q1385 1055 1350 1072L1240 1137L1180 1130L1020 1095L962 1112L900 1117L800 1160L700 1215Q640 1252 590 1248Q560 1248 525 1225L440 1180L360 1193L240 1150Q180 1140 150 1115L80 1040L32 935L35 885L50 835L25 768L20 720L38 590L72 532L160 400Q180 385 205 383L320 350Q350 280 390 242L440 205Q510 165 575 150L645 146L722 92Z"/>
+      <path id="cortex-surface" fill="#fe6977" d="M800 102L915 96L1012 108L1140 232L1148 265L1190 268L1238 262L1298 286Q1345 310 1365 355L1378 390L1382 450L1455 497L1515 557L1522 660L1516 800L1495 835L1420 890L1372 828L1358 848L1385 935L1355 1005L1340 1042L1235 1095L1180 1090L1030 1058L960 1070L895 1075L790 1122L690 1175L600 1208L512 1152L495 1130L440 1140L365 1150L250 1112L170 1080L105 1010L68 930L72 890L95 822L65 752L60 715L76 600L105 553L190 434L222 420L345 385L360 375Q385 305 420 265L462 236L580 180L645 180L700 165L736 124Z"/>
+    </g>
+
+    <g id="lobe-top" data-anatomy="lobe-top">
+      <path id="lobe-top-shade" fill="#d41f42" d="M1140 232L1152 262L1125 345L1045 318L975 298L1070 290L1110 275Z"/>
+      <path id="lobe-top-highlight" fill="#ffa3aa" d="M878 125L935 119L990 138L1024 180L955 172Z"/>
+    </g>
+    <g id="lobe-crown" data-anatomy="lobe-crown">
+      <path id="lobe-crown-highlight" fill="#ffa3aa" d="M448 322L492 256L580 210L668 225L700 268L642 282L545 276Z"/>
+    </g>
+    <g id="lobe-back" data-anatomy="lobe-back">
+      <path id="lobe-back-shade" fill="#d41f42" d="M74 605L105 708L170 710L262 686L250 732L150 740L80 788L60 715Z"/>
+      <path id="lobe-back-highlight" fill="#ffa3aa" d="M172 586L178 520L230 448L300 430L338 448L265 470L224 522Z"/>
+    </g>
+    <g id="lobe-center" data-anatomy="lobe-center">
+      <path id="lobe-center-highlight" fill="#ffa3aa" d="M800 500L842 420L880 395L960 352L1087 400L1120 475L1050 456L970 432L900 436L850 480Z"/>
+    </g>
+    <g id="lobe-front" data-anatomy="lobe-front">
+      <path id="lobe-front-shade" fill="#d41f42" d="M1325 745L1348 705L1420 800L1516 738L1516 800L1495 835L1420 890L1372 828Z"/>
+    </g>
+    <g id="lobe-low" data-anatomy="lobe-low">
+      <path id="lobe-low-shade" fill="#a9132f" d="M105 1010L180 1085L355 1110L470 1048L585 1005L565 1080L495 1130L440 1140L365 1150L250 1112L170 1080Z"/>
+      <path id="lobe-low-highlight" fill="#ffa3aa" d="M76 885L100 828L162 772L182 800L120 852Z M118 892L165 810L200 798L236 815L190 856L160 932Z"/>
+    </g>
+    <g id="lobe-base" data-anatomy="lobe-base">
+      <path id="lobe-base-shade" fill="#d41f42" d="M645 975L715 942L696 1055L800 1092L690 1175L600 1208L512 1152L495 1130L570 1108L608 1100L628 1055Z M1060 1000L1115 1028L1200 1040L1268 988L1350 968L1385 935L1355 1005L1340 1042L1235 1095L1180 1090L1050 1058Z"/>
+      <path id="lobe-base-rim" fill="#a9132f" d="M790 1096L962 1052L1005 1028L960 1070L895 1075L790 1122L690 1175Z M1052 1040L1180 1072L1270 1062L1345 1025L1340 1042L1235 1095L1180 1090L1050 1058Z"/>
+    </g>
+
+    <g id="folds" data-anatomy="folds">
+      <g id="fold-crown" data-anatomy="fold">
+        <path fill="#24030c" d="M688 152L722 164L792 205L828 248L772 215L700 186Z"/>
+      </g>
+      <g id="fold-front" data-anatomy="fold">
+        <path fill="#24030c" d="M1146 258L1196 232L1190 300L1165 355L1130 345L1150 300Z"/>
+      </g>
+      <g id="fold-central" data-anatomy="fold">
+        <path fill="#8e1430" d="M605 385L660 398L718 408L855 340L942 283L958 283L1135 340L1205 402L1242 462L1222 478L1188 412L1118 362L955 318L852 376L738 450L705 500L682 678L600 662L545 640L668 636L690 492L678 452Z"/>
+        <path fill="#24030c" d="M603 383L682 450L712 476L700 520L682 678L622 664L546 640L604 634L668 640L688 522L690 480L672 456Z M712 432L856 342L955 298L1132 345L1202 398L1240 462L1270 470L1337 518L1256 492L1172 518L1222 476L1188 418L1118 364L955 320L852 378L736 452L705 500L700 478Z"/>
+      </g>
+      <g id="fold-back" data-anatomy="fold">
+        <path fill="#8e1430" d="M488 415L500 480L510 545L458 558L366 612L346 680L322 752L345 795L300 752L250 732L262 686L318 575L460 522L480 500Z"/>
+        <path fill="#24030c" d="M486 410L510 535L505 548L456 562L372 612L346 680L322 752L342 794L300 758L294 738L318 728L338 660L362 600L452 540L496 524L482 468L474 460Z"/>
+      </g>
+      <g id="fold-side" data-anatomy="fold">
+        <path fill="#24030c" d="M75 792L150 740L232 734L300 750L345 795L292 768L225 760L166 772L105 828L88 822Z"/>
+      </g>
+      <g id="fold-main" data-anatomy="fold">
+        <path fill="#8e1430" d="M300 945L370 872L430 836L488 795L560 838L642 880L720 860L838 820L872 732L912 610L960 578L1052 618L1160 660L1278 696L1308 700L1368 636L1352 690L1322 748L1290 738L1188 714L1000 682L920 712L890 792L862 884L760 915L712 944L645 975L628 1055L608 1100L570 1165L495 1130L558 1082L588 992L598 940L545 888L480 868L405 884Z"/>
+        <path fill="#24030c" d="M302 946L372 882L478 845L546 868L604 920L545 888L480 872L412 884L362 914Z M916 608L894 700L862 800L838 822L870 812L898 742L920 652L938 604Z M918 712L960 686L1000 682L1062 692L1190 714L1290 736L1330 770L1385 868L1415 898L1388 912L1340 830L1286 756L1190 732L1050 700L1000 694L952 708L915 745L892 800Z M495 1130L532 1120L500 1152L470 1148Z"/>
+      </g>
+      <g id="fold-notch" data-anatomy="fold">
+        <path fill="#8e1430" d="M1078 868L1212 908L1166 946L1122 926L1082 942L1062 1000L1052 1060L1000 1092L962 1070L1002 1030L1040 968Z"/>
+        <path fill="#24030c" d="M1078 866L1212 908L1172 914L1074 886Z M1078 926L1086 942L1068 1010L1056 1062L1022 1082L1040 1040L1046 972Z"/>
+      </g>
+    </g>
+    <g id="impulses" data-anatomy="impulses" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <defs>
+        <path id="i-back" pathLength="1000" stroke-dasharray="220 2000" stroke-dashoffset="240" d="M490 430L500 540L460 548L370 605L335 690L325 750L250 735L170 750L90 805">
+          <animate attributeName="stroke-dashoffset" dur="3s" repeatCount="indefinite" keyTimes="0;0.35;1" values="240;-1040;-1040"/>
+        </path>
+        <path id="i-central" pathLength="1000" stroke-dasharray="220 2000" stroke-dashoffset="240" d="M560 640L675 660L690 560L700 470L850 360L950 300L1125 350L1200 415L1240 465L1325 510">
+          <animate attributeName="stroke-dashoffset" dur="3s" repeatCount="indefinite" keyTimes="0;0.2;0.6;1" values="240;240;-1040;-1040"/>
+        </path>
+        <path id="i-main" pathLength="1000" stroke-dasharray="220 2000" stroke-dashoffset="240" d="M330 925L490 830L600 900L720 900L860 850L940 600L1060 640L1180 690L1300 715L1360 650">
+          <animate attributeName="stroke-dashoffset" dur="3s" repeatCount="indefinite" keyTimes="0;0.4;0.85;1" values="240;240;-1040;-1040"/>
+        </path>
+        <path id="i-low" pathLength="1000" stroke-dasharray="300 2000" stroke-dashoffset="320" d="M930 700L1060 690L1280 740L1380 880M1180 910L1090 890L1070 940L1040 1065">
+          <animate attributeName="stroke-dashoffset" dur="3s" repeatCount="indefinite" keyTimes="0;0.6;1" values="320;320;-1040"/>
+        </path>
+      </defs>
+      <g stroke="#ffd84d" stroke-width="80" opacity=".55">
+        <use href="#i-back"/><use href="#i-central"/><use href="#i-main"/><use href="#i-low"/>
+      </g>
+      <g stroke="#fff6c8" stroke-width="34">
+        <use href="#i-back"/><use href="#i-central"/><use href="#i-main"/><use href="#i-low"/>
+      </g>
+    </g>
+    </g></g></g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "id": "beaty",
+  "name": "Beaty",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
+    "reactions": {
+      "love": { "file": "front/reactions/love.svg", "durationMs": 3500 },
+      "heartbreak": { "file": "front/reactions/heartbreak.svg", "durationMs": 3800 }
+    },
+    "on": {
+      "battery-low": ["heartbreak"],
+      "charging": ["love"],
+      "unplugged": ["heartbreak"],
+      "download-done": ["love"],
+      "cpu-high": ["heartbreak"],
+      "timer-done": ["love"],
+      "countdown-done": ["love"],
+      "click-spam": ["heartbreak"],
+      "startup": ["love"],
+      "wake": ["love"],
+      "trash-emptied": ["heartbreak"]
+    }
+  }
+}

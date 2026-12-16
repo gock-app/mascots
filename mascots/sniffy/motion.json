@@ -1,0 +1,28 @@
+{
+  "id": "sniffy",
+  "name": "Sniffy",
+  "version": "1.0.0",
+  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
+  "phrases": {
+    "pt-BR": "phrases/pt-BR.json",
+    "en-US": "phrases/en-US.json",
+    "es-ES": "phrases/es-ES.json"
+  },
+  "front": {
+    "still": "front/base/still.png",
+    "idle": "front/base/idle.svg",
+    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
+    "reactions": {
+      "sneeze": { "file": "front/reactions/sneeze.svg", "durationMs": 3200 },
+      "stink": { "file": "front/reactions/stink.svg", "durationMs": 3500 }
+    },
+    "on": {
+      "battery-low": ["stink"],
+      "cpu-high": ["stink"],
+      "click-spam": ["sneeze"],
+      "startup": ["sneeze"],
+      "wake": ["sneeze"],
+      "trash-emptied": ["sneeze", "stink"]
+    }
+  }
+}

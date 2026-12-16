@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Beaty front still — anatomical layers</title>
+  <!-- Coordinates are the sketch at 3x; the group below fits them to the 512 canvas. -->
+  <g id="beaty" data-anatomy="beaty" transform="translate(56 19) scale(.31)">
+    <animateTransform attributeName="transform" type="translate" additive="sum" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.12;0.22;0.6;0.72;0.82;0.9;1" values="0 0;0 0;32 149;32 149;-32 -89;13 45;0 0;0 0"/>
+    <animateTransform attributeName="transform" type="scale" additive="sum" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.12;0.22;0.6;0.72;0.82;0.9;1" values="1 1;1 1;0.95 0.9;0.95 0.9;1.05 1.06;0.98 0.97;1 1;1 1"/>
+    <g id="vein" data-anatomy="vein">
+      <path id="vein-outline" fill="#24030c" d="M235 312Q228 275 265 240L338 168Q420 118 490 128L522 142L556 262L602 318L592 360L562 478L385 490L365 455L355 415L300 366L245 340Z"/>
+      <path id="vein-skin" fill="#ce1330" d="M268 305L490 160L530 265L574 345L545 462L408 476L390 400L340 350L290 326Z"/>
+      <path id="vein-shade" fill="#950c22" d="M340 350L392 318L442 372L462 455L410 472L390 400Z"/>
+      <path id="vein-rim" fill="#fdc98c" d="M255 300Q262 255 330 195Q400 143 470 148Q498 165 470 208Q420 272 340 305Q272 332 255 300Z"/>
+      <path id="vein-hole" fill="#24030c" d="M292 282Q298 250 350 210Q410 170 448 175Q465 195 437 227Q390 276 330 286Q292 298 292 282Z"/>
+    </g>
+
+    <g id="aorta" data-anatomy="aorta">
+      <path id="aorta-outline" fill="#24030c" d="M562 472L558 400L625 268L720 170L768 58Q798 35 852 40Q960 58 1016 128Q1038 165 1000 182L966 262L946 332L860 384L762 482L700 600Z"/>
+      <path id="aorta-skin" fill="#ce1330" d="M590 468L608 370L660 288L745 188L794 82L992 170L944 240L918 318L828 376L740 470L706 548Z"/>
+      <path id="aorta-shade" fill="#950c22" d="M946 238L918 318L828 376L800 392L880 300L902 236ZM590 468L608 420L690 478L706 548Z"/>
+      <path id="aorta-highlight" fill="#ff8591" d="M660 356L682 292L776 236L800 192L808 146L832 157L806 240L772 264L700 326Z"/>
+      <path id="aorta-rim" fill="#fdc98c" d="M800 72Q830 52 890 66Q972 90 1006 140Q1012 168 972 164Q902 162 848 134Q798 108 800 72Z"/>
+      <path id="aorta-hole" fill="#24030c" d="M834 84Q870 70 920 88Q968 112 976 137Q930 144 884 123Q840 106 834 84Z"/>
+    </g>
+
+    <g id="ventricles" data-anatomy="ventricles">
+      <path id="ventricles-outline" fill="#24030c" d="M48 800L178 532L230 505L365 458Q425 438 482 440L562 464L662 515L702 560L800 500L1012 558L1132 640L1204 766L1190 900L1164 1055L1052 1192L972 1288L702 1488L645 1494L550 1462L490 1422L215 1196L168 1112L108 958Z"/>
+      <path id="ventricles-skin" fill="#ce1330" d="M94 795L200 556L250 534L380 488L475 470L560 494L652 545L700 594L800 530L990 588L1100 660L1166 772L1150 900L1125 1035L1025 1170L940 1265L692 1450L580 1432L505 1390L250 1166L200 1092L150 962Z">
+        <animate attributeName="fill" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.12;0.28;0.6;0.75;1" values="#ce1330;#ce1330;#83243c;#83243c;#ce1330;#ce1330"/>
+      </path>
+      <path id="ventricles-shade" fill="#950c22" d="M94 805L150 868L235 975L292 954L395 866L330 958L290 1012L264 1130L216 1100L150 962ZM264 1130L355 1150L420 1232L505 1270L635 1308L722 1214L800 1180L942 1100L1002 1090L1012 1002L952 878L1010 938L1056 1006L1140 904L1125 1035L1025 1170L940 1265L692 1450L580 1432L505 1390L250 1166ZM1018 662L1052 660L1166 772L1060 722Z"/>
+      <path id="ventricle-left-highlight" fill="#ff8591" d="M184 706L234 588L382 520L510 552L420 590L362 600L272 730L236 778Z"/>
+      <path id="ventricle-right-highlight" fill="#ff8591" d="M482 935L524 832L650 780L656 795L596 850L546 962Z"/>
+      <path id="septum-shade" fill="#950c22" d="M510 690L604 715L542 732L478 776L522 726Z"/>
+      <path id="septum" data-anatomy="septum" fill="#24030c" d="M712 702L660 706L560 732L482 790L418 858L368 930L344 1080L380 1152L364 1080L382 992L422 906L482 836L548 766L642 724ZM672 662L655 700L600 716L560 732L660 714Z"/>
+    </g>
+
+    <g id="pulmonary" data-anatomy="pulmonary">
+      <path id="pulmonary-outline" fill="#24030c" d="M684 615L722 528L772 448Q830 378 900 358L1048 318L1108 294Q1150 280 1182 308Q1240 385 1242 470Q1236 526 1200 530L1100 532L1032 556L992 585L952 662L905 712L880 660L720 640Z"/>
+      <path id="pulmonary-skin" fill="#ce1330" d="M706 616L790 456L862 390L962 368L1116 318L1184 508L1080 506L992 530L942 572L912 648L850 735L780 800L700 830L645 730Z">
+        <animate attributeName="fill" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.12;0.28;0.6;0.75;1" values="#ce1330;#ce1330;#83243c;#83243c;#ce1330;#ce1330"/>
+      </path>
+      <path id="pulmonary-shade" fill="#950c22" d="M886 620L906 540L942 510L1080 478L1154 498L1080 506L992 530L942 572L912 648Z"/>
+      <path id="pulmonary-highlight" fill="#ff8591" d="M746 614L794 482L850 420L960 390L1014 390L940 430L850 462L800 540Z"/>
+      <path id="pulmonary-rim" fill="#fdc98c" d="M1122 326Q1148 302 1176 330Q1218 382 1220 450Q1222 500 1186 496Q1145 478 1126 420Q1106 352 1122 326Z"/>
+      <path id="pulmonary-hole" fill="#24030c" d="M1143 352Q1160 338 1176 362Q1200 405 1198 456Q1196 478 1178 464Q1155 442 1144 400Q1132 362 1143 352Z"/>
+    </g>
+
+    <g id="coronaries" data-anatomy="coronaries" fill="#24030c">
+      <path id="coronary-front" d="M660 938L690 880L745 844L812 800L852 758L836 792L816 826L852 880L882 935L886 978L858 926L820 862L802 832L786 872L776 940L798 1000L760 1040L730 1096L762 1012L778 970L766 856L710 882Z"/>
+      <path id="coronary-back" d="M905 702L940 620L968 596L956 650L1002 710L1036 760L1046 802L1008 746L955 690Z"/>
+      <path id="coronary-low" d="M528 1172L514 1240L520 1300L514 1356L494 1346L498 1260ZM1018 942L1032 1000L1026 1112L998 1142L1006 1050Z"/>
+    </g>
+    <g id="crack" data-anatomy="crack" fill="none" stroke-linejoin="miter" opacity="0">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.18;0.2;0.66;0.76;1" values="0;0;1;1;0;0"/>
+      <path pathLength="100" stroke="#24030c" stroke-width="64" stroke-dasharray="100 200" d="M668 478L590 640L716 770L580 920L700 1070L590 1220L668 1460">
+        <animate attributeName="stroke-dashoffset" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.18;0.36;1" values="100;100;0;0"/>
+      </path>
+      <path pathLength="100" stroke="#ffd9de" stroke-width="16" stroke-dasharray="100 200" d="M668 478L590 640L716 770L580 920L700 1070L590 1220L668 1460">
+        <animate attributeName="stroke-dashoffset" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.18;0.36;1" values="100;100;0;0"/>
+      </path>
+    </g>
+    <g id="bandage" data-anatomy="bandage" opacity="0">
+      <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" keyTimes="0;0.52;0.56;0.9;0.97;1" values="0;0;1;1;0;0"/>
+      <g transform="translate(650 920) rotate(-24)">
+        <rect x="-240" y="-85" width="480" height="170" rx="80" fill="#fdc98c" stroke="#24030c" stroke-width="28"/>
+        <rect x="-85" y="-70" width="170" height="140" rx="20" fill="#ffe1bd"/>
+        <path fill="#c9885a" d="M-175-30h22v22h-22zM-175 25h22v22h-22zM155-30h22v22h-22zM155 25h22v22h-22z"/>
+      </g>
+    </g>
+  </g>
+</svg>

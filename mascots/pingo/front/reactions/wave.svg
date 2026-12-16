@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Pingo front wave</title>
+  <defs><clipPath id="eyeclip"><ellipse rx="7.5" ry="8"/></clipPath></defs>
+  <g id="pingo" transform="scale(8)" fill="none">
+    <ellipse id="shadow" cx="32" cy="56" rx="25" ry="4" fill="#153d35" opacity=".28"/>
+    <g id="hop">
+    <g id="leg-left"><path d="M19 37c-6-2-13 1-15 8-2 8 5 12 16 11l5-8z" fill="#3c9b69" stroke="#174d41" stroke-width="2.6" stroke-linejoin="round"/></g>
+    <g id="leg-right"><path d="M45 37c6-2 13 1 15 8 2 8-5 12-16 11l-5-8z" fill="#3c9b69" stroke="#174d41" stroke-width="2.6" stroke-linejoin="round"/></g>
+    <g id="body">
+      <path d="M11 47c0-6 5-12 9-15h24c4 3 9 9 9 15 0 8-8 12-21 12s-21-4-21-12z" fill="#6abf62" stroke="#174d41" stroke-width="2.6"/>
+      <path id="belly" d="M21 43h22c1 4 1 9-1 12-5 3-15 3-20 0-2-3-2-8-1-12z" fill="#d7ef9b"/>
+    </g>
+    <g id="head">
+      <animateTransform attributeName="transform" type="rotate" values="0 32 46;-4 32 46;-2 32 46;-4 32 46;0 32 46" keyTimes="0;.2;.45;.7;1" dur="3s" repeatCount="indefinite"/>
+      <path d="M14 24a11.5 11.5 0 1 1 21-10h1a11.5 11.5 0 1 1 17 14c4 4 6 8 4 13-3 7-12 10-25 10S10 48 7 41c-2-6 1-12 7-17z" fill="#80cf64" stroke="#174d41" stroke-width="2.8" stroke-linejoin="round"/>
+      <path id="chin" d="M10 37c2 7 10 11 22 11s20-4 22-11c-3-3-8-4-14-2-5 2-11 2-16 0-6-2-11-1-14 2z" fill="#a9df73"/>
+      <g id="face">
+        <g id="eye-left" transform="translate(24 20)"><ellipse rx="7.5" ry="8" fill="#fff4c4"/><g id="pupil-left"><ellipse cx="1.5" cy="1" rx="4" ry="5" fill="#163a30"/><circle cx="3" cy="-1.2" r="1.55" fill="#fff"/></g></g>
+        <g id="eye-right" transform="translate(45 20)">
+          <ellipse rx="7.5" ry="8" fill="#fff4c4"/>
+          <g id="pupil-right"><ellipse cx="1.5" cy="1" rx="4" ry="5" fill="#163a30"/><circle cx="3" cy="-1.2" r="1.55" fill="#fff"/></g>
+          <g id="wink" display="none">
+            <animate attributeName="display" values="none;inline;none" keyTimes="0;.62;.8" calcMode="discrete" dur="3s" repeatCount="indefinite"/>
+            <ellipse rx="7.6" ry="8.1" fill="#80cf64"/><path d="M-5.5 3Q0 -2.5 5.5 3" stroke="#174d41" stroke-width="2" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g id="cheeks" fill="#efaa91"><ellipse cx="16" cy="36" rx="4.6" ry="2.6"/><ellipse cx="49" cy="36" rx="4.6" ry="2.6"/></g>
+        <g id="mouth">
+          <path d="M24 36c3 3 13 4 19-1-1 8-5 12-10 12s-8-4-9-11z" fill="#163a30" stroke="#174d41" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M28 44c2-3 8-3 10 0-2 3-8 3-10 0z" fill="#e8707f"/>
+        </g>
+      </g>
+    </g>
+    <g id="foot-left"><path d="M13 54h5M17 56h5" stroke="#174d41" stroke-width="1.8" stroke-linecap="round"/></g>
+    <g id="foot-right"><path d="M46 54h5M42 56h5" stroke="#174d41" stroke-width="1.8" stroke-linecap="round"/></g>
+    <g id="arm-right">
+      <animateTransform attributeName="transform" type="rotate" values="24 49 47;-12 49 47;4 49 47;-14 49 47;4 49 47;-14 49 47;-2 49 47;24 49 47" keyTimes="0;.14;.26;.38;.5;.62;.76;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;.07;.93" calcMode="discrete" dur="3s" repeatCount="indefinite"/>
+      <path d="M49 47Q58 43 57 33" stroke="#174d41" stroke-width="8" stroke-linecap="round"/>
+      <path d="M49 47Q58 43 57 33" stroke="#6abf62" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#80cf64" stroke="#174d41" stroke-width="1.6">
+        <circle cx="52.5" cy="27.5" r="2.3"/><circle cx="57" cy="25.5" r="2.3"/><circle cx="61" cy="28.5" r="2.3"/>
+        <circle cx="57" cy="31.5" r="4"/>
+      </g>
+    </g>
+    </g>
+    <g id="fx" stroke="#174d41" stroke-width="1" stroke-linecap="round">
+      <path d="M59 19l2-2.5M61.5 22.5l2.5-1M55.5 17.5l.5-3">
+        <animate attributeName="opacity" values="0;1;.2;1;.2;0" keyTimes="0;.2;.4;.55;.75;1" dur="3s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>
