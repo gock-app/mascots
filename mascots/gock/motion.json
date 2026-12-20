@@ -1,7 +1,7 @@
 {
   "id": "gock",
   "name": "Gock",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
   "phrases": {
     "pt-BR": "phrases/pt-BR.json",
@@ -15,6 +15,12 @@
     "reactions": {
       "angry": { "file": "front/reactions/angry.svg", "durationMs": 3000 },
       "dance": { "file": "front/reactions/dance.svg", "durationMs": 4000 },
+      "cry": { "file": "front/reactions/cry.svg", "durationMs": 3600 },
+      "eat": { "file": "front/reactions/eat.svg", "durationMs": 4000 },
+      "laugh": { "file": "front/reactions/laugh.svg", "durationMs": 3200 },
+      "scared": { "file": "front/reactions/scared.svg", "durationMs": 3000 },
+      "think": { "file": "front/reactions/think.svg", "durationMs": 4000 },
+      "yawn": { "file": "front/reactions/yawn.svg", "durationMs": 4000 },
       "hide": { "file": "front/reactions/hide.svg", "durationMs": 6000 },
       "jump": { "file": "front/reactions/jump.svg", "durationMs": 3000 },
       "love": { "file": "front/reactions/love.svg", "durationMs": 4000 },
@@ -25,18 +31,18 @@
       "wave": { "file": "front/reactions/wave.svg", "durationMs": 3000 }
     },
     "on": {
-      "battery-low": ["hide", "angry"],
+      "battery-low": ["hide", "angry", "cry", "scared"],
       "charging": ["jump", "turbo"],
-      "unplugged": ["hide", "angry"],
-      "download-done": ["jump", "wave", "love"],
-      "cpu-high": ["turbo", "angry"],
-      "timer-done": ["wave", "jump"],
-      "countdown-done": ["jump", "turbo"],
+      "unplugged": ["hide", "angry", "cry"],
+      "download-done": ["jump", "wave", "love", "eat", "laugh"],
+      "cpu-high": ["turbo", "angry", "think"],
+      "timer-done": ["wave", "jump", "laugh"],
+      "countdown-done": ["jump", "turbo", "laugh"],
       "mood:dance": ["dance"],
       "mood:sleep": ["sleep"],
-      "click-spam": ["angry", "hide"],
-      "startup": ["wave"],
-      "wake": ["jump", "wave"],
+      "click-spam": ["angry", "hide", "scared"],
+      "startup": ["wave", "yawn"],
+      "wake": ["jump", "wave", "yawn"],
       "trash-emptied": ["sneeze", "sniffing"]
     }
   }
