@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bitto shuffle — anatomical layers</title>
+  <defs>
+    <linearGradient id="casco" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#8b7cf0"/><stop offset=".55" stop-color="#5a48c4"/><stop offset="1" stop-color="#322472"/></linearGradient>
+    <radialGradient id="tela" cx=".45" cy=".4" r=".75"><stop stop-color="#1d3b52"/><stop offset=".7" stop-color="#0e1e30"/><stop offset="1" stop-color="#070f1b"/></radialGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#5a4bb8"/><stop offset="1" stop-color="#2a1e63"/></linearGradient>
+    <radialGradient id="mao" cx=".38" cy=".32" r=".75"><stop stop-color="#e9fffd"/><stop offset=".65" stop-color="#8fe6e0"/><stop offset="1" stop-color="#3c9ea8"/></radialGradient>
+  </defs>
+  <g id="bitto" data-anatomy="bitto" transform="scale(2)">
+    <g id="pose" data-anatomy="pose">
+      <!-- Side steps, left then right, with the arms running in opposition. -->
+      <animateTransform attributeName="transform" type="translate" dur="2s" repeatCount="indefinite" keyTimes="0;.25;.5;.75;1" values="0 0;-10 0;0 0;10 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
+    <g id="tail" data-anatomy="tail">
+      <animateTransform attributeName="transform" type="rotate" dur="1s" begin="-.2s" repeatCount="indefinite" values="14 150 196;-14 150 196;14 150 196" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+      <path d="M150 196C182 214 200 204 196 188C193 174 206 166 216 170" fill="none" stroke="#241a52" stroke-width="6" stroke-linecap="round"/>
+      <rect x="212" y="162" width="16" height="17" rx="4" fill="#ff5fa2"/><path d="M228 166h8M228 175h8" stroke="#c9d2e8" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+    <g id="leg-left" data-anatomy="leg-left">
+      <animateTransform attributeName="transform" type="translate" dur="1s" repeatCount="indefinite" keyTimes="0;.25;.5;1" values="0 0;0 -6;0 0;0 0" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
+      <path d="M108 196h18v26h-18Z" fill="#2a1e63"/><path d="M104 217c10-4 22-2 23 7v10c0 2-2 3-4 3h-26c-5 0-6-6-3-10 2-4 6-8 10-10Z" fill="#ff5fa2"/>
+    </g>
+    <g id="leg-right" data-anatomy="leg-right">
+      <animateTransform attributeName="transform" type="translate" dur="1s" repeatCount="indefinite" keyTimes="0;.5;.75;1" values="0 0;0 0;0 -6;0 0" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
+      <path d="M132 196h18v26h-18Z" fill="#2a1e63"/><path d="M154 217c-10-4-22-2-23 7v10c0 2 2 3 4 3h26c5 0 6-6 3-10-2-4-6-8-10-10Z" fill="#ff5fa2"/>
+    </g>
+    <g id="upper-body" data-anatomy="upper-body">
+      <animateTransform attributeName="transform" type="translate" dur="0.5s" repeatCount="indefinite" values="0 2;0 -2;0 2" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+      <animateTransform attributeName="transform" additive="sum" type="rotate" dur="2s" repeatCount="indefinite" keyTimes="0;.25;.5;.75;1" values="0 129 196;-5 129 196;0 129 196;5 129 196;0 129 196" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
+      <g id="torso" data-anatomy="torso">
+        <path d="M108 150h42c8 0 12 6 13 14l4 32c1 9-5 14-14 14h-48c-9 0-15-5-14-14l4-32c1-8 5-14 13-14Z" fill="url(#corpo)"/>
+        <rect x="113" y="171" width="32" height="20" rx="5" fill="#0e1e30"/>
+        <circle cx="120" cy="181" r="3.2" fill="#47f0e0"><animate attributeName="opacity" dur="0.5s" repeatCount="indefinite" calcMode="discrete" values="1;.2"/></circle>
+        <circle cx="129" cy="181" r="3.2" fill="#ffd84d"><animate attributeName="opacity" dur="0.5s" repeatCount="indefinite" calcMode="discrete" values=".2;1"/></circle>
+        <circle cx="138" cy="181" r="3.2" fill="#ff5fa2"><animate attributeName="opacity" dur="0.5s" repeatCount="indefinite" calcMode="discrete" values="1;.2"/></circle>
+      </g>
+      <g id="head" data-anatomy="head">
+        <animateTransform attributeName="transform" type="rotate" dur="2s" begin="-.12s" repeatCount="indefinite" keyTimes="0;.25;.5;.75;1" values="0 129 152;8 129 152;0 129 152;-8 129 152;0 129 152" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"/>
+        <g id="antenna" data-anatomy="antenna">
+          <animateTransform attributeName="transform" type="rotate" dur="0.5s" begin="-.1s" repeatCount="indefinite" values="-14 132 50;14 132 50;-14 132 50" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+          <path d="M132 50C132 40 138 32 148 27" fill="none" stroke="#322472" stroke-width="5" stroke-linecap="round"/><circle cx="151" cy="25" r="9" fill="#ffd84d" stroke="#c99a12" stroke-width="2"/>
+        </g>
+        <g id="casing" data-anatomy="casing">
+          <rect x="54" y="66" width="14" height="44" rx="7" fill="#322472"/><rect x="190" y="66" width="14" height="44" rx="7" fill="#322472"/>
+          <path d="M88 48h82c19 0 28 10 28 29v52c0 19-9 29-28 29H88c-19 0-28-10-28-29V77c0-19 9-29 28-29Z" fill="url(#casco)"/>
+        </g>
+        <path id="screen" d="M88 62h82c12 0 16 6 16 17v48c0 11-4 17-16 17H88c-12 0-16-6-16-17V79c0-11 4-17 16-17Z" fill="url(#tela)" stroke="#231860" stroke-width="3"/>
+        <g id="face" data-anatomy="face" fill="none" stroke="#47f0e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path id="eyes-happy" d="M94 100q9-20 18 0M146 100q9-20 18 0"/>
+          <path id="mouth" d="M112 119q17 18 34 0"/>
+        </g>
+      </g>
+      <g id="arm-left" data-anatomy="arm-left">
+        <animateTransform attributeName="transform" type="rotate" dur="1s" repeatCount="indefinite" values="-10 103 162;50 103 162;-10 103 162" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+        <path d="M103 162L78 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"/>
+        <path d="M78 186c9 0 13 7 12 14-1 8-7 12-13 11-4 0-5-4-4-7-4 3-9 1-9-4 0-8 6-14 14-14Z" fill="url(#mao)"/>
+      </g>
+      <g id="arm-right" data-anatomy="arm-right">
+        <animateTransform attributeName="transform" type="rotate" dur="1s" repeatCount="indefinite" values="-50 155 162;10 155 162;-50 155 162" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+        <path d="M155 162L180 192" fill="none" stroke="#453799" stroke-width="13" stroke-linecap="round"/>
+        <path d="M180 186c-9 0-13 7-12 14 1 8 7 12 13 11 4 0 5-4 4-7 4 3 9 1 9-4 0-8-6-14-14-14Z" fill="url(#mao)"/>
+      </g>
+    </g>
+    </g>
+  </g>
+</svg>
