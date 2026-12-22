@@ -2,7 +2,7 @@
   "entries": [
     { "id": "gock", "name": "Gock", "version": "2.0.0" },
     { "id": "bitto", "name": "Bitto", "version": "2.0.0" },
-    { "id": "lippy", "name": "Lippy", "version": "2.0.0" },
+    { "id": "lippy", "name": "Lippy", "version": "2.0.1" },
     { "id": "lag", "name": "Lag", "version": "2.0.0" },
     { "id": "beaty", "name": "Beaty", "version": "2.0.0" },
     { "id": "blinky", "name": "Blinky", "version": "2.0.0" },
