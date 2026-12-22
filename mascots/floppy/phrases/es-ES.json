@@ -1,16 +1,18 @@
-[
-  "¡Hola! Soy Floppy, 1,44 MB de pura amistad.",
-  "¿Ya has guardado hoy? Yo lo haría.",
-  "Soy el icono de guardar en persona.",
-  "No me acerques a los imanes, por favor.",
-  "Inserta el disco 2 para continuar. Es broma.",
-  "En mis tiempos, un juego venía en ocho disquetes.",
-  "Un Ctrl+S de vez en cuando no hace daño a nadie.",
-  "Bebe agua. Yo te guardo el sitio.",
-  "Mi etiqueta dice: no borrar.",
-  "Pausa rápida: levántate y estira las piernas.",
-  "Haz una copia de seguridad. Te lo dice alguien que se corrompió.",
-  "El espacio en disco es cosa seria.",
-  "Lo recuerdo todo, mientras quepa en 1,44 MB.",
-  "Tu trabajo va genial. Guárdalo."
-]
+{
+  "spontaneous": [
+    "¡Hola! Soy Floppy, 1,44 MB de pura amistad.",
+    "¿Ya has guardado hoy? Yo lo haría.",
+    "Soy el icono de guardar en persona.",
+    "No me acerques a los imanes, por favor.",
+    "Inserta el disco 2 para continuar. Es broma.",
+    "En mis tiempos, un juego venía en ocho disquetes.",
+    "Un Ctrl+S de vez en cuando no hace daño a nadie.",
+    "Bebe agua. Yo te guardo el sitio.",
+    "Mi etiqueta dice: no borrar.",
+    "Pausa rápida: levántate y estira las piernas.",
+    "Haz una copia de seguridad. Te lo dice alguien que se corrompió.",
+    "El espacio en disco es cosa seria.",
+    "Lo recuerdo todo, mientras quepa en 1,44 MB.",
+    "Tu trabajo va genial. Guárdalo."
+  ]
+}

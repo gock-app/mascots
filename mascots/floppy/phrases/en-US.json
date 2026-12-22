@@ -1,16 +1,18 @@
-[
-  "Hi! I'm Floppy, 1.44 MB of pure friendship.",
-  "Saved anything today? I would.",
-  "I'm the save icon in person.",
-  "Keep me away from magnets, please.",
-  "Insert disk 2 to continue. Just kidding.",
-  "Back in my day, a game came on eight floppies.",
-  "A Ctrl+S now and then never hurt anyone.",
-  "Drink some water. I'll hold your place.",
-  "My label says: do not erase.",
-  "Quick break: stand up and stretch your legs.",
-  "Make a backup. Trust someone who got corrupted.",
-  "Disk space is serious business.",
-  "I remember everything, as long as it fits in 1.44 MB.",
-  "Your work is looking great. Save it."
-]
+{
+  "spontaneous": [
+    "Hi! I'm Floppy, 1.44 MB of pure friendship.",
+    "Saved anything today? I would.",
+    "I'm the save icon in person.",
+    "Keep me away from magnets, please.",
+    "Insert disk 2 to continue. Just kidding.",
+    "Back in my day, a game came on eight floppies.",
+    "A Ctrl+S now and then never hurt anyone.",
+    "Drink some water. I'll hold your place.",
+    "My label says: do not erase.",
+    "Quick break: stand up and stretch your legs.",
+    "Make a backup. Trust someone who got corrupted.",
+    "Disk space is serious business.",
+    "I remember everything, as long as it fits in 1.44 MB.",
+    "Your work is looking great. Save it."
+  ]
+}

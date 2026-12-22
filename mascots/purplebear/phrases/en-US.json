@@ -1,16 +1,18 @@
-[
-  "A bear hug fixes more bugs than you'd think.",
-  "Take a deep breath. Even bears hibernate sometimes.",
-  "Did you save the file? I'll stand guard.",
-  "Tests passing? That deserves a little dance.",
-  "Drink some water. Bears need to hydrate too.",
-  "One step at a time. Or one paw at a time.",
-  "If it errors, don't growl. Read the message calmly.",
-  "How about a break? I'm already sleepy.",
-  "Small commit, happy bear.",
-  "I'll watch your code while you rest.",
-  "Honey on your keyboard? I'll help clean it.",
-  "Hi! I'm here if you need me.",
-  "Annoying bug? A big bear will handle it.",
-  "Rest your eyes. Look far away for a minute."
-]
+{
+  "spontaneous": [
+    "A bear hug fixes more bugs than you'd think.",
+    "Take a deep breath. Even bears hibernate sometimes.",
+    "Did you save the file? I'll stand guard.",
+    "Tests passing? That deserves a little dance.",
+    "Drink some water. Bears need to hydrate too.",
+    "One step at a time. Or one paw at a time.",
+    "If it errors, don't growl. Read the message calmly.",
+    "How about a break? I'm already sleepy.",
+    "Small commit, happy bear.",
+    "I'll watch your code while you rest.",
+    "Honey on your keyboard? I'll help clean it.",
+    "Hi! I'm here if you need me.",
+    "Annoying bug? A big bear will handle it.",
+    "Rest your eyes. Look far away for a minute."
+  ]
+}

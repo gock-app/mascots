@@ -1,8 +1,10 @@
-[
-  "Hay algo en el aire.",
-  "Snif. Huele a plazo vencido.",
-  "No es asunto mío, pero lo olfateé.",
-  "¿Alguien hizo café y no me avisó?",
-  "Este código no huele bien.",
-  "¡Achís! Perdón, fue el polvo de tu escritorio."
-]
+{
+  "spontaneous": [
+    "Hay algo en el aire.",
+    "Snif. Huele a plazo vencido.",
+    "No es asunto mío, pero lo olfateé.",
+    "¿Alguien hizo café y no me avisó?",
+    "Este código no huele bien.",
+    "¡Achís! Perdón, fue el polvo de tu escritorio."
+  ]
+}

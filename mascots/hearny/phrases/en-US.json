@@ -1,8 +1,10 @@
-[
-  "Go on, I'm all ears.",
-  "I heard a download finish.",
-  "What was that? Oh, just the fan.",
-  "Good song. Leave it on.",
-  "Too loud! Tell me when it's over.",
-  "I heard you sigh. Break time?"
-]
+{
+  "spontaneous": [
+    "Go on, I'm all ears.",
+    "I heard a download finish.",
+    "What was that? Oh, just the fan.",
+    "Good song. Leave it on.",
+    "Too loud! Tell me when it's over.",
+    "I heard you sigh. Break time?"
+  ]
+}

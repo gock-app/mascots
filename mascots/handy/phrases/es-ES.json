@@ -1,8 +1,10 @@
-[
-  "Mira allí. Es contigo.",
-  "Descarga lista. ¡Choca esos cinco!",
-  "Pulgar arriba. Adelante.",
-  "¡Pium! Una tarea menos.",
-  "Cinco dedos, todos contados.",
-  "¿Te echo una mano?"
-]
+{
+  "spontaneous": [
+    "Mira allí. Es contigo.",
+    "Descarga lista. ¡Choca esos cinco!",
+    "Pulgar arriba. Adelante.",
+    "¡Pium! Una tarea menos.",
+    "Cinco dedos, todos contados.",
+    "¿Te echo una mano?"
+  ]
+}

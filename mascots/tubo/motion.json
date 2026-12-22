@@ -1,85 +1,226 @@
 {
   "id": "tubo",
   "name": "Tubo",
-  "version": "1.0.0",
-  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
-  "phrases": {
-    "pt-BR": "phrases/pt-BR.json",
-    "en-US": "phrases/en-US.json",
-    "es-ES": "phrases/es-ES.json"
+  "version": "2.0.0",
+  "author": "Lucas Assunção",
+  "license": "CC-BY-4.0",
+  "description": "Uma TV de tubo com canal para tudo. Não mude ainda.",
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
   },
-  "front": {
-    "still": "front/base/still.png",
-    "idle": "front/base/idle.svg",
-    "talk": { "file": "front/base/talk.svg", "durationMs": 4000 },
-    "reactions": {
-      "wave": { "file": "front/reactions/wave.svg", "durationMs": 3000 },
-      "sleep": { "file": "front/reactions/sleep.svg", "durationMs": 12000 },
-      "idea": { "file": "front/reactions/idea.svg", "durationMs": 5000 },
-      "magnifier": { "file": "front/reactions/magnifier.svg", "durationMs": 4000 },
-      "download": { "file": "front/reactions/download.svg", "durationMs": 6000 },
-      "crash": { "file": "front/reactions/crash.svg", "durationMs": 6000 },
-      "love": { "file": "front/reactions/love.svg", "durationMs": 4800 },
-      "scare": { "file": "front/reactions/scare.svg", "durationMs": 4000 },
-      "sneeze": { "file": "front/reactions/sneeze.svg", "durationMs": 5000 },
-      "charge": { "file": "front/reactions/charge.svg", "durationMs": 6000 },
-      "laugh": { "file": "front/reactions/laugh.svg", "durationMs": 4000 },
-      "dance": { "file": "front/reactions/dance.svg", "durationMs": 4000 },
-      "news": { "file": "front/reactions/news.svg", "durationMs": 8000 },
-      "soccer": { "file": "front/reactions/soccer.svg", "durationMs": 4000 },
-      "weather": { "file": "front/reactions/weather.svg", "durationMs": 6000 },
-      "cooking": { "file": "front/reactions/cooking.svg", "durationMs": 6000 },
-      "volume": { "file": "front/reactions/volume.svg", "durationMs": 6000 },
-      "no_signal": { "file": "front/reactions/no_signal.svg", "durationMs": 6000 },
-      "tvoff": { "file": "front/reactions/tvoff.svg", "durationMs": 5000 },
-      "tune": { "file": "front/reactions/tune.svg", "durationMs": 5000 },
-      "zap": { "file": "front/reactions/zap.svg", "durationMs": 5000 },
-      "rewind": { "file": "front/reactions/rewind.svg", "durationMs": 6000 },
-      "glitch": { "file": "front/reactions/glitch.svg", "durationMs": 6000 },
-      "bars": { "file": "front/reactions/bars.svg", "durationMs": 6000 },
-      "screensaver": { "file": "front/reactions/screensaver.svg", "durationMs": 8000 },
-      "pong": { "file": "front/reactions/pong.svg", "durationMs": 6000 },
-      "invaders": { "file": "front/reactions/invaders.svg", "durationMs": 5000 },
-      "chomp": { "file": "front/reactions/chomp.svg", "durationMs": 5000 },
-      "platformer": { "file": "front/reactions/platformer.svg", "durationMs": 5000 },
-      "racing": { "file": "front/reactions/racing.svg", "durationMs": 5000 },
-      "blocks": { "file": "front/reactions/blocks.svg", "durationMs": 5000 },
-      "fight": { "file": "front/reactions/fight.svg", "durationMs": 5000 },
-      "haunted_house": { "file": "front/reactions/haunted_house.svg", "durationMs": 5000 },
-      "ghost": { "file": "front/reactions/ghost.svg", "durationMs": 5000 },
-      "red_eyes": { "file": "front/reactions/red_eyes.svg", "durationMs": 5000 },
-      "bat_moon": { "file": "front/reactions/bat_moon.svg", "durationMs": 5000 },
-      "ufo": { "file": "front/reactions/ufo.svg", "durationMs": 5000 },
-      "rocket": { "file": "front/reactions/rocket.svg", "durationMs": 5000 },
-      "code_rain": { "file": "front/reactions/code_rain.svg", "durationMs": 5000 },
-      "shooter": { "file": "front/reactions/shooter.svg", "durationMs": 5000 },
-      "ring": { "file": "front/reactions/ring.svg", "durationMs": 5000 },
-      "scream": { "file": "front/reactions/scream.svg", "durationMs": 5000 },
-      "jigsaw": { "file": "front/reactions/jigsaw.svg", "durationMs": 5000 },
-      "ghostface": { "file": "front/reactions/ghostface.svg", "durationMs": 5000 },
-      "myers": { "file": "front/reactions/myers.svg", "durationMs": 5000 },
-      "jason": { "file": "front/reactions/jason.svg", "durationMs": 5000 },
-      "freddy": { "file": "front/reactions/freddy.svg", "durationMs": 5000 },
-      "channels": { "file": "front/reactions/channels.svg", "durationMs": 12000 },
-      "channels_horror": { "file": "front/reactions/channels_horror.svg", "durationMs": 12000 },
-      "channels_gaming": { "file": "front/reactions/channels_gaming.svg", "durationMs": 12000 },
-      "channels_scifi": { "file": "front/reactions/channels_scifi.svg", "durationMs": 12000 },
-      "channels_slasher": { "file": "front/reactions/channels_slasher.svg", "durationMs": 15000 }
+  "animations": {
+    "talk": {
+      "duration": 4000
     },
-    "on": {
-      "battery-low": ["no_signal", "tvoff", "scare"],
-      "charging": ["charge", "zap"],
-      "unplugged": ["tvoff", "no_signal", "scare"],
-      "download-done": ["download", "soccer", "love"],
-      "cpu-high": ["crash", "glitch", "sneeze"],
-      "timer-done": ["wave", "news", "volume"],
-      "countdown-done": ["rocket", "soccer"],
-      "mood:dance": ["dance"],
-      "mood:sleep": ["sleep", "screensaver"],
-      "click-spam": ["scare", "glitch", "laugh"],
-      "startup": ["wave", "tune"],
-      "wake": ["tune", "wave"],
-      "trash-emptied": ["chomp", "rewind"]
+    "wave": {
+      "duration": 3000,
+      "when": ["random", "timer-done", "gock-started", "user-returned"]
+    },
+    "sleep": {
+      "duration": 12000,
+      "when": ["user-away"]
+    },
+    "idea": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "magnifier": {
+      "duration": 4000,
+      "when": ["random"]
+    },
+    "download": {
+      "duration": 6000,
+      "when": ["download-done"]
+    },
+    "crash": {
+      "duration": 6000,
+      "when": ["cpu-high"]
+    },
+    "love": {
+      "duration": 4800,
+      "when": ["random", "battery-full", "download-done", "user-birthday"]
+    },
+    "scare": {
+      "duration": 4000,
+      "when": ["battery-low", "charger-disconnected", "disk-low", "mascot-spammed"]
+    },
+    "sneeze": {
+      "duration": 5000,
+      "when": ["random", "cpu-high"]
+    },
+    "charge": {
+      "duration": 6000,
+      "when": ["charger-connected"]
+    },
+    "laugh": {
+      "duration": 4000,
+      "when": ["random", "mascot-spammed"]
+    },
+    "dance": {
+      "duration": 4000,
+      "when": ["music-playing"]
+    },
+    "news": {
+      "duration": 8000,
+      "when": ["random", "timer-done", "day-started"]
+    },
+    "soccer": {
+      "duration": 4000,
+      "when": ["random", "download-done", "event-due"]
+    },
+    "weather": {
+      "duration": 6000,
+      "when": ["random", "day-started"]
+    },
+    "cooking": {
+      "duration": 6000,
+      "when": ["random"]
+    },
+    "volume": {
+      "duration": 6000,
+      "when": ["random", "timer-done"]
+    },
+    "no_signal": {
+      "duration": 6000,
+      "when": ["battery-low", "charger-disconnected"]
+    },
+    "tvoff": {
+      "duration": 5000,
+      "when": ["battery-low", "charger-disconnected", "restart-pending"]
+    },
+    "tune": {
+      "duration": 5000,
+      "when": ["random", "gock-started", "user-returned"]
+    },
+    "zap": {
+      "duration": 5000,
+      "when": ["random", "charger-connected"]
+    },
+    "rewind": {
+      "duration": 6000,
+      "when": ["random", "trash-emptied"]
+    },
+    "glitch": {
+      "duration": 6000,
+      "when": ["cpu-high", "mascot-spammed"]
+    },
+    "bars": {
+      "duration": 6000,
+      "when": ["random"]
+    },
+    "screensaver": {
+      "duration": 8000,
+      "when": ["user-away"]
+    },
+    "pong": {
+      "duration": 6000,
+      "when": ["random"]
+    },
+    "invaders": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "chomp": {
+      "duration": 5000,
+      "when": ["random", "trash-emptied"]
+    },
+    "platformer": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "racing": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "blocks": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "fight": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "haunted_house": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "ghost": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "red_eyes": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "bat_moon": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "ufo": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "rocket": {
+      "duration": 5000,
+      "when": ["random", "event-due"]
+    },
+    "code_rain": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "shooter": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "ring": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "scream": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "jigsaw": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "ghostface": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "myers": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "jason": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "freddy": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "channels": {
+      "duration": 12000,
+      "when": ["random"]
+    },
+    "channels_horror": {
+      "duration": 12000,
+      "when": ["random"]
+    },
+    "channels_gaming": {
+      "duration": 12000,
+      "when": ["random"]
+    },
+    "channels_scifi": {
+      "duration": 12000,
+      "when": ["random"]
+    },
+    "channels_slasher": {
+      "duration": 15000,
+      "when": ["random"]
     }
   }
 }

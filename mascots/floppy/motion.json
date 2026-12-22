@@ -1,40 +1,46 @@
 {
   "id": "floppy",
   "name": "Floppy",
-  "version": "1.0.0",
-  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
-  "phrases": {
-    "pt-BR": "phrases/pt-BR.json",
-    "en-US": "phrases/en-US.json",
-    "es-ES": "phrases/es-ES.json"
+  "version": "2.0.0",
+  "author": "Lucas Assunção",
+  "license": "CC-BY-4.0",
+  "description": "O ícone de salvar em pessoa: 1,44 MB de pura amizade.",
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
   },
-  "front": {
-    "still": "front/base/still.png",
-    "idle": "front/base/idle.svg",
-    "talk": { "file": "front/base/talk.svg", "durationMs": 4000 },
-    "reactions": {
-      "wave": { "file": "front/reactions/wave.svg", "durationMs": 4000 },
-      "jump": { "file": "front/reactions/jump.svg", "durationMs": 4800 },
-      "save": { "file": "front/reactions/save.svg", "durationMs": 4000 },
-      "love": { "file": "front/reactions/love.svg", "durationMs": 6000 },
-      "laugh": { "file": "front/reactions/laugh.svg", "durationMs": 4800 },
-      "scare": { "file": "front/reactions/scare.svg", "durationMs": 5000 },
-      "sleep": { "file": "front/reactions/sleep.svg", "durationMs": 15000 }
+  "animations": {
+    "talk": {
+      "duration": 4000
     },
-    "on": {
-      "battery-low": ["scare", "sleep"],
-      "charging": ["jump", "love"],
-      "unplugged": ["scare"],
-      "download-done": ["save"],
-      "cpu-high": ["scare"],
-      "timer-done": ["jump", "wave"],
-      "countdown-done": ["jump", "laugh"],
-      "mood:dance": ["jump", "laugh"],
-      "mood:sleep": ["sleep"],
-      "click-spam": ["laugh", "scare"],
-      "startup": ["wave"],
-      "wake": ["wave", "jump"],
-      "trash-emptied": ["save", "love"]
+    "wave": {
+      "duration": 4000,
+      "when": ["random", "timer-done", "gock-started", "user-returned"]
+    },
+    "jump": {
+      "duration": 4800,
+      "when": ["random", "charger-connected", "timer-done", "event-due", "user-returned", "music-playing"]
+    },
+    "save": {
+      "duration": 4000,
+      "when": ["random", "download-done", "trash-emptied"]
+    },
+    "love": {
+      "duration": 6000,
+      "when": ["random", "battery-full", "charger-connected", "trash-emptied", "user-birthday"]
+    },
+    "laugh": {
+      "duration": 4800,
+      "when": ["random", "event-due", "music-playing", "mascot-spammed"]
+    },
+    "scare": {
+      "duration": 5000,
+      "when": ["battery-low", "charger-disconnected", "cpu-high", "disk-low", "mascot-spammed"]
+    },
+    "sleep": {
+      "duration": 15000,
+      "when": ["battery-low", "user-away"]
     }
   }
 }

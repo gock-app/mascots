@@ -1,30 +1,26 @@
 {
   "id": "blinky",
   "name": "Blinky",
-  "version": "1.0.0",
-  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
-  "phrases": {
-    "pt-BR": "phrases/pt-BR.json",
-    "en-US": "phrases/en-US.json",
-    "es-ES": "phrases/es-ES.json"
+  "version": "2.0.0",
+  "author": "Lucas Assunção",
+  "license": "CC-BY-4.0",
+  "description": "Um olho que vê tudo e ainda não revirou. Ainda.",
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
   },
-  "front": {
-    "still": "front/base/still.png",
-    "idle": "front/base/idle.svg",
-    "talk": { "file": "front/base/talk.svg", "durationMs": 2600 },
-    "reactions": {
-      "sleepy": { "file": "front/reactions/sleepy.svg", "durationMs": 6000 },
-      "eye_roll": { "file": "front/reactions/eye_roll.svg", "durationMs": 2800 }
+  "animations": {
+    "talk": {
+      "duration": 2600
     },
-    "on": {
-      "battery-low": ["sleepy"],
-      "unplugged": ["eye_roll"],
-      "cpu-high": ["eye_roll"],
-      "click-spam": ["eye_roll"],
-      "mood:sleep": ["sleepy"],
-      "startup": ["sleepy"],
-      "wake": ["eye_roll"],
-      "trash-emptied": ["eye_roll"]
+    "sleepy": {
+      "duration": 6000,
+      "when": ["random", "battery-low", "gock-started", "day-started", "user-away"]
+    },
+    "eye_roll": {
+      "duration": 2800,
+      "when": ["random", "charger-disconnected", "cpu-high", "disk-low", "restart-pending", "trash-emptied", "user-returned", "mascot-spammed"]
     }
   }
 }

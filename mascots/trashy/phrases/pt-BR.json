@@ -1,17 +1,19 @@
-[
-  "Tem algo para jogar fora? Eu aceito tudo. Quase.",
-  "Eu não julgo o que você descarta. Só mastigo.",
-  "Cuidado com o que você deleta. Eu guardo segredos.",
-  "Arquivo inútil? Pode jogar em mim.",
-  "Estou de boca aberta. É minha melhor característica.",
-  "Fome de lixo digital. Me alimenta.",
-  "Quem joga fora, joga fora. Quem recicla, ganha meu respeito.",
-  "Minha tampa não fecha direito. Já me acostumei.",
-  "Fui feito para guardar o que ninguém quer. Nobre, né?",
-  "Aquele rascunho antigo não vai voltar. Deixa comigo.",
-  "Esvaziar a lixeira é meu dia de spa.",
-  "Tudo vai para o lixo um dia. Menos eu. Eu fico.",
-  "Abri a tampa só para dar um oi.",
-  "Já pensou em separar o lixo? Eu separo na imaginação.",
-  "Você salvou? Se não, me avisa que eu espero."
-]
+{
+  "spontaneous": [
+    "Tem algo para jogar fora? Eu aceito tudo. Quase.",
+    "Eu não julgo o que você descarta. Só mastigo.",
+    "Cuidado com o que você deleta. Eu guardo segredos.",
+    "Arquivo inútil? Pode jogar em mim.",
+    "Estou de boca aberta. É minha melhor característica.",
+    "Fome de lixo digital. Me alimenta.",
+    "Quem joga fora, joga fora. Quem recicla, ganha meu respeito.",
+    "Minha tampa não fecha direito. Já me acostumei.",
+    "Fui feito para guardar o que ninguém quer. Nobre, né?",
+    "Aquele rascunho antigo não vai voltar. Deixa comigo.",
+    "Esvaziar a lixeira é meu dia de spa.",
+    "Tudo vai para o lixo um dia. Menos eu. Eu fico.",
+    "Abri a tampa só para dar um oi.",
+    "Já pensou em separar o lixo? Eu separo na imaginação.",
+    "Você salvou? Se não, me avisa que eu espero."
+  ]
+}

@@ -1,16 +1,18 @@
-[
-  "Hi! I'm Lag. I'll finish saying hi in a moment.",
-  "Loading... 99%. It has been at 99% for a while.",
-  "Easy. Rushing freezes everything.",
-  "I didn't freeze. I'm thinking very slowly.",
-  "If the internet drops, it wasn't me. Promise.",
-  "Did you save the file? I'll wait.",
-  "Slow still gets there. Usually after the deadline.",
-  "How about a break? I've already started mine.",
-  "Stand up and stretch your back. I don't have one, so enjoy yours.",
-  "Drink some water. I'm slowly heading to mine.",
-  "One step at a time. I have no feet, but you get it.",
-  "Breathe. The build will finish. Someday.",
-  "My house comes with me. That's working from home.",
-  "If you need me, I'm here pretending to hurry."
-]
+{
+  "spontaneous": [
+    "Hi! I'm Lag. I'll finish saying hi in a moment.",
+    "Loading... 99%. It has been at 99% for a while.",
+    "Easy. Rushing freezes everything.",
+    "I didn't freeze. I'm thinking very slowly.",
+    "If the internet drops, it wasn't me. Promise.",
+    "Did you save the file? I'll wait.",
+    "Slow still gets there. Usually after the deadline.",
+    "How about a break? I've already started mine.",
+    "Stand up and stretch your back. I don't have one, so enjoy yours.",
+    "Drink some water. I'm slowly heading to mine.",
+    "One step at a time. I have no feet, but you get it.",
+    "Breathe. The build will finish. Someday.",
+    "My house comes with me. That's working from home.",
+    "If you need me, I'm here pretending to hurry."
+  ]
+}

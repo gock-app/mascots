@@ -1,28 +1,26 @@
 {
   "id": "sniffy",
   "name": "Sniffy",
-  "version": "1.0.0",
-  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
-  "phrases": {
-    "pt-BR": "phrases/pt-BR.json",
-    "en-US": "phrases/en-US.json",
-    "es-ES": "phrases/es-ES.json"
+  "version": "2.0.0",
+  "author": "Lucas Assunção",
+  "license": "CC-BY-4.0",
+  "description": "Um nariz que fareja prazo estourando de longe.",
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
   },
-  "front": {
-    "still": "front/base/still.png",
-    "idle": "front/base/idle.svg",
-    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
-    "reactions": {
-      "sneeze": { "file": "front/reactions/sneeze.svg", "durationMs": 3200 },
-      "stink": { "file": "front/reactions/stink.svg", "durationMs": 3500 }
+  "animations": {
+    "talk": {
+      "duration": 2400
     },
-    "on": {
-      "battery-low": ["stink"],
-      "cpu-high": ["stink"],
-      "click-spam": ["sneeze"],
-      "startup": ["sneeze"],
-      "wake": ["sneeze"],
-      "trash-emptied": ["sneeze", "stink"]
+    "sneeze": {
+      "duration": 3200,
+      "when": ["random", "trash-emptied", "gock-started", "user-returned", "mascot-spammed"]
+    },
+    "stink": {
+      "duration": 3500,
+      "when": ["random", "battery-low", "cpu-high", "disk-low", "trash-emptied"]
     }
   }
 }

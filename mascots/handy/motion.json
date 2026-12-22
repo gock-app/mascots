@@ -1,30 +1,26 @@
 {
   "id": "handy",
   "name": "Handy",
-  "version": "1.0.0",
-  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
-  "phrases": {
-    "pt-BR": "phrases/pt-BR.json",
-    "en-US": "phrases/en-US.json",
-    "es-ES": "phrases/es-ES.json"
+  "version": "2.0.0",
+  "author": "Lucas Assunção",
+  "license": "CC-BY-4.0",
+  "description": "Uma mãozinha sempre à mão. Cinco dedos, todos conferidos.",
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
   },
-  "front": {
-    "still": "front/base/still.png",
-    "idle": "front/base/idle.svg",
-    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
-    "reactions": {
-      "thumbsup": { "file": "front/reactions/thumbsup.svg", "durationMs": 3500 },
-      "pew": { "file": "front/reactions/pew.svg", "durationMs": 3000 }
+  "animations": {
+    "talk": {
+      "duration": 2400
     },
-    "on": {
-      "charging": ["thumbsup"],
-      "download-done": ["thumbsup"],
-      "timer-done": ["thumbsup", "pew"],
-      "countdown-done": ["pew"],
-      "click-spam": ["pew"],
-      "startup": ["thumbsup"],
-      "wake": ["thumbsup"],
-      "trash-emptied": ["pew"]
+    "thumbsup": {
+      "duration": 3500,
+      "when": ["random", "battery-full", "charger-connected", "download-done", "timer-done", "gock-started", "user-birthday", "user-returned"]
+    },
+    "pew": {
+      "duration": 3000,
+      "when": ["random", "trash-emptied", "timer-done", "event-due", "mascot-spammed"]
     }
   }
 }

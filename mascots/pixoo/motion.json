@@ -1,40 +1,46 @@
 {
   "id": "pixoo",
   "name": "Pixoo",
-  "version": "1.0.0",
-  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
-  "phrases": {
-    "pt-BR": "phrases/pt-BR.json",
-    "en-US": "phrases/en-US.json",
-    "es-ES": "phrases/es-ES.json"
+  "version": "2.0.0",
+  "author": "Lucas Assunção",
+  "license": "CC-BY-4.0",
+  "description": "O menor dos seus ajudantes: um pixel de cada vez.",
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
   },
-  "front": {
-    "still": "front/base/still.png",
-    "idle": "front/base/idle.svg",
-    "talk": { "file": "front/base/talk.svg", "durationMs": 4000 },
-    "reactions": {
-      "hop": { "file": "front/reactions/hop.svg", "durationMs": 4400 },
-      "hide": { "file": "front/reactions/hide.svg", "durationMs": 6000 },
-      "sleep": { "file": "front/reactions/sleep.svg", "durationMs": 12000 },
-      "scare": { "file": "front/reactions/scare.svg", "durationMs": 4000 },
-      "glitch": { "file": "front/reactions/glitch.svg", "durationMs": 6000 },
-      "colorshift": { "file": "front/reactions/colorshift.svg", "durationMs": 12000 },
-      "colorshift2": { "file": "front/reactions/colorshift2.svg", "durationMs": 12000 }
+  "animations": {
+    "talk": {
+      "duration": 4000
     },
-    "on": {
-      "battery-low": ["scare", "hide"],
-      "charging": ["hop", "colorshift"],
-      "unplugged": ["scare", "hide"],
-      "download-done": ["hop", "colorshift2"],
-      "cpu-high": ["glitch", "scare"],
-      "timer-done": ["hop"],
-      "countdown-done": ["hop", "colorshift"],
-      "mood:dance": ["hop", "colorshift"],
-      "mood:sleep": ["sleep"],
-      "click-spam": ["glitch", "scare", "hide"],
-      "startup": ["hop"],
-      "wake": ["hop", "colorshift"],
-      "trash-emptied": ["hop", "colorshift2"]
+    "hop": {
+      "duration": 4400,
+      "when": ["random", "charger-connected", "download-done", "trash-emptied", "timer-done", "event-due", "gock-started", "user-returned", "music-playing"]
+    },
+    "hide": {
+      "duration": 6000,
+      "when": ["random", "battery-low", "charger-disconnected", "mascot-spammed"]
+    },
+    "sleep": {
+      "duration": 12000,
+      "when": ["user-away"]
+    },
+    "scare": {
+      "duration": 4000,
+      "when": ["battery-low", "charger-disconnected", "cpu-high", "disk-low", "mascot-spammed"]
+    },
+    "glitch": {
+      "duration": 6000,
+      "when": ["cpu-high", "restart-pending", "mascot-spammed"]
+    },
+    "colorshift": {
+      "duration": 12000,
+      "when": ["random", "battery-full", "charger-connected", "event-due", "user-birthday", "user-returned", "music-playing"]
+    },
+    "colorshift2": {
+      "duration": 12000,
+      "when": ["random", "download-done", "trash-emptied"]
     }
   }
 }

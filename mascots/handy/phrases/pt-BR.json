@@ -1,8 +1,10 @@
-[
-  "Olha ali. É com você.",
-  "Download pronto. Toca aqui!",
-  "Joinha. Pode seguir.",
-  "Pew! Menos uma tarefa.",
-  "Cinco dedos, todos conferidos.",
-  "Precisa de uma mãozinha?"
-]
+{
+  "spontaneous": [
+    "Olha ali. É com você.",
+    "Download pronto. Toca aqui!",
+    "Joinha. Pode seguir.",
+    "Pew! Menos uma tarefa.",
+    "Cinco dedos, todos conferidos.",
+    "Precisa de uma mãozinha?"
+  ]
+}

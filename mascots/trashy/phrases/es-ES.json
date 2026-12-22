@@ -1,17 +1,19 @@
-[
-  "¿Tienes algo para tirar? Acepto todo. Casi.",
-  "No juzgo lo que desechas. Solo mastico.",
-  "Cuidado con lo que borras. Guardo secretos.",
-  "¿Archivo inútil? Tíralo en mí.",
-  "Tengo la boca abierta. Es mi mejor característica.",
-  "Hambre de basura digital. Aliméntame.",
-  "Quien tira, tira. Quien recicla, gana mi respeto.",
-  "Mi tapa no cierra bien. Ya me acostumbré.",
-  "Me hicieron para guardar lo que nadie quiere. Noble, ¿no?",
-  "Ese borrador viejo no va a volver. Déjamelo a mí.",
-  "Vaciar la papelera es mi día de spa.",
-  "Todo acaba en la basura algún día. Menos yo. Yo me quedo.",
-  "Abrí la tapa solo para saludar.",
-  "¿Pensaste en separar la basura? Yo la separo en mi imaginación.",
-  "¿Guardaste? Si no, avísame y espero."
-]
+{
+  "spontaneous": [
+    "¿Tienes algo para tirar? Acepto todo. Casi.",
+    "No juzgo lo que desechas. Solo mastico.",
+    "Cuidado con lo que borras. Guardo secretos.",
+    "¿Archivo inútil? Tíralo en mí.",
+    "Tengo la boca abierta. Es mi mejor característica.",
+    "Hambre de basura digital. Aliméntame.",
+    "Quien tira, tira. Quien recicla, gana mi respeto.",
+    "Mi tapa no cierra bien. Ya me acostumbré.",
+    "Me hicieron para guardar lo que nadie quiere. Noble, ¿no?",
+    "Ese borrador viejo no va a volver. Déjamelo a mí.",
+    "Vaciar la papelera es mi día de spa.",
+    "Todo acaba en la basura algún día. Menos yo. Yo me quedo.",
+    "Abrí la tapa solo para saludar.",
+    "¿Pensaste en separar la basura? Yo la separo en mi imaginación.",
+    "¿Guardaste? Si no, avísame y espero."
+  ]
+}

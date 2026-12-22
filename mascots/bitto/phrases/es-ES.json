@@ -16,19 +16,24 @@
     "Haz una copia de seguridad. Y luego otra de la copia.",
     "Si me necesitas, estoy en la esquina fingiendo que proceso cosas."
   ],
-  "on": {
-    "battery-low": ["Batería baja. Avisé. Nadie lee los avisos.", "Estoy al 5%. Guarda todo antes de mi último suspiro."],
-    "charging": ["¡Energía! Ahora puedo volver a fingir que proceso cosas.", "Enchufado. Siento cada electrón."],
-    "unplugged": ["¡Eh! ¿Quién tiró del cable? ¡Lo estaba usando!", "Sin cable. Ahora vivo de batería y fe."],
-    "download-done": ["Descarga terminada. No toqué nada. Lo prometo.", "¡Llegó un archivo nuevo! Espero que no sea un .exe sospechoso."],
-    "cpu-high": ["Mi procesador está sudando bits. ¿Qué lo está cargando?", "CPU al máximo. No fue culpa mía. Quizás."],
+  "when": {
+    "battery-low": ["Solo queda un {percent}% de batería. Avisé. Nadie lee los avisos.", "Se acaba la batería. Guarda todo antes de mi último suspiro."],
+    "battery-full": ["Batería llena. Me siento en alta tensión.", "Carga completa. Ya puedes soltar el cable."],
+    "charger-connected": ["¡Energía! Ahora puedo volver a fingir que proceso cosas.", "Enchufado. Siento cada electrón."],
+    "charger-disconnected": ["¡Eh! ¿Quién tiró del cable? ¡Lo estaba usando!", "Sin cable. Ahora vivo de batería y fe."],
+    "cpu-high": ["Procesador al {percent}%. Estoy sudando bits.", "CPU al máximo. No fue culpa mía. Quizás."],
+    "disk-low": ["Solo quedan {free} en el disco. Yo ocupo poco, lo juro.", "Disco casi lleno. Esa copia de la copia fue demasiado."],
+    "restart-pending": ["Windows quiere reiniciar. Es mi consejo favorito.", "Reinicio pendiente. Guarda todo antes de pulsar el botón."],
+    "download-done": ["¡Llegó {file}! Espero que no sea sospechoso.", "Llegaron {count} archivos. No toqué ninguno. Lo prometo.", "Descarga terminada. No toqué nada. Lo prometo."],
+    "trash-emptied": ["{count} elementos menos. Fue bonito mientras duró.", "Papelera vacía. Si falta algo, la culpa es del clic."],
     "timer-done": ["¡Se acabó el tiempo! Haz algo que no sea mirarme.", "¡Ding! Terminó el temporizador. Justo iba a decirlo."],
-    "countdown-done": ["La cuenta llegó a cero. Sin explosiones, por desgracia.", "¡Cero! Puedes celebrar. Yo ya empecé."],
-    "mood:dance": ["Esa canción tiene buen bitrate. Mis píxeles no resisten.", "Sin pedir permiso: voy a bailar."],
-    "mood:sleep": ["Modo suspensión activado. Zzz... sin soñar con punto y coma.", "Si me necesitas, mueve el ratón. Con suavidad."],
-    "click-spam": ["¡Clic, clic, clic! No soy el botón de un ascensor.", "¡Para! Mis píxeles solo aguantan el primer clic."],
-    "startup": ["¡Buenos días! Ya lo apagué y lo volví a encender. Por si acaso.", "Estoy en línea. No preguntes cómo."],
-    "wake": ["¡Volviste! Solo estaba desfragmentando. En serio.", "Uy, desperté. ¿Cuánto me perdí?"],
-    "trash-emptied": ["Papelera vacía. Si falta algo, la culpa es del clic.", "Adiós, archivos. Bonito mientras duró el espacio."]
+    "focus-done": ["Sesiones de concentración hoy: {sessions}. Las conté en binario.", "Concentración terminada. Levántate, yo vigilo la pantalla."],
+    "event-due": ["Llegó la hora marcada. Sin explosiones, por desgracia.", "¡Es ahora! Puedes celebrar. Yo ya empecé."],
+    "gock-started": ["Ya lo apagué y lo volví a encender. Por si acaso.", "Estoy en línea. No preguntes cómo."],
+    "day-started": ["¡Buenos días! Café para ti, electrones para mí.", "Día nuevo, caché limpia."],
+    "user-birthday": ["¡Feliz cumpleaños! Tu versión se ha actualizado.", "¡Felicidades! Otro año sin tener que reinstalar."],
+    "user-returned": ["¡Volviste! Fueron {away}. Solo estaba desfragmentando.", "Uy, desperté. ¿Me perdí algo?"],
+    "music-playing": ["Esa canción tiene buen bitrate. Mis píxeles no resisten.", "Sin pedir permiso: voy a bailar."],
+    "mascot-spammed": ["¡Clic, clic, clic! No soy el botón de un ascensor.", "¡Para! Mis píxeles solo aguantan el primer clic."]
   }
 }

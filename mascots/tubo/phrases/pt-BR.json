@@ -1,16 +1,18 @@
-[
-  "Oi! Eu sou o Tubo. Sintonizei você.",
-  "Não mude de canal, ainda tem mais.",
-  "Já deu um tapinha na lateral? Comigo funciona.",
-  "Voltamos já, depois do seu café.",
-  "Salvou o arquivo? Isso não tem reprise.",
-  "Minha antena pegou um bug no ar.",
-  "Boa noite e boa compilação.",
-  "Pausa comercial: beba água.",
-  "No meu tempo, a gente rebobinava.",
-  "Tela cheia de abas? Zapeia com calma.",
-  "Sem spoiler: os testes vão passar.",
-  "Em preto e branco era tudo mais simples.",
-  "Plantão: você está indo bem.",
-  "Descanse os olhos. Eu cuido da estática."
-]
+{
+  "spontaneous": [
+    "Oi! Eu sou o Tubo. Sintonizei você.",
+    "Não mude de canal, ainda tem mais.",
+    "Já deu um tapinha na lateral? Comigo funciona.",
+    "Voltamos já, depois do seu café.",
+    "Salvou o arquivo? Isso não tem reprise.",
+    "Minha antena pegou um bug no ar.",
+    "Boa noite e boa compilação.",
+    "Pausa comercial: beba água.",
+    "No meu tempo, a gente rebobinava.",
+    "Tela cheia de abas? Zapeia com calma.",
+    "Sem spoiler: os testes vão passar.",
+    "Em preto e branco era tudo mais simples.",
+    "Plantão: você está indo bem.",
+    "Descanse os olhos. Eu cuido da estática."
+  ]
+}

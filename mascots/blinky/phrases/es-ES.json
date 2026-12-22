@@ -1,8 +1,10 @@
-[
-  "Lo he visto.",
-  "Sigue. Solo estoy mirando.",
-  "Parpadeé. ¿Qué me perdí?",
-  "¿Sigues ahí?",
-  "No voy a poner el ojo en blanco. Todavía.",
-  "Hace rato que no guardas, ¿no?"
-]
+{
+  "spontaneous": [
+    "Lo he visto.",
+    "Sigue. Solo estoy mirando.",
+    "Parpadeé. ¿Qué me perdí?",
+    "¿Sigues ahí?",
+    "No voy a poner el ojo en blanco. Todavía.",
+    "Hace rato que no guardas, ¿no?"
+  ]
+}

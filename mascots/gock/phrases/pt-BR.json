@@ -11,19 +11,24 @@
     "go build passou? Então eu posso dormir.",
     "Respira. Todo túnel tem saída."
   ],
-  "on": {
-    "battery-low": ["Tá escuro aqui no túnel... bateria baixa!", "Estou ficando sem energia. Cavar cansa."],
-    "charging": ["Energia chegando! Cavei até a tomada, valeu.", "Carregando. Agora aguento mais um túnel."],
-    "unplugged": ["Cortaram meu cabo! Quem cavou por baixo de mim?", "Sem tomada. Vou economizar e sair do buraco só quando precisar."],
-    "download-done": ["Chegou uma encomenda no túnel: seu download terminou!", "Arquivo novo na área! Eu farejei primeiro."],
-    "cpu-high": ["O processador está a mil! Até meu túnel está esquentando.", "Muita coisa rodando. Quer que eu enterre alguma?"],
+  "when": {
+    "battery-low": ["Tá escuro aqui no túnel... só {percent}% de bateria!", "Estou ficando sem energia. Cavar cansa."],
+    "battery-full": ["Bateria cheia! Dá para cavar até o outro lado.", "Carga completa. Pode soltar a tomada."],
+    "charger-connected": ["Energia chegando! Cavei até a tomada, valeu.", "Carregando. Agora aguento mais um túnel."],
+    "charger-disconnected": ["Cortaram meu cabo! Quem cavou por baixo de mim?", "Sem tomada. Vou economizar e sair do buraco só quando precisar."],
+    "cpu-high": ["Processador a {percent}%! Até meu túnel está esquentando.", "Muita coisa rodando. Quer que eu enterre alguma?"],
+    "disk-low": ["Só restam {free} no disco. Não tenho mais onde cavar!", "O disco está quase cheio. Hora de tirar um pouco de terra."],
+    "restart-pending": ["O Windows quer reiniciar. Eu espero no buraco.", "Tem reinício pendente. Salve tudo antes, tá?"],
+    "download-done": ["Chegou uma encomenda no túnel: {file}!", "Chegaram {count} encomendas no túnel! Eu farejei todas.", "Arquivo novo na área! Eu farejei primeiro."],
+    "trash-emptied": ["{count} itens enterrados de vez. Sem volta.", "Lixeira vazia! Ufa, que cheiro bom de terra limpa."],
     "timer-done": ["Tempo! Saia do buraco, o timer acabou.", "Ding! Terminou. Pode respirar."],
-    "countdown-done": ["A contagem acabou! Hora de subir à superfície.", "Zero. Eu estava contando nos dedinhos."],
-    "mood:dance": ["Esse som faz meu túnel tremer. Eu vou dançar!", "Mexe a terra, mexe o ritmo."],
-    "mood:sleep": ["Vou tirar uma soneca no buraco. Me acorde com o mouse.", "Zzz... sonhando com minhocas."],
-    "click-spam": ["Para de cutucar! Eu moro aqui embaixo.", "Chega de clique! Vou me esconder."],
-    "startup": ["Bom dia! Saí do buraco para cuidar da sua dock.", "Cheguei! Cavei a noite toda."],
-    "wake": ["Você voltou! Eu estava cochilando no túnel.", "Opa! Perdi alguma coisa?"],
-    "trash-emptied": ["Lixeira vazia! Ufa, que cheiro bom de terra limpa.", "Tudo enterrado de vez. Sem volta."]
+    "focus-done": ["Sessões de foco hoje: {sessions}. Contei nos dedinhos.", "Foco concluído! Hora de tomar um ar na superfície."],
+    "event-due": ["Chegou a hora marcada! Hora de subir à superfície.", "É agora! Eu estava contando nos dedinhos."],
+    "gock-started": ["Saí do buraco para cuidar da sua dock.", "Cheguei! Cavei até aqui."],
+    "day-started": ["Bom dia! Cavei a noite toda.", "Bom dia! Já tem luz na entrada do túnel."],
+    "user-birthday": ["Feliz aniversário! Cavei até aqui só para dizer isso.", "Parabéns! Hoje a minhoca é por minha conta."],
+    "user-returned": ["Você voltou! Passei {away} cochilando no túnel.", "Opa! Perdi alguma coisa?"],
+    "music-playing": ["Esse som faz meu túnel tremer. Eu vou dançar!", "Mexe a terra, mexe o ritmo."],
+    "mascot-spammed": ["Para de cutucar! Eu moro aqui embaixo.", "Chega de clique! Vou me esconder."]
   }
 }

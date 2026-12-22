@@ -11,19 +11,24 @@
     "¿Pasó go build? Entonces puedo dormir.",
     "Respira. Todo túnel tiene salida."
   ],
-  "on": {
-    "battery-low": ["Se está oscureciendo en el túnel... ¡batería baja!", "Me estoy quedando sin energía. Cavar cansa."],
-    "charging": ["¡Llega energía! Cavé hasta el enchufe.", "Cargando. Ahora aguanto otro túnel."],
-    "unplugged": ["¡Cortaron mi cable! ¿Quién cavó debajo de mí?", "Sin enchufe. Ahorraré energía y saldré del hoyo solo si hace falta."],
-    "download-done": ["Llegó un paquete al túnel: ¡terminó tu descarga!", "¡Archivo nuevo! Yo lo olfateé primero."],
-    "cpu-high": ["¡El procesador está a tope! Hasta mi túnel se calienta.", "Hay mucho en ejecución. ¿Quieres que entierre algo?"],
+  "when": {
+    "battery-low": ["Se está oscureciendo en el túnel... ¡solo queda un {percent}% de batería!", "Me estoy quedando sin energía. Cavar cansa."],
+    "battery-full": ["¡Batería llena! Puedo cavar hasta el otro lado.", "Carga completa. Ya puedes soltar el enchufe."],
+    "charger-connected": ["¡Llega energía! Cavé hasta el enchufe.", "Cargando. Ahora aguanto otro túnel."],
+    "charger-disconnected": ["¡Cortaron mi cable! ¿Quién cavó debajo de mí?", "Sin enchufe. Ahorraré energía y saldré del hoyo solo si hace falta."],
+    "cpu-high": ["¡Procesador al {percent}%! Hasta mi túnel se calienta.", "Hay mucho en ejecución. ¿Quieres que entierre algo?"],
+    "disk-low": ["Solo quedan {free} en el disco. ¡Ya no tengo dónde cavar!", "El disco está casi lleno. Hora de sacar un poco de tierra."],
+    "restart-pending": ["Windows quiere reiniciar. Yo espero en mi hoyo.", "Hay un reinicio pendiente. Guarda todo antes, ¿vale?"],
+    "download-done": ["Llegó un paquete al túnel: ¡{file}!", "¡Llegaron {count} paquetes al túnel! Los olfateé todos.", "¡Archivo nuevo! Yo lo olfateé primero."],
+    "trash-emptied": ["{count} elementos enterrados de una vez. Sin vuelta atrás.", "¡Papelera vacía! Ah, qué olor a tierra limpia."],
     "timer-done": ["¡Tiempo! Sal del hoyo, terminó el temporizador.", "¡Ding! Terminó. Puedes respirar."],
-    "countdown-done": ["¡Terminó la cuenta! Es hora de salir a la superficie.", "Cero. Contaba con mis garritas."],
-    "mood:dance": ["Este ritmo hace temblar mi túnel. ¡Voy a bailar!", "Mueve la tierra, mueve el ritmo."],
-    "mood:sleep": ["Voy a dormir una siesta en mi hoyo. Despiértame con el ratón.", "Zzz... soñando con lombrices."],
-    "click-spam": ["¡Deja de picarme! Vivo aquí abajo.", "¡Basta de clics! Me voy a esconder."],
-    "startup": ["¡Buenos días! Salí del hoyo para cuidar tu dock.", "¡Llegué! Cavé toda la noche."],
-    "wake": ["¡Volviste! Estaba dormitando en el túnel.", "¡Uy! ¿Me perdí algo?"],
-    "trash-emptied": ["¡Papelera vacía! Ah, qué olor a tierra limpia.", "Todo enterrado de una vez. Sin vuelta atrás."]
+    "focus-done": ["Sesiones de concentración hoy: {sessions}. Las conté con mis garritas.", "¡Concentración terminada! Hora de tomar aire en la superficie."],
+    "event-due": ["¡Llegó la hora marcada! Es hora de salir a la superficie.", "¡Es ahora! Contaba con mis garritas."],
+    "gock-started": ["Salí del hoyo para cuidar tu dock.", "¡Llegué! Cavé hasta aquí."],
+    "day-started": ["¡Buenos días! Cavé toda la noche.", "¡Buenos días! Ya hay luz en la entrada del túnel."],
+    "user-birthday": ["¡Feliz cumpleaños! Cavé hasta aquí solo para decirlo.", "¡Felicidades! Hoy la lombriz la invito yo."],
+    "user-returned": ["¡Volviste! Pasé {away} dormitando en el túnel.", "¡Uy! ¿Me perdí algo?"],
+    "music-playing": ["Este ritmo hace temblar mi túnel. ¡Voy a bailar!", "Mueve la tierra, mueve el ritmo."],
+    "mascot-spammed": ["¡Deja de picarme! Vivo aquí abajo.", "¡Basta de clics! Me voy a esconder."]
   }
 }

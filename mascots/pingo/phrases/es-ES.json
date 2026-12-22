@@ -1,16 +1,18 @@
-[
-  "Respira. Hasta las ranas dejan de saltar.",
-  "Un pequeño salto también cuenta.",
-  "¡Croac! Eso fue un hola.",
-  "Hay una mosca en tu código. Yo la atrapo.",
-  "¿Guardaste el archivo? Croo hasta que lo hagas.",
-  "Salto de charca en charca, de pestaña en pestaña.",
-  "Un buen bug es un bug en mi lengua.",
-  "¿Y un descanso? Hasta yo tomo sol en la piedra.",
-  "Bebe agua. Vivo junto a la charca, sin excusas.",
-  "Un paso a la vez. O un salto, si se puede.",
-  "Si hay un error, respira hondo e infla la garganta.",
-  "¿Pasan los tests? Eso merece un croar.",
-  "No es frío, es mi sangre de rana.",
-  "Si me necesitas, aquí estoy, vigilando moscas."
-]
+{
+  "spontaneous": [
+    "Respira. Hasta las ranas dejan de saltar.",
+    "Un pequeño salto también cuenta.",
+    "¡Croac! Eso fue un hola.",
+    "Hay una mosca en tu código. Yo la atrapo.",
+    "¿Guardaste el archivo? Croo hasta que lo hagas.",
+    "Salto de charca en charca, de pestaña en pestaña.",
+    "Un buen bug es un bug en mi lengua.",
+    "¿Y un descanso? Hasta yo tomo sol en la piedra.",
+    "Bebe agua. Vivo junto a la charca, sin excusas.",
+    "Un paso a la vez. O un salto, si se puede.",
+    "Si hay un error, respira hondo e infla la garganta.",
+    "¿Pasan los tests? Eso merece un croar.",
+    "No es frío, es mi sangre de rana.",
+    "Si me necesitas, aquí estoy, vigilando moscas."
+  ]
+}

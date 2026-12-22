@@ -1,8 +1,10 @@
-[
-  "Habla, soy todo oídos.",
-  "Oí terminar una descarga.",
-  "¿Qué fue eso? Ah, el ventilador.",
-  "Buena canción. Déjala puesta.",
-  "¡Muy fuerte! Avísame cuando acabe.",
-  "Te oí suspirar. ¿Un descanso?"
-]
+{
+  "spontaneous": [
+    "Habla, soy todo oídos.",
+    "Oí terminar una descarga.",
+    "¿Qué fue eso? Ah, el ventilador.",
+    "Buena canción. Déjala puesta.",
+    "¡Muy fuerte! Avísame cuando acabe.",
+    "Te oí suspirar. ¿Un descanso?"
+  ]
+}

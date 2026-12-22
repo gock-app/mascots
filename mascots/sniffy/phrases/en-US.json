@@ -1,8 +1,10 @@
-[
-  "Something's in the air.",
-  "Sniff. That's the smell of a missed deadline.",
-  "None of my business, but I sniffed it out.",
-  "Someone made coffee and didn't call me?",
-  "This code doesn't smell right.",
-  "Achoo! Sorry, it was the dust on your desktop."
-]
+{
+  "spontaneous": [
+    "Something's in the air.",
+    "Sniff. That's the smell of a missed deadline.",
+    "None of my business, but I sniffed it out.",
+    "Someone made coffee and didn't call me?",
+    "This code doesn't smell right.",
+    "Achoo! Sorry, it was the dust on your desktop."
+  ]
+}

@@ -1,8 +1,10 @@
-[
-  "I saw that.",
-  "Carry on. I'm just watching.",
-  "I blinked. What did I miss?",
-  "Are you still there?",
-  "I won't roll my eye. Yet.",
-  "Been a while since you saved, hasn't it?"
-]
+{
+  "spontaneous": [
+    "I saw that.",
+    "Carry on. I'm just watching.",
+    "I blinked. What did I miss?",
+    "Are you still there?",
+    "I won't roll my eye. Yet.",
+    "Been a while since you saved, hasn't it?"
+  ]
+}

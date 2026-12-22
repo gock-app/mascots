@@ -21,12 +21,12 @@ Each mascot is a folder of SVG animations plus a `motion.json` that says which a
 catalog.json            the list Gock reads
 mascots/
 └── <id>/
-    ├── motion.json     poses, reactions and the occasions that trigger them
+    ├── motion.json     the animations and when each one plays
     ├── phrases/        what the mascot says, one file per language
     └── front/          a pose: base/ (still, idle, talk) and reactions/
 ```
 
-The format is described in full in [Making a mascot](https://github.com/gock-app/gock/blob/main/docs/MASCOTS.md): the folder, `motion.json`, the occasions a reaction can be tied to, and the phrases.
+The format is described in full in [Making a mascot](https://github.com/gock-app/gock/blob/main/docs/MASCOTS.md): the folder, `motion.json`, the occasions an animation can be tied to, and the phrases. From version 2.0.0 on, the mascots here need a Gock that reads `animations` in `motion.json`; older versions refuse them.
 
 ## Trying a mascot locally
 
@@ -37,7 +37,7 @@ git clone https://github.com/gock-app/mascots.git
 $env:GOCK_MASCOT_CATALOG_DIR = "C:\path\to\mascots"
 ```
 
-The path is absolute and holds `catalog.json` and `mascots/<id>/`. To try a single folder without the catalog, use **Import folder…** in a mascot's properties.
+The path is absolute and holds `catalog.json` and `mascots/<id>/`. To try a single folder without the catalog, use **Import folder…** in **Preferences → Mascots**.
 
 ## Adding or changing a mascot
 

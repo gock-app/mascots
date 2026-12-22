@@ -1,31 +1,26 @@
 {
   "id": "hearny",
   "name": "Hearny",
-  "version": "1.0.0",
-  "speechDefaults": { "intervalMinutes": 15, "chancePercent": 50 },
-  "phrases": {
-    "pt-BR": "phrases/pt-BR.json",
-    "en-US": "phrases/en-US.json",
-    "es-ES": "phrases/es-ES.json"
+  "version": "2.0.0",
+  "author": "Lucas Assunção",
+  "license": "CC-BY-4.0",
+  "description": "Uma orelha que ouve tudo, até o seu suspiro.",
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
   },
-  "front": {
-    "still": "front/base/still.png",
-    "idle": "front/base/idle.svg",
-    "talk": { "file": "front/base/talk.svg", "durationMs": 2400 },
-    "reactions": {
-      "vibing": { "file": "front/reactions/vibing.svg", "durationMs": 3200 },
-      "toomuch": { "file": "front/reactions/toomuch.svg", "durationMs": 3500 }
+  "animations": {
+    "talk": {
+      "duration": 2400
     },
-    "on": {
-      "charging": ["vibing"],
-      "download-done": ["vibing"],
-      "cpu-high": ["toomuch"],
-      "timer-done": ["toomuch"],
-      "countdown-done": ["vibing"],
-      "mood:dance": ["vibing"],
-      "click-spam": ["toomuch"],
-      "startup": ["vibing"],
-      "wake": ["vibing"]
+    "vibing": {
+      "duration": 3200,
+      "when": ["random", "battery-full", "charger-connected", "download-done", "event-due", "gock-started", "user-birthday", "user-returned", "music-playing"]
+    },
+    "toomuch": {
+      "duration": 3500,
+      "when": ["random", "cpu-high", "disk-low", "timer-done", "mascot-spammed"]
     }
   }
 }

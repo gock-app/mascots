@@ -16,19 +16,24 @@
     "Make a backup. Then back up the backup.",
     "If you need me, I'm in the corner pretending to process things."
   ],
-  "on": {
-    "battery-low": ["Low battery. I warned you. Nobody reads the warning.", "I'm at 5%. Save everything before my last breath."],
-    "charging": ["Power! Now I can go back to pretending I process things.", "Plugged in. I can feel every electron."],
-    "unplugged": ["Hey, who pulled the cable? I was using that!", "Cable out. Now I live on battery and faith."],
-    "download-done": ["Download finished. I didn't touch anything. Promise.", "New file arrived! Hope it's not a suspicious .exe."],
-    "cpu-high": ["My processor is sweating bits. What's weighing it down?", "CPU maxed out. Not my fault. Maybe."],
+  "when": {
+    "battery-low": ["Only {percent}% of battery left. I warned you. Nobody reads the warning.", "Battery running out. Save everything before my last breath."],
+    "battery-full": ["Battery full. I'm feeling high voltage.", "All charged up. You can let go of the cable."],
+    "charger-connected": ["Power! Now I can go back to pretending I process things.", "Plugged in. I can feel every electron."],
+    "charger-disconnected": ["Hey, who pulled the cable? I was using that!", "Cable out. Now I live on battery and faith."],
+    "cpu-high": ["Processor at {percent}%. I'm sweating bits.", "CPU maxed out. Not my fault. Maybe."],
+    "disk-low": ["Only {free} left on the disk. I don't take up much, I swear.", "Disk almost full. That backup of the backup went too far."],
+    "restart-pending": ["Windows wants to restart. My favorite piece of advice.", "Restart pending. Save everything before you press the button."],
+    "download-done": ["{file} is here! Hope it's nothing suspicious.", "{count} files arrived. I didn't touch any of them. Promise.", "Download finished. I didn't touch anything. Promise."],
+    "trash-emptied": ["{count} items gone. It was nice while it lasted.", "Trash emptied. If something's missing, blame the click."],
     "timer-done": ["Time's up! Go do something that isn't staring at me.", "Ding! Timer's done. I was just about to say so."],
-    "countdown-done": ["The countdown hit zero. No explosions, sadly.", "Zero! You may celebrate. I already started."],
-    "mood:dance": ["That track has a great bitrate. My pixels can't resist.", "Not asking permission: I'm dancing."],
-    "mood:sleep": ["Sleep mode on. Zzz... no dreaming of semicolons.", "If you need me, move the mouse. Gently."],
-    "click-spam": ["Click, click, click! I'm not an elevator button.", "Stop! My pixels can only handle the first click."],
-    "startup": ["Good morning! I already turned it off and on again. Just in case.", "I'm online. Don't ask how."],
-    "wake": ["You're back! I was just defragmenting. Seriously.", "Whoa, I'm awake. How long was I out?"],
-    "trash-emptied": ["Trash emptied. If something's missing, blame the click.", "Goodbye, files. It was nice while the disk space lasted."]
+    "focus-done": ["Focus sessions today: {sessions}. I counted in binary.", "Focus done. Get up, I'll watch the screen."],
+    "event-due": ["The time has come. No explosions, sadly.", "It's now! You may celebrate. I already started."],
+    "gock-started": ["I already turned it off and on again. Just in case.", "I'm online. Don't ask how."],
+    "day-started": ["Good morning! Coffee for you, electrons for me.", "New day, clean cache."],
+    "user-birthday": ["Happy birthday! Your version has been updated.", "Congratulations! Another year without a reinstall."],
+    "user-returned": ["You're back! It's been {away}. I was just defragmenting.", "Whoa, I'm awake. Did I miss anything?"],
+    "music-playing": ["That track has a great bitrate. My pixels can't resist.", "Not asking permission: I'm dancing."],
+    "mascot-spammed": ["Click, click, click! I'm not an elevator button.", "Stop! My pixels can only handle the first click."]
   }
 }

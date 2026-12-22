@@ -1,8 +1,10 @@
-[
-  "Tum-tum. Ainda estou aqui.",
-  "Você salvou o arquivo. Fiquei emocionado.",
-  "Meu coração não aguenta outro build quebrado.",
-  "Sinto que hoje vai dar certo.",
-  "Respira. Eu cuido do ritmo.",
-  "Parti em dois. Já colei."
-]
+{
+  "spontaneous": [
+    "Tum-tum. Ainda estou aqui.",
+    "Você salvou o arquivo. Fiquei emocionado.",
+    "Meu coração não aguenta outro build quebrado.",
+    "Sinto que hoje vai dar certo.",
+    "Respira. Eu cuido do ritmo.",
+    "Parti em dois. Já colei."
+  ]
+}
