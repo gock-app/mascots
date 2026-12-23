@@ -1,10 +1,14 @@
 {
   "id": "brainy",
   "name": "Brainy",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um cérebro cheio de ideias. A maioria ele já esqueceu.",
+  "description": {
+    "en-US": "A brain full of ideas. It has already forgotten most of them.",
+    "pt-BR": "Um cérebro cheio de ideias. A maioria ele já esqueceu.",
+    "es-ES": "Un cerebro lleno de ideas. La mayoría ya las olvidó."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

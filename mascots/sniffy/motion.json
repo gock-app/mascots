@@ -1,10 +1,14 @@
 {
   "id": "sniffy",
   "name": "Sniffy",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um nariz que fareja prazo estourando de longe.",
+  "description": {
+    "en-US": "A nose that can smell a missed deadline from afar.",
+    "pt-BR": "Um nariz que fareja prazo estourando de longe.",
+    "es-ES": "Una nariz que huele de lejos un plazo a punto de vencer."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

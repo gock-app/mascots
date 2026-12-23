@@ -1,10 +1,14 @@
 {
   "id": "lippy",
   "name": "Lippy",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Uma boca com dois lábios e nenhuma moderação.",
+  "description": {
+    "en-US": "A mouth with two lips and no moderation.",
+    "pt-BR": "Uma boca com dois lábios e nenhuma moderação.",
+    "es-ES": "Una boca con dos labios y ninguna moderación."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 1,

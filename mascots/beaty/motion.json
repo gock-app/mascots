@@ -1,10 +1,14 @@
 {
   "id": "beaty",
   "name": "Beaty",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um coração que cuida do ritmo e se emociona quando você salva.",
+  "description": {
+    "en-US": "A heart that keeps the rhythm and gets emotional when you save.",
+    "pt-BR": "Um coração que cuida do ritmo e se emociona quando você salva.",
+    "es-ES": "Un corazón que cuida el ritmo y se emociona cuando guardas."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

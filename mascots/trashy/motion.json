@@ -1,10 +1,14 @@
 {
   "id": "trashy",
   "name": "Trashy",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Uma lixeira com fome que não julga o que você joga fora.",
+  "description": {
+    "en-US": "A hungry trash can that does not judge what you throw away.",
+    "pt-BR": "Uma lixeira com fome que não julga o que você joga fora.",
+    "es-ES": "Una papelera con hambre que no juzga lo que tiras."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

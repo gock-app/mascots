@@ -1,10 +1,14 @@
 {
   "id": "pingo",
   "name": "Pingo",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um sapo que pula de aba em aba, de olho nas moscas do seu código.",
+  "description": {
+    "en-US": "A frog that hops from tab to tab, with an eye on the flies in your code.",
+    "pt-BR": "Um sapo que pula de aba em aba, de olho nas moscas do seu código.",
+    "es-ES": "Un sapo que salta de pestaña en pestaña, atento a las moscas de tu código."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

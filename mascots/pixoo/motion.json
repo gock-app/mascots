@@ -1,10 +1,14 @@
 {
   "id": "pixoo",
   "name": "Pixoo",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "O menor dos seus ajudantes: um pixel de cada vez.",
+  "description": {
+    "en-US": "The smallest of your helpers: one pixel at a time.",
+    "pt-BR": "O menor dos seus ajudantes: um pixel de cada vez.",
+    "es-ES": "El más pequeño de tus ayudantes: un píxel a la vez."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

@@ -1,20 +1,20 @@
 {
   "entries": [
-    { "id": "gock", "name": "Gock", "version": "2.0.0" },
-    { "id": "bitto", "name": "Bitto", "version": "2.0.0" },
-    { "id": "lippy", "name": "Lippy", "version": "2.0.1" },
-    { "id": "lag", "name": "Lag", "version": "2.0.0" },
-    { "id": "beaty", "name": "Beaty", "version": "2.0.0" },
-    { "id": "blinky", "name": "Blinky", "version": "2.0.0" },
-    { "id": "brainy", "name": "Brainy", "version": "2.0.0" },
-    { "id": "handy", "name": "Handy", "version": "2.0.0" },
-    { "id": "hearny", "name": "Hearny", "version": "2.0.0" },
-    { "id": "sniffy", "name": "Sniffy", "version": "2.0.0" },
-    { "id": "purplebear", "name": "PurpleBear", "version": "2.0.0" },
-    { "id": "pingo", "name": "Pingo", "version": "2.0.0" },
-    { "id": "trashy", "name": "Trashy", "version": "2.0.0" },
-    { "id": "tubo", "name": "Tubo", "version": "2.0.0" },
-    { "id": "pixoo", "name": "Pixoo", "version": "2.0.0" },
-    { "id": "floppy", "name": "Floppy", "version": "2.0.0" }
+    { "id": "gock", "name": "Gock", "version": "2.0.1" },
+    { "id": "bitto", "name": "Bitto", "version": "2.0.1" },
+    { "id": "lippy", "name": "Lippy", "version": "2.0.2" },
+    { "id": "lag", "name": "Lag", "version": "2.0.1" },
+    { "id": "beaty", "name": "Beaty", "version": "2.0.1" },
+    { "id": "blinky", "name": "Blinky", "version": "2.0.1" },
+    { "id": "brainy", "name": "Brainy", "version": "2.0.1" },
+    { "id": "handy", "name": "Handy", "version": "2.0.1" },
+    { "id": "hearny", "name": "Hearny", "version": "2.0.1" },
+    { "id": "sniffy", "name": "Sniffy", "version": "2.0.1" },
+    { "id": "purplebear", "name": "PurpleBear", "version": "2.0.1" },
+    { "id": "pingo", "name": "Pingo", "version": "2.0.1" },
+    { "id": "trashy", "name": "Trashy", "version": "2.0.1" },
+    { "id": "tubo", "name": "Tubo", "version": "2.0.1" },
+    { "id": "pixoo", "name": "Pixoo", "version": "2.0.1" },
+    { "id": "floppy", "name": "Floppy", "version": "2.0.1" }
   ]
 }

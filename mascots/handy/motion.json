@@ -1,10 +1,14 @@
 {
   "id": "handy",
   "name": "Handy",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Uma mãozinha sempre à mão. Cinco dedos, todos conferidos.",
+  "description": {
+    "en-US": "A little hand, always at hand. Five fingers, all accounted for.",
+    "pt-BR": "Uma mãozinha sempre à mão. Cinco dedos, todos conferidos.",
+    "es-ES": "Una manita siempre a mano. Cinco dedos, todos contados."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

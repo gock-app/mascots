@@ -1,10 +1,14 @@
 {
   "id": "blinky",
   "name": "Blinky",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um olho que vê tudo e ainda não revirou. Ainda.",
+  "description": {
+    "en-US": "An eye that sees everything and has not rolled yet. Yet.",
+    "pt-BR": "Um olho que vê tudo e ainda não revirou. Ainda.",
+    "es-ES": "Un ojo que lo ve todo y aún no se ha puesto en blanco. Aún."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

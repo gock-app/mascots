@@ -1,10 +1,14 @@
 {
   "id": "tubo",
   "name": "Tubo",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Uma TV de tubo com canal para tudo. Não mude ainda.",
+  "description": {
+    "en-US": "A tube TV with a channel for everything. Do not switch yet.",
+    "pt-BR": "Uma TV de tubo com canal para tudo. Não mude ainda.",
+    "es-ES": "Una tele de tubo con un canal para todo. No cambies todavía."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

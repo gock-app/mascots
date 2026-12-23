@@ -1,10 +1,14 @@
 {
   "id": "floppy",
   "name": "Floppy",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "O ícone de salvar em pessoa: 1,44 MB de pura amizade.",
+  "description": {
+    "en-US": "The save icon in person: 1.44 MB of pure friendship.",
+    "pt-BR": "O ícone de salvar em pessoa: 1,44 MB de pura amizade.",
+    "es-ES": "El icono de guardar en persona: 1,44 MB de pura amistad."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

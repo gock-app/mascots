@@ -1,10 +1,14 @@
 {
   "id": "gock",
   "name": "Gock",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "A toupeira que cuida da sua dock e cava túneis pelo Explorer.",
+  "description": {
+    "en-US": "The mole that looks after your dock and digs tunnels through Explorer.",
+    "pt-BR": "A toupeira que cuida da sua dock e cava túneis pelo Explorer.",
+    "es-ES": "El topo que cuida tu dock y cava túneles por el Explorador."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

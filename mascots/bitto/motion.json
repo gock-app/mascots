@@ -1,10 +1,14 @@
 {
   "id": "bitto",
   "name": "Bitto",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um monitor retrô que jura que não é um bug.",
+  "description": {
+    "en-US": "A retro monitor that swears it is not a bug.",
+    "pt-BR": "Um monitor retrô que jura que não é um bug.",
+    "es-ES": "Un monitor retro que jura que no es un bug."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

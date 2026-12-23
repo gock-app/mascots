@@ -1,10 +1,14 @@
 {
   "id": "hearny",
   "name": "Hearny",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Uma orelha que ouve tudo, até o seu suspiro.",
+  "description": {
+    "en-US": "An ear that hears everything, even your sigh.",
+    "pt-BR": "Uma orelha que ouve tudo, até o seu suspiro.",
+    "es-ES": "Una oreja que lo oye todo, hasta tu suspiro."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

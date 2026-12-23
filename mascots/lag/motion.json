@@ -1,10 +1,14 @@
 {
   "id": "lag",
   "name": "Lag",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um caracol que não travou. Só está pensando bem devagar.",
+  "description": {
+    "en-US": "A snail that has not frozen. It is just thinking very slowly.",
+    "pt-BR": "Um caracol que não travou. Só está pensando bem devagar.",
+    "es-ES": "Un caracol que no se ha colgado. Solo está pensando muy despacio."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,

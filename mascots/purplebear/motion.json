@@ -1,10 +1,14 @@
 {
   "id": "purplebear",
   "name": "PurpleBear",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Lucas Assunção",
   "license": "CC-BY-4.0",
-  "description": "Um urso roxo que resolve bugs com abraços.",
+  "description": {
+    "en-US": "A purple bear that fixes bugs with hugs.",
+    "pt-BR": "Um urso roxo que resolve bugs com abraços.",
+    "es-ES": "Un oso morado que resuelve bugs con abrazos."
+  },
   "phrases": ["pt-BR", "en-US", "es-ES"],
   "speechDefaults": {
     "intervalMinutes": 15,
