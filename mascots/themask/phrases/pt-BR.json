@@ -1,0 +1,38 @@
+{
+  "spontaneous": [
+    "Sssssmokin'!",
+    "Alguém me segure!",
+    "Tem festa? Eu já vim de terno amarelo.",
+    "Meu alfaiate pediu as contas. Duas vezes.",
+    "Tenho um sofá no bolso. Quer sentar?",
+    "Salvou o arquivo? O meu saiu voando num tornado.",
+    "Sou discreto. Quase não se nota o terno.",
+    "Beba água. Café eu já tomei por nós dois.",
+    "A lei da gravidade? Não assinei nada.",
+    "Calma, a marreta é só decoração.",
+    "Troquei de roupa a manhã inteira e ainda acabei de amarelo.",
+    "Muita aba aberta? Eu desenho uma porta e a gente foge.",
+    "Se aparecer outro de mim, o original sou eu.",
+    "Levante, estique e faça uma pose. A plateia está esperando."
+  ],
+  "when": {
+    "battery-low": ["Só {percent}% de bateria! Alguém dá corda aqui!", "Estou perdendo a corda... e a pose também."],
+    "battery-full": ["Bateria cheia! Bebi até a última gota.", "Carga completa. Se eu encostar em você, solta faísca."],
+    "charger-connected": ["Uau! Que tomada mais eletrizante!", "Energia! Meu chapéu está soltando fumaça."],
+    "charger-disconnected": ["Ei! Quem puxou o fio do espetáculo?", "Sem tomada? Tudo bem, eu brilho sozinho."],
+    "cpu-high": ["Processador a {percent}%! Isso aqui está fervendo.", "Está saindo fumaça, e desta vez não sou eu."],
+    "disk-low": ["Só restam {free} no disco. Nem sentando em cima fecha!", "Não cabe mais nada. Hora de tirar umas roupas da mala."],
+    "restart-pending": ["O Windows quer reiniciar. Insira uma ficha para continuar.", "Tem reinício pendente. Já criei até barba esperando."],
+    "download-done": ["Entrega especial: {file}!", "{count} encomendas chegaram! Assine aqui, aqui e aqui.", "Chegou encomenda! Eu abriria com cuidado."],
+    "trash-emptied": ["{count} itens no lixo! E ele acerta a cesta!", "Lixeira vazia. A torcida vai à loucura!"],
+    "timer-done": ["Acabou o tempo! Já cuidei do despertador.", "Trim! Alguém viu a minha marreta?"],
+    "focus-done": ["Sessões de foco hoje: {sessions}. Sssssmokin'!", "Foco concluído! Hora do café. Um golinho só."],
+    "event-due": ["É agora! Tampe os ouvidos.", "Tique, taque, tique... chegou a hora!"],
+    "gock-started": ["Senhoras e senhores... eu!", "Abram as cortinas, o astro chegou."],
+    "day-started": ["Bom dia! Dormi de terno para ganhar tempo.", "Bom dia! Que comece o espetáculo."],
+    "user-birthday": ["Feliz aniversário! Faça um pedido e cuidado com o bolo.", "Parabéns! O bolo é seu, a cobertura ficou comigo."],
+    "user-returned": ["Você voltou! Foram {away}. Minha barba chegou no chão.", "Até que enfim! A plateia já estava indo embora."],
+    "music-playing": ["Esse som pede maracas!", "Afastem os móveis. Eu vou dançar."],
+    "mascot-spammed": ["Ei, cuidado com o terno!", "Mais um clique e eu busco a marreta."]
+  }
+}

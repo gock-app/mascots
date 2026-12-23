@@ -1,0 +1,260 @@
+{
+  "id": "themask",
+  "name": "The Mask",
+  "version": "1.0.0",
+  "author": "Lucas Assunção",
+  "license": "Fan art, see CREDITS.md",
+  "description": {
+    "en-US": "A green-faced trickster in a yellow suit. The laws of physics do not apply.",
+    "pt-BR": "Um trapaceiro de cara verde e terno amarelo. As leis da física não se aplicam.",
+    "es-ES": "Un tramposo de cara verde y traje amarillo. Las leyes de la física no se aplican."
+  },
+  "phrases": ["pt-BR", "en-US", "es-ES"],
+  "speechDefaults": {
+    "intervalMinutes": 15,
+    "chancePercent": 50
+  },
+  "animations": {
+    "idle-variation": {
+      "duration": 6000
+    },
+    "talk": {
+      "duration": 2400
+    },
+    "tornado-loop": {
+      "duration": 1200
+    },
+
+    "ballroom": {
+      "duration": 4000,
+      "repeat": 4,
+      "before": "tornado-loop",
+      "when": ["music-playing"]
+    },
+    "dancing": {
+      "duration": 4800,
+      "repeat": 4,
+      "before": "tornado-loop",
+      "when": ["music-playing"]
+    },
+    "groove": {
+      "duration": 6000,
+      "repeat": 3,
+      "before": "tornado-loop",
+      "when": ["music-playing"]
+    },
+    "maracas": {
+      "duration": 6400,
+      "repeat": 3,
+      "before": "tornado-loop",
+      "when": ["music-playing"]
+    },
+
+    "startup": {
+      "duration": 4000,
+      "when": ["gock-started"]
+    },
+    "wake": {
+      "duration": 5000,
+      "when": ["day-started", "user-returned"]
+    },
+    "sleep": {
+      "duration": 6000,
+      "when": ["user-away"]
+    },
+    "birthday": {
+      "duration": 7200,
+      "when": ["user-birthday"]
+    },
+    "alarm": {
+      "duration": 4000,
+      "when": ["timer-done", "event-due"]
+    },
+
+    "battery": {
+      "duration": 6600,
+      "when": ["battery-full"]
+    },
+    "windup": {
+      "duration": 5000,
+      "when": ["battery-low"]
+    },
+    "scare": {
+      "duration": 3000,
+      "when": ["battery-low", "mascot-spammed"]
+    },
+    "electro": {
+      "duration": 3000,
+      "when": ["charger-connected"]
+    },
+    "unplug": {
+      "duration": 4400,
+      "when": ["charger-disconnected"]
+    },
+    "angry": {
+      "duration": 3200,
+      "when": ["cpu-high", "mascot-spammed"]
+    },
+    "suitcase": {
+      "duration": 7200,
+      "when": ["disk-low"]
+    },
+    "download": {
+      "duration": 6400,
+      "when": ["download-done"]
+    },
+    "trash": {
+      "duration": 4600,
+      "when": ["trash-emptied"]
+    },
+
+    "bomb": {
+      "duration": 4000,
+      "when": ["random", "event-due"]
+    },
+    "coffee": {
+      "duration": 7000,
+      "when": ["random", "focus-done", "day-started"]
+    },
+    "money": {
+      "duration": 4000,
+      "repeat": 2,
+      "before": "tornado-loop",
+      "when": ["random", "focus-done"]
+    },
+    "smokin": {
+      "duration": 3200,
+      "when": ["random", "focus-done"]
+    },
+    "mallet": {
+      "duration": 4200,
+      "when": ["random", "mascot-spammed"]
+    },
+    "rubber": {
+      "duration": 3600,
+      "when": ["random", "mascot-spammed"]
+    },
+    "pixel": {
+      "duration": 7200,
+      "when": ["random", "restart-pending"]
+    },
+    "waiting": {
+      "duration": 8000,
+      "when": ["random", "restart-pending", "user-returned"]
+    },
+    "typing": {
+      "duration": 7000,
+      "when": ["random", "cpu-high"]
+    },
+
+    "awooga": {
+      "duration": 2400,
+      "repeat": 2,
+      "when": ["random"]
+    },
+    "balloon": {
+      "duration": 5000,
+      "when": ["random"]
+    },
+    "chalkdoor": {
+      "duration": 6000,
+      "when": ["random"]
+    },
+    "cliff": {
+      "duration": 8000,
+      "when": ["random"]
+    },
+    "clones": {
+      "duration": 6000,
+      "when": ["random"]
+    },
+    "eraser": {
+      "duration": 8000,
+      "when": ["random"]
+    },
+    "juggle": {
+      "duration": 7200,
+      "before": "tornado-loop",
+      "when": ["random"]
+    },
+    "laugh": {
+      "duration": 2800,
+      "repeat": 2,
+      "when": ["random"]
+    },
+    "love": {
+      "duration": 3200,
+      "repeat": 2,
+      "when": ["random"]
+    },
+    "magichat": {
+      "duration": 4000,
+      "before": "tornado-loop",
+      "when": ["random"]
+    },
+    "pockets": {
+      "duration": 6400,
+      "when": ["random"]
+    },
+    "portrait": {
+      "duration": 7200,
+      "when": ["random"]
+    },
+    "quickchange": {
+      "duration": 5600,
+      "when": ["random"]
+    },
+    "quickchange-v2": {
+      "duration": 6000,
+      "when": ["random"]
+    },
+    "quickchange-v3": {
+      "duration": 8400,
+      "when": ["random"]
+    },
+    "quickchange-v4": {
+      "duration": 7200,
+      "when": ["random"]
+    },
+    "quickchange-v5": {
+      "duration": 8000,
+      "when": ["random"]
+    },
+    "quickchange-v6": {
+      "duration": 8400,
+      "when": ["random"]
+    },
+    "quickchange-v7": {
+      "duration": 8400,
+      "when": ["random"]
+    },
+    "quickchange-v8": {
+      "duration": 8400,
+      "when": ["random"]
+    },
+    "shadow": {
+      "duration": 7200,
+      "when": ["random"]
+    },
+    "shatter": {
+      "duration": 6000,
+      "when": ["random"]
+    },
+    "sneeze": {
+      "duration": 3200,
+      "when": ["random"]
+    },
+    "tornado": {
+      "duration": 2400,
+      "when": ["random"]
+    },
+    "tornado-v2": {
+      "duration": 3200,
+      "when": ["random"]
+    },
+    "tornado-v3": {
+      "duration": 4000,
+      "when": ["random"]
+    }
+  }
+}

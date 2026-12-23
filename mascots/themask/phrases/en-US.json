@@ -1,0 +1,38 @@
+{
+  "spontaneous": [
+    "Sssssmokin'!",
+    "Somebody stop me!",
+    "Is there a party? I came in the yellow suit.",
+    "My tailor quit. Twice.",
+    "I keep a sofa in my pocket. Care to sit?",
+    "Did you save the file? Mine left in a tornado.",
+    "I'm subtle. You hardly notice the suit.",
+    "Drink some water. I had coffee for both of us.",
+    "The law of gravity? I never signed that.",
+    "Relax, the mallet is just for show.",
+    "I changed outfits all morning and still ended up in yellow.",
+    "Too many tabs open? I'll draw a door and we'll run.",
+    "If another one of me shows up, I'm the original.",
+    "Stand up, stretch and strike a pose. The crowd is waiting."
+  ],
+  "when": {
+    "battery-low": ["Only {percent}% of battery! Somebody wind me up!", "I'm winding down... and so is my pose."],
+    "battery-full": ["Battery full! I drank every last drop.", "All charged up. Touch me and you'll see sparks."],
+    "charger-connected": ["Wow! What a shocking outlet!", "Power! There's smoke coming out of my hat."],
+    "charger-disconnected": ["Hey! Who pulled the plug on the show?", "No outlet? Fine, I glow on my own."],
+    "cpu-high": ["Processor at {percent}%! It's boiling in here.", "Something's smoking, and this time it isn't me."],
+    "disk-low": ["Only {free} left on the disk. It won't close even if I sit on it!", "Nothing else fits. Time to unpack a few outfits."],
+    "restart-pending": ["Windows wants to restart. Insert coin to continue.", "Restart pending. I grew a beard waiting."],
+    "download-done": ["Special delivery: {file}!", "{count} packages are here! Sign here, here and here.", "A package is here! I'd open it carefully."],
+    "trash-emptied": ["{count} items in the trash! And he scores!", "Trash emptied. The crowd goes wild!"],
+    "timer-done": ["Time's up! I took care of the alarm clock.", "Ring! Has anyone seen my mallet?"],
+    "focus-done": ["Focus sessions today: {sessions}. Sssssmokin'!", "Focus done! Coffee time. Just one sip."],
+    "event-due": ["It's now! Cover your ears.", "Tick, tock, tick... time's here!"],
+    "gock-started": ["Ladies and gentlemen... me!", "Raise the curtain, the star is here."],
+    "day-started": ["Good morning! I slept in the suit to save time.", "Good morning! On with the show."],
+    "user-birthday": ["Happy birthday! Make a wish and mind the cake.", "Congratulations! The cake is yours, the frosting is on me."],
+    "user-returned": ["You're back! It's been {away}. My beard reached the floor.", "At last! The crowd was about to leave."],
+    "music-playing": ["This song calls for maracas!", "Move the furniture. I'm going to dance."],
+    "mascot-spammed": ["Hey, watch the suit!", "One more click and I'm getting the mallet."]
+  }
+}

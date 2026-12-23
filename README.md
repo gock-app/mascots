@@ -12,6 +12,7 @@ Each mascot is a folder of SVG animations plus a `motion.json` that says which a
 | Beaty | Blinky | Brainy | Handy |
 | Hearny | Sniffy | PurpleBear | Pingo |
 | Trashy | Tubo | Pixoo | Floppy |
+| The Mask | | | |
 
 `catalog.json` lists them with their versions. A mascot's version is also in its own `motion.json`; keep the two the same.
 
@@ -26,7 +27,7 @@ mascots/
     └── front/          a pose: base/ (still, idle, talk) and reactions/
 ```
 
-The format is described in full in [Making a mascot](https://github.com/gock-app/gock/blob/main/docs/MASCOTS.md): the folder, `motion.json`, the occasions an animation can be tied to, and the phrases. From version 2.0.0 on, the mascots here need a Gock that reads `animations` in `motion.json`; older versions refuse them.
+The format is described in full in [Making a mascot](https://github.com/gock-app/gock/blob/main/docs/MASCOTS.md): the folder, `motion.json`, the occasions an animation can be tied to, and the phrases. The mascots here need a Gock that reads `animations` in `motion.json`; older versions refuse them.
 
 ## Trying a mascot locally
 
@@ -50,3 +51,5 @@ The path is absolute and holds `catalog.json` and `mascots/<id>/`. To try a sing
 The mascots, their drawings and animations are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may use, adapt and redistribute them, including commercially, as long as you give credit, link to the license and say if you made changes.
 
 A suitable credit is: *Gock mascots, https://github.com/gock-app/mascots, CC BY 4.0*.
+
+The Mask is fan art of a character that belongs to others, so this license does not cover it; see its [CREDITS.md](mascots/themask/CREDITS.md).

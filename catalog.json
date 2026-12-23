@@ -15,6 +15,7 @@
     { "id": "trashy", "name": "Trashy", "version": "2.0.1" },
     { "id": "tubo", "name": "Tubo", "version": "2.0.1" },
     { "id": "pixoo", "name": "Pixoo", "version": "2.0.1" },
-    { "id": "floppy", "name": "Floppy", "version": "2.0.1" }
+    { "id": "floppy", "name": "Floppy", "version": "2.0.1" },
+    { "id": "themask", "name": "The Mask", "version": "1.0.0" }
   ]
 }
